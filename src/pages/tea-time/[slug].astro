@@ -1,0 +1,86 @@
+---
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import LibraryLayout from "../../layouts/LibraryLayout.astro";
+import ReaderFrame from "../../components/ReaderFrame.astro";
+import type { TeaTimeQuestion } from "../../data/teaTime";
+import { publishedTeaTimeQuestions } from "../../data/teaTime";
+import { findTeaTimeSpeaker } from "../../data/teaTimeSpeakers";
+
+export function getStaticPaths() {
+  return publishedTeaTimeQuestions.map((question, index) => ({
+    params: { slug: question.slug },
+    props: { question, index },
+  }));
+}
+
+const { question, index } = Astro.props as { question: TeaTimeQuestion; index: number };
+const speakers = (question.residents ?? [])
+  .map((slug) => findTeaTimeSpeaker(slug))
+  .filter((r): r is NonNullable<typeof r> => r !== undefined);
+const sceneId = question.sceneId ?? `tea-${question.slug}`;
+const teaNumber = String(question.number ?? index + 1).padStart(2, "0");
+---
+
+<LibraryLayout
+  title={`${question.title} ── けふのティータイム`}
+  description={question.question}
+  bgImage="shadow-library/history-hall.webp"
+  ogImage="promotional/cast/tea-time-cast.webp"
+>
+  <div class="max-w-4xl mx-auto px-4 pt-10 pb-16">
+    <Breadcrumb
+      trail={[
+        { label: "トップ", href: "/" },
+        { label: "けふのティータイム", href: "/tea-time" },
+        { label: question.title },
+      ]}
+    />
+
+    <section class="th-magazine-section th-magazine-section--plain mt-8" style="border-bottom: 0; padding-bottom: 0;">
+      <p class="th-magazine-section__folio">004-{teaNumber} / TEA TIME</p>
+      <h1 class="mt-2">{question.title}</h1>
+    </section>
+
+    <figure class="th-tea-quote th-glow mt-6">
+      <span class="th-tea-mark" aria-hidden="true">Q</span>
+      <blockquote>「{question.question}」</blockquote>
+    </figure>
+
+    <hr class="th-tea-rule mt-6" aria-hidden="true" />
+
+    <div class="th-tea-answer th-glow mt-6">
+      <span class="th-tea-mark" aria-hidden="true">A</span>
+      {
+        speakers.length > 0 && (
+          <ul class="th-tea-speakers">
+            {speakers.map((r) => (
+              <li class="th-tea-speaker" data-resident={r.slug}>
+                <span class="th-tea-speaker__face">
+                  <img
+                    src={r.faceSrc}
+                    alt={r.name}
+                    loading="lazy"
+                  />
+                </span>
+                <span class="th-tea-speaker__name">{r.name}</span>
+                <span class="th-tea-speaker__meta">{r.metaLabel}</span>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </div>
+
+    <div class="mt-8">
+      <ReaderFrame
+        slug={`tea-${question.slug}`}
+        sceneId={sceneId}
+        title={question.title}
+      />
+    </div>
+
+    <nav class="th-page-nav mt-10" aria-label="このあと">
+      <a href="/tea-time" class="th-link-button no-underline">けふのティータイム</a>
+    </nav>
+  </div>
+</LibraryLayout>

@@ -1,0 +1,129 @@
+---
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import LibraryLayout from "../../layouts/LibraryLayout.astro";
+import ReadMarks from "../../components/ReadMarks.astro";
+import { RESIDENTS, findResident } from "../../data/residents";
+import {
+  findOhako,
+  groupThemesByCategory,
+  loadCharacterThemes,
+  loadThemes,
+  themeSymbolImage,
+} from "../../lib/scripts";
+
+export function getStaticPaths() {
+  return RESIDENTS.map((resident) => ({
+    params: { character: resident.slug },
+  }));
+}
+
+const { character } = Astro.params;
+const resident = findResident(character);
+// getStaticPaths は RESIDENTS からしか params を作らないため、ここに来る時点で必ず見つかる。
+if (!resident) {
+  throw new Error(`未知の住人スラッグ: ${character}`);
+}
+
+const themeSlugs = new Set(loadCharacterThemes().find((c) => c.slug === character)?.themes ?? []);
+// 業の日本語名・並び順はハブ(script.md)正本の loadThemes() から引く。
+const themes = loadThemes().filter((t) => themeSlugs.has(t.slug));
+const themeCategories = groupThemesByCategory(themes);
+// この住人の「初めての問答（おはこ）」への恒久導線（Issue #41）。無ければ節ごと出さない。
+const ohako = findOhako(character);
+---
+
+<LibraryLayout
+  title={`${resident.name} ── せおはやみ`}
+  description={`${resident.name}（叡智：${resident.ability}）。${resident.blurb}`}
+  bgImage="shadow-library/grand-reading-room-v.webp"
+  ogImage={`promotional/residents/${resident.slug}-feature.webp`}
+>
+  <div class="max-w-5xl mx-auto px-4 pt-10 pb-16">
+    <Breadcrumb
+      trail={[{ label: "トップ", href: "/" }, { label: "住人から選ぶ", href: "/anthology" }, { label: resident.name }]}
+    />
+
+    <div class="max-w-3xl mx-auto">
+      <header class="th-resident-feature mt-8 mb-2">
+        <img
+          src={`/images/promotional/residents/${resident.slug}-feature.webp`}
+          alt=""
+          width="1672"
+          height="941"
+          loading="eager"
+        />
+        <div class="th-resident-feature__copy th-glow">
+          <p class="th-resident-feature__kicker">Resident File / {resident.slug}</p>
+          <h1 class="sr-only">{resident.name}</h1>
+          <img
+            src={`/images/nameplates/ja/${resident.slug}.webp`}
+            alt=""
+            class="th-resident-feature__nameplate"
+            loading="eager"
+            aria-hidden="true"
+          />
+          <p class="th-resident-feature__ability">叡智：{resident.ability}（{resident.thought}）</p>
+        </div>
+      </header>
+
+      <section class="th-magazine-section th-magazine-section--compact th-magazine-section--plain mb-10">
+        <p class="th-magazine-section__folio">{resident.sourceLight}</p>
+        <p>{resident.blurb}</p>
+      </section>
+
+      {
+        ohako && (
+          <section class="mb-10">
+            <h2 class="text-base mb-3" style="color: var(--color-th-gold-bright);">
+              はじめての問答（おはこ）
+            </h2>
+            {/* data-slug は ReaderFrame が完読時に markRead する slug（= ohako.slug = `ohako-${character}`）
+                と同一。free の扉と同じ規約で ReadMarks が既読なら金の完読印（.th-door.is-read）を付ける。 */}
+            <a href={`/main/${ohako.slug}`} data-slug={ohako.slug} class="th-door block no-underline">
+              <p style="color: var(--color-th-ivory);">{ohako.title}</p>
+              <p class="text-xs mt-2" style="color: var(--color-th-ivory-dim);">
+                {resident.name}が、せおと初めて交わした問答
+              </p>
+            </a>
+          </section>
+        )
+      }
+    </div>
+
+    <h2 class="text-base mb-4" style="color: var(--color-th-gold-bright);">
+      {resident.name}が答える業
+    </h2>
+    <div class="th-theme-category-list th-theme-category-list--compact">
+      {
+        themeCategories.map(({ category, themes }, index) => (
+          <section class="th-theme-category" aria-labelledby={`${resident.slug}-theme-category-${category.slug}`}>
+            <div class="th-theme-category__head">
+              <p class="th-magazine-section__folio">{`CATEGORY ${String(index + 1).padStart(2, "0")}`}</p>
+              <h3 id={`${resident.slug}-theme-category-${category.slug}`}>{category.label}</h3>
+            </div>
+            <div class="th-theme-grid">
+              {
+                themes.map((theme) => {
+                  // 象徴画像（Issue #73）: ThemeCard と同じロジック。画像が実在する業だけ背景に敷く。
+                  const symbolImage = themeSymbolImage(theme.slug);
+                  return (
+                    <a
+                      href={`/free/${theme.slug}__${resident.slug}`}
+                      data-slug={`${theme.slug}__${resident.slug}`}
+                      data-resident-choice={resident.slug}
+                      class={`th-door block no-underline${symbolImage ? " th-door--symbol" : ""}`}
+                      style={symbolImage ? `background-image: url(${symbolImage})` : undefined}
+                    >
+                      <p style="color: var(--color-th-ivory);">{theme.title}</p>
+                    </a>
+                  );
+                })
+              }
+            </div>
+          </section>
+        ))
+      }
+    </div>
+  </div>
+  <ReadMarks />
+</LibraryLayout>

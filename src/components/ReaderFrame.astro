@@ -1,0 +1,290 @@
+---
+// name-name（別リポ・PixiJSノベルエンジン）への遅延埋め込み。
+// Issue #20: 1ページ1PixiJSインスタンスだけ・遅延マウント・離脱でアンマウント。
+// このサイトはSPAルーティングを持たない（Astro static・ページ遷移=フルロード）ため、
+// 「離脱でアンマウント」は普通のページ遷移で自動的に満たされる。ここで対応するのは
+// 「タップするまでiframeを作らない」という遅延マウントだけでよい。
+//
+// 埋め込み契約（name-name 側で実装済み・本番検証済み）:
+// - `?scene=` ディープリンクでハブでなく該当シーンから直接開始（name-name #386）、
+//   TitleOverlay も飛ばす（name-name #388）。
+// - name-name 本番は X-Frame-Options / frame-ancestors CSP を送らない＝iframe 埋め込み可。
+// - 対象 script ファイル外への choice ジャンプは confinement で終劇になるため、
+//   「別の住人に訊く／業一覧へ」は iframe 内でなく HTML リンクで用意する（free/[slug].astro）。
+// 詳細は docs/09_production/site_structure.md。
+//
+// 全画面トグル（Issue #61・kako-jun 案A確定）:
+// - 「読む」＝埋め込み枠内で再生。「全画面で読む」＝再生開始と同時に
+//   requestFullscreen() を要求する。どちらのボタンが押されても、押された瞬間に
+//   両方まとめて iframe に置き換わる（片方だけ有効なまま残らない）。
+// - fullscreen 要求は非対応環境・拒否時とも例外/Promise reject を握りつぶし、通常の
+//   埋め込み再生へフォールバックする（ユーザーにエラーを見せない）。
+// - 終劇（story-ended）受信時、fullscreen 中であれば exitFullscreen() を試みて埋め込み
+//   表示へ戻す。埋め込み経由（そもそも fullscreen でない）の場合はこの呼び出し自体が
+//   no-op になる。
+// - ユーザーが Esc 等で自分から fullscreen を抜けても、再生自体は継続する（何もしない）。
+//
+// 再全体化トグル（Issue #148・kako-jun 確定）:
+// - スマホがスリープするとブラウザが fullscreen を強制解除して埋め込み表示に戻る
+//   （ブラウザ仕様で回避不可）。再生開始後に全体化へ戻す手段が無かったので、stage 右上に
+//   常駐する塗り三角トグルを足す。薄く常駐し 0まで消さない＝無操作でも消えない。再生後は
+//   stage 全面をクロスオリジン iframe が覆い iframe 面のタップは親へ伝わらないため「消して
+//   画面タップで再出現」は成立しない。だから常に薄く見えて常に触れる状態を保つ。透明度は
+//   name-name リーダー下部スライダ(SeekBar)に合わせる: 常駐 0.2・タップで 1.0・最後の操作
+//   から 2.8秒で 0.2 へ戻る（SeekBar.ts の INACTIVE_ALPHA=0.2 / active alpha=1 /
+//   INACTIVITY_MS=2800 に対応）。hover/focus は CSS で 1.0 のまま（デスクトップ）。
+// - 全体化の対象を iframe ではなく stage ラッパにする。こうすると fullscreen 中も
+//   トグルが stage に乗り続け、真のトグルになる（iframe を対象にすると iframe だけが
+//   描画され親DOMのトグルが消える）。iframe の allow 属性生成（buildReaderIframeAttrs・
+//   #61 のテストと結合）は変えない。
+// - 三角の向きで状態を示す（expand=右上向き＝広げる / collapse=左下向き＝畳む）。
+//   判定・向き・動作選択は lib/fullscreenReader.ts の純粋関数
+//   （resolveReaderToggleDirection / pickReaderToggleAction）に寄せ、ここは DOM 操作だけ。
+// - 標準API/webkit接頭辞のどちらを使うかという選択・判定ロジックは
+//   src/lib/fullscreenReader.ts に純粋関数として切り出し、vitest から単体テストする
+//   （readStore.ts / pwa-update.ts と同じ流儀）。それらを import するため、この
+//   コンポーネントの script は2本とも通常の module script にしてある。embedSrc/title は
+//   define:vars ではなく data-* 属性（ReadMarks.astro 等と同じ idiom）でDOMに載せて渡す。
+import { formatCitation, getCitationsForSlug } from "../lib/citations";
+
+interface Props {
+  sceneId: string;
+  title: string;
+  /** このセルの読むページ slug（`業__住人`）。完読受信時に既読として記録する（Issue #30）。 */
+  slug: string;
+}
+const { sceneId, title, slug } = Astro.props;
+
+const NAME_NAME_ORIGIN = "https://name-name.llll-ll.com";
+const embedSrc = `${NAME_NAME_ORIGIN}/play/theo-hayami?scene=${encodeURIComponent(sceneId)}`;
+
+// 栞（出典）一覧（Issue #173 Phase A）。citation_map.json に配置が無いセルは空配列＝何も出さない。
+// 既読のときだけ灯す（.th-shiori-reveal.ts が isRead(slug) を見て hidden を外す）。
+const citations = getCitationsForSlug(slug);
+---
+
+<div
+  class="th-reader"
+  data-reader-slug={slug}
+  data-reader-embed-src={embedSrc}
+  data-reader-title={title}
+>
+  <div class="th-reader__stage">
+    <button type="button" class="th-reader__cta th-reader__cta--embed" data-reader-start>
+      <span class="th-reader__cta-kanji">読む</span>
+      <span class="th-reader__cta-sub">タップして始める</span>
+    </button>
+    <button type="button" class="th-reader__cta th-reader__cta--fullscreen" data-reader-start-fullscreen>
+      <span class="th-reader__cta-kanji">全画面で読む</span>
+      <span class="th-reader__cta-sub">タップして没入する</span>
+    </button>
+  </div>
+</div>
+
+{citations.length > 0 && (
+  <section class="th-shiori" data-shiori-for={slug} hidden>
+    <h3 class="th-shiori__title">登場する哲学</h3>
+    <ul class="th-shiori__list">
+      {citations.map((citation) =>
+        citation.link ? (
+          <li>
+            <a class="th-shiori__link" href={citation.link} target="_blank" rel="noopener noreferrer">
+              {formatCitation(citation)}
+            </a>
+          </li>
+        ) : (
+          <li>{formatCitation(citation)}</li>
+        ),
+      )}
+    </ul>
+  </section>
+)}
+
+<script>
+  // 読む/全画面で読むボタン（Issue #61）。module script なので document.currentScript は
+  // 使えない（module では常に null）。ReadMarks.astro 等と同じく data-* 属性で辿る。
+  // 属性選択・判定の純粋ロジックは lib/fullscreenReader.ts（vitest で単体テスト済み）。
+  import {
+    buildReaderIframeAttrs,
+    pickExitFullscreenFn,
+    pickFullscreenRequestFn,
+    pickReaderToggleAction,
+    resolveReaderToggleDirection,
+  } from "../lib/fullscreenReader";
+
+  // 1ページ1インスタンス前提: 呼び出し元（main/tea-time/free の [slug].astro）は
+  // 全て getStaticPaths で1ページ1個しか ReaderFrame を生成しない。Astro は通常の
+  // module script を1ページにつき1回だけ束ねるため、この前提の下でのみ先頭一致の
+  // querySelector で正しい要素に辿り着ける。is:inline 時代（各インスタンスが独立実行
+  // されていた）と異なり、同一ページに複数配置すると script は1回しか実行されず
+  // 2個目以降のボタンは無反応になる。
+  const reader = document.querySelector<HTMLElement>("[data-reader-slug]");
+  const stage = reader?.querySelector<HTMLElement>(".th-reader__stage") ?? null;
+  const startBtn = stage?.querySelector<HTMLButtonElement>("[data-reader-start]") ?? null;
+  const fullscreenBtn = stage?.querySelector<HTMLButtonElement>("[data-reader-start-fullscreen]") ?? null;
+
+  type WebkitDocument = Document & {
+    webkitFullscreenElement?: Element | null;
+    webkitExitFullscreen?: () => Promise<void> | void;
+  };
+
+  function createIframe(): HTMLIFrameElement {
+    const iframe = document.createElement("iframe");
+    iframe.src = reader?.dataset.readerEmbedSrc ?? "";
+    iframe.title = reader?.dataset.readerTitle ?? "";
+    iframe.loading = "eager";
+    // fullscreen ボタンから iframe.requestFullscreen() を呼べるよう許可しておく（Issue #61）。
+    // allow="autoplay; fullscreen"（Permissions Policy）だけで十分で、allowFullscreen /
+    // webkitallowfullscreen 属性は Chromium では allow 属性が優先されるため冗長
+    // （レガシー Safari 向けの意味合いのみ）。両方設定すると Chromium が毎回
+    // "Allow attribute will take precedence over 'allowfullscreen'." という console
+    // 警告を出すため、allow のみ設定する（再レビューで実測確認・#61）。
+    // なお #148 で全体化対象は iframe → stage ラッパに変わったので、この allow は
+    // 現状 iframe 自身が fullscreen を要求するためには不要だが、属性生成ロジック
+    // （#61 のテストと結合）は据え置く（実害なし・DRY 維持）。
+    const attrs = buildReaderIframeAttrs();
+    iframe.allow = attrs.allow;
+    return iframe;
+  }
+
+  // タップ後にトグルを濃い（opacity 1.0）状態に保つ時間。name-name SeekBar.ts の
+  // INACTIVITY_MS=2800 に合わせる（SeekBar は 2.8秒無操作で active alpha 1 → 0.2 に戻る）。
+  const TOGGLE_ACTIVE_HOLD_MS = 2800;
+
+  // 再全体化トグル（#148）。stage 右上に貼りつく塗り三角。向きで状態を示す。透明度は
+  // name-name 下部スライダ(SeekBar)に合わせる: 常駐 0.2（CSS）・タップ/フォーカスで 1.0・
+  // 最後の操作から TOGGLE_ACTIVE_HOLD_MS(2.8秒) 後に 0.2 へ戻す（下の JS タイマー）。
+  // hover/focus-visible の 1.0 は素の CSS。SeekBar 実値 0.2/1/2800 を参照。
+  function createToggle(): HTMLButtonElement {
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "th-reader__fs-toggle";
+    toggle.setAttribute("aria-label", "全体表示を切り替える");
+    // 初期状態は埋め込み（＝右上向き＝広げる）。fullscreenchange で随時上書きする。
+    toggle.dataset.dir = "expand";
+
+    // タップ後の余韻: このトグル1個につきタイマー1本。操作のたびリセット（clearTimeout→
+    // setTimeout）し、2.8秒後に濃い状態(--active)を外す。data-dir の同期(fullscreenchange)
+    // とは独立。リスナはトグル要素自身にだけ張る（stage やクロスオリジン iframe には張らない
+    // ＝iframe 面のタップは親に来ず拾えないため無意味）。トグル自身のタップは親DOMで拾える。
+    let holdTimer: number | undefined;
+    const nudgeActive = () => {
+      toggle.classList.add("th-reader__fs-toggle--active");
+      if (holdTimer !== undefined) clearTimeout(holdTimer);
+      holdTimer = window.setTimeout(() => {
+        toggle.classList.remove("th-reader__fs-toggle--active");
+      }, TOGGLE_ACTIVE_HOLD_MS);
+    };
+    toggle.addEventListener("pointerdown", nudgeActive);
+    toggle.addEventListener("focus", nudgeActive);
+
+    toggle.addEventListener("click", () => {
+      const doc = document as WebkitDocument;
+      const action = pickReaderToggleAction(doc.fullscreenElement, doc.webkitFullscreenElement);
+      // ユーザー操作の同期コンテキスト内で要求/解除する。非対応・拒否は握りつぶす。
+      try {
+        const fn =
+          action === "request"
+            ? stage
+              ? pickFullscreenRequestFn(stage)
+              : undefined
+            : pickExitFullscreenFn(doc);
+        Promise.resolve(fn?.()).catch(() => {});
+      } catch {
+        // no-op
+      }
+    });
+    return toggle;
+  }
+
+  // fullscreenchange（標準/webkit）でトグルの向きを現在の状態に合わせる。
+  function syncToggleDirection(toggle: HTMLButtonElement) {
+    const doc = document as WebkitDocument;
+    toggle.dataset.dir = resolveReaderToggleDirection(doc.fullscreenElement, doc.webkitFullscreenElement);
+  }
+
+  // iframe とトグルを stage に載せて再生を始める。fullscreen 要求は開始時のみ（全画面で読む）。
+  function mountReader(requestFullscreenOnStart: boolean) {
+    const iframe = createIframe();
+    const toggle = createToggle();
+    stage?.replaceChildren(iframe, toggle);
+    const changeHandler = () => syncToggleDirection(toggle);
+    document.addEventListener("fullscreenchange", changeHandler);
+    document.addEventListener("webkitfullscreenchange", changeHandler);
+    syncToggleDirection(toggle);
+    if (requestFullscreenOnStart && stage) {
+      try {
+        Promise.resolve(pickFullscreenRequestFn(stage)?.()).catch(() => {});
+      } catch {
+        // no-op
+      }
+    }
+  }
+
+  // どちらのボタンが押されても、stage の子（両ボタン）を iframe＋トグルに差し替える。
+  startBtn?.addEventListener("click", () => mountReader(false), { once: true });
+  fullscreenBtn?.addEventListener("click", () => mountReader(true), { once: true });
+</script>
+
+<script>
+  // 完読受信スクリプト（Issue #30）。is:inline ではなく通常のバンドル module にすることで
+  // readStore.ts を import でき、キー/形式の二重定義を避ける。
+  // name-name は終劇（endStory）到達時、埋め込み時のみ親へ postMessage する（契約: name-name #395）。
+  // origin と source/type を検証し、このページの slug（scene ではなく確定値）を既読に記録する。
+  // 全画面で読んでいた場合はここで埋め込み表示へ戻す（Issue #61）。
+  // 栞（出典）リストの反映も同じスクリプトで行う（Issue #173）: ページ読み込み時に既読なら
+  // 最初から灯し、まだ未読ならここで markRead 直後にも灯す（読み終えた瞬間に灯る）。
+  import { isRead, markRead } from "../lib/readStore";
+  import { pickExitFullscreenFn, shouldExitFullscreen } from "../lib/fullscreenReader";
+
+  const NAME_NAME_ORIGIN = "https://name-name.llll-ll.com";
+  // 1ページ1インスタンス前提（詳細は1本目の script のコメント参照）。複数配置した場合、
+  // このスクリプトも1回しか実行されず2個目以降のセルは完読検知が効かない。
+  const reader = document.querySelector<HTMLElement>("[data-reader-slug]");
+  const slug = reader?.dataset.readerSlug ?? "";
+
+  type WebkitDocument = Document & {
+    webkitFullscreenElement?: Element | null;
+    webkitExitFullscreen?: () => Promise<void> | void;
+  };
+
+  // fullscreen 中（=「全画面で読む」経由）だけ埋め込みへ戻す。埋め込み経由（そもそも
+  // fullscreen でない）の場合は fullscreenElement が無いのでここで何もせず no-op になる。
+  function exitFullscreenIfActive() {
+    const doc = document as WebkitDocument;
+    if (!shouldExitFullscreen(doc.fullscreenElement, doc.webkitFullscreenElement)) return;
+    try {
+      Promise.resolve(pickExitFullscreenFn(doc)?.()).catch(() => {});
+    } catch {
+      // no-op: 失敗してもユーザーに見せない
+    }
+  }
+
+  // 既読のときだけ栞リストを灯す（暗くせず灯す＝既読の意匠語彙、ReadMarks.astro と同じ）。
+  // citation_map.json に配置が無いセルは [data-shiori-for] 要素自体が無いので何もしない。
+  function revealShioriIfRead() {
+    const shiori = document.querySelector<HTMLElement>("[data-shiori-for]");
+    if (!shiori) return;
+    const shioriSlug = shiori.dataset.shioriFor ?? "";
+    if (!shioriSlug || !isRead(shioriSlug)) return;
+    shiori.hidden = false;
+    shiori.classList.add("is-lit");
+  }
+
+  window.addEventListener("message", (event) => {
+    // 本番の name-name オリジンからのメッセージだけ受ける（他オリジンの偽装を弾く）。
+    if (event.origin !== NAME_NAME_ORIGIN) return;
+    const data = event.data as { source?: unknown; type?: unknown } | null;
+    if (data?.source !== "name-name" || data?.type !== "story-ended") return;
+    // scene ではなくページ自身の slug を使う（埋め込みは1セルなので確実・Issue #30）。
+    if (slug) markRead(slug);
+    revealShioriIfRead();
+    exitFullscreenIfActive();
+  });
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", revealShioriIfRead);
+  } else {
+    revealShioriIfRead();
+  }
+</script>

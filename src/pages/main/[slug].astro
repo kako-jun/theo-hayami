@@ -1,0 +1,144 @@
+---
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import ReaderFrame from "../../components/ReaderFrame.astro";
+import LibraryLayout from "../../layouts/LibraryLayout.astro";
+import { findResident } from "../../data/residents";
+import { loadMainStories, loadOhako, loadStoryButtons, mainStoryActLabel } from "../../lib/scripts";
+
+// 本編（第一幕）の読むページ。free/[slug].astro を踏襲する
+// （額縁＋ReaderFrame 遅延埋め込み＋confinement 回避の「このあと」HTMLリンク＋既読受信）。
+// 末尾 choice が `→ hub`（対象 script ファイル外）＝confinement で終劇になるため、
+// 「このあと」の遷移は iframe 内の choice ではなく HTML リンクで用意する。
+//
+// getStaticPaths はおはこ（住人の初対面8本・main/ohako-*.md）＋本筋（main/act1-*.md）の
+// 和集合。住人が引ける（おはこ）→住人ヘッダ／引けない（本筋）→タイトルのみの汎用ヘッダに分岐する。
+export function getStaticPaths() {
+  const ohako = loadOhako().map((entry) => ({
+    params: { slug: entry.slug },
+    props: { slug: entry.slug, character: entry.character, title: entry.title, sceneId: entry.sceneId, background: entry.background },
+  }));
+  const main = loadMainStories().map((entry) => ({
+    params: { slug: entry.slug },
+    props: { slug: entry.slug, character: undefined, title: entry.title, sceneId: entry.sceneId, background: entry.background },
+  }));
+  return [...ohako, ...main];
+}
+
+const { slug, character, title, sceneId, background } = Astro.props;
+const resident = character ? findResident(character) : undefined;
+
+// このセルが実際に開く場面の背景（脚本MD先頭の [背景: ...] から取得）を額縁の背景にも使う。
+// 見つからない場合は選択画面と同じ既定背景にフォールバックする。
+const bgImage = background ?? "shadow-library/grand-reading-room-v.webp";
+const storyIds = loadStoryButtons().map((entry) => entry.slug);
+
+// 本筋mdの見出し（「第一幕」「第二幕」等）はslugの幕番号から動的に導出する
+// （ハードコードすると act2 以降のページで「第一幕」と誤表示する回帰を生む）。
+// おはこ（character あり）にはそもそも幕見出しを出さないので undefined のままでよい。
+const actLabel = !character ? mainStoryActLabel(slug) : undefined;
+---
+
+<LibraryLayout
+  title={resident ? `${title} ── ${resident.name} ── せおはやみ` : `${title} ── せおはやみ`}
+  description={resident
+    ? `${resident.name}（叡智：${resident.ability}）が、せおと初めて交わした問答。`
+    : `せおはやみ本編・${actLabel ?? "本編"}「${title}」。`}
+  bgImage={bgImage}
+  ogImage="promotional/cast/story-opening.webp"
+>
+  <div class="max-w-3xl mx-auto px-4 pt-10 pb-16">
+    {resident ? (
+      <Breadcrumb
+        trail={[
+          { label: "トップ", href: "/" },
+          { label: "物語を辿る", href: "/story" },
+          { label: resident.name, href: `/residents/${resident.slug}` },
+          { label: "はじめての問答" },
+        ]}
+      />
+    ) : (
+      <Breadcrumb
+        trail={[
+          { label: "トップ", href: "/" },
+          { label: "物語を辿る", href: "/story" },
+          { label: title },
+        ]}
+      />
+    )}
+
+    {resident ? (
+      <header class="text-center my-8 th-glow">
+        <p class="text-sm" style="color: var(--color-th-gold-bright);">はじめての問答（おはこ）</p>
+        <h1 class="mt-2 text-xl sm:text-2xl" style="color: var(--color-th-theo);">{title}</h1>
+        <p class="mt-2 text-sm" style="color: var(--color-th-gold-bright);">
+          {resident.name}（叡智：{resident.ability}）
+        </p>
+      </header>
+    ) : (
+      <header class="text-center my-8 th-glow">
+        <p class="text-sm" style="color: var(--color-th-gold-bright);">{actLabel ?? "本編"}</p>
+        <h1 class="mt-2 text-xl sm:text-2xl" style="color: var(--color-th-theo);">{title}</h1>
+      </header>
+    )}
+
+    <section
+      class="th-story-readable"
+      data-story-readable
+      data-story-id={slug}
+      data-story-ids={JSON.stringify(storyIds)}
+      hidden
+    >
+      <ReaderFrame slug={slug} sceneId={sceneId} title={resident ? `${title} ── ${resident.name}` : title} />
+    </section>
+
+    <section class="th-story-locked th-glow" data-story-locked hidden>
+      <p class="text-sm" style="color: var(--color-th-gold-bright);">まだ開いていない書架です</p>
+      <p class="mt-3 leading-loose text-sm" style="color: var(--color-th-ivory-dim);">
+        本編は順に読み進めると、次の扉が開きます。物語の棚へ戻り、いま開いている扉から辿ってください。
+      </p>
+      <div class="th-page-nav mt-5">
+        <a href="/story" class="th-link-button no-underline">物語の棚へ戻る</a>
+      </div>
+    </section>
+
+    <nav class="th-page-nav mt-10" aria-label="このあと">
+      {resident && (
+        <a href={`/residents/${resident.slug}`} class="th-link-button no-underline">
+          {resident.name}に、業を訊く
+        </a>
+      )}
+      <a href="/story" class="th-link-button no-underline">物語を辿る</a>
+    </nav>
+  </div>
+</LibraryLayout>
+
+<script>
+  import { completeStoryEntry, isStoryEntryUnlocked } from "../../lib/storyProgress";
+
+  const NAME_NAME_ORIGIN = "https://name-name.llll-ll.com";
+
+  function setupStoryGate() {
+    const readable = document.querySelector<HTMLElement>("[data-story-readable]");
+    const locked = document.querySelector<HTMLElement>("[data-story-locked]");
+    const storyId = readable?.dataset.storyId ?? "";
+    const storyIds = JSON.parse(readable?.dataset.storyIds ?? "[]") as string[];
+    if (!readable || !locked || !storyId) return;
+
+    const unlocked = isStoryEntryUnlocked(storyId, storyIds);
+    readable.hidden = !unlocked;
+    locked.hidden = unlocked;
+
+    window.addEventListener("message", (event) => {
+      if (event.origin !== NAME_NAME_ORIGIN) return;
+      const data = event.data as { source?: unknown; type?: unknown } | null;
+      if (data?.source !== "name-name" || data?.type !== "story-ended") return;
+      completeStoryEntry(storyId, storyIds);
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", setupStoryGate);
+  } else {
+    setupStoryGate();
+  }
+</script>

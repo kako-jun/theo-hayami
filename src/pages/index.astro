@@ -1,0 +1,234 @@
+---
+import ReadMarks from "../components/ReadMarks.astro";
+import LibraryLayout from "../layouts/LibraryLayout.astro";
+import { publishedTeaTimeQuestions } from "../data/teaTime";
+import { loadEpisodes, loadStoryButtons } from "../lib/scripts";
+
+const latestTeaTime = publishedTeaTimeQuestions[0];
+const storyButtons = loadStoryButtons();
+const storyIds = storyButtons.map((entry) => entry.slug);
+const storyTitles = Object.fromEntries(storyButtons.map((entry) => [entry.slug, entry.title]));
+const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
+---
+
+<LibraryLayout
+  title="せおはやみ ── 叡智の星海"
+  description="「叡智の星海」で、哲学が人格化した住人たちに人の業を訊く。駅間で読める、短い会話劇の哲学アンソロジー。"
+  bgImage="promotional/cast/shadow-library-reading-guide.webp"
+  bgPosition="50% 38%"
+  bgPositionMobile="50% 18%"
+>
+  <section class="th-cover th-cover--home">
+    <div
+      class="th-cover__image"
+      data-cover-pan
+      aria-hidden="true"
+      style="--th-cover-image: url('/images/promotional/cast/shadow-library-cast.webp');"
+    >
+      <img
+        src="/images/promotional/cast/shadow-library-cast.webp"
+        alt=""
+        width="1672"
+        height="941"
+        loading="eager"
+      />
+    </div>
+    <div class="th-cover__copy th-glow">
+      <p class="th-cover__issue">叡智の星海</p>
+      <h1 class="sr-only">せおはやみ</h1>
+      <img
+        src="/images/logo/theo-logo.webp"
+        alt=""
+        class="th-cover__logo"
+        width="1200"
+        height="472"
+        loading="eager"
+      />
+      <p class="th-cover__tagline">人の業を、時を超えた知性に訊く</p>
+      <nav class="th-cover__nav" aria-label="扉">
+        <a href="/story" class="th-link-button th-link-button--primary no-underline">本編を読む</a>
+        <a href="/anthology" class="th-link-button no-underline">自由行動へ</a>
+      </nav>
+    </div>
+  </section>
+
+  <div class="max-w-4xl mx-auto px-4 pb-14">
+    <section class="th-magazine-section th-magazine-section--home-guide">
+      <p class="th-magazine-section__folio">001 / READING GUIDE</p>
+      <h2>一駅ぶんの問いを、ひとり選ぶ。</h2>
+      <p>
+        駅と駅のあいだで読める、小さな会話劇です。長編ゲームではありません。
+        「消えるのが怖い」「人がうらやましい」「損得で動いてしまう」――誰もが抱える業を、
+        哲学が人格化した住人たちに、好きな組み合わせで尋ねてください。
+      </p>
+      <nav class="th-path-tree" aria-label="読み方">
+        <a
+          href="/story"
+          class="th-path-tree__item th-path-tree__item--story-progress"
+          data-story-progress
+          data-story-ids={JSON.stringify(storyIds)}
+          data-story-titles={JSON.stringify(storyTitles)}
+        >
+          <span class="th-path-tree__main">
+            <span class="th-path-tree__label">002 / STORY</span>
+            <span class="th-path-tree__text">物語を辿る</span>
+          </span>
+          <span class="th-path-tree__progress-note" aria-live="polite">
+            <span class="th-path-tree__progress-label">本編の進み</span>
+            <span class="th-path-tree__progress-list" data-story-completed-latest>まだ完読なし</span>
+          </span>
+        </a>
+        <div class="th-path-tree__branch" aria-label="自由行動">
+          <div class="th-path-tree__branch-head th-path-tree__branch-head--progress" data-read-group={freeReadGroup.join(",")}>
+            <span class="th-path-tree__main">
+              <span class="th-path-tree__label">003 / FREE ACTION</span>
+              <span class="th-path-tree__text">自由行動</span>
+              <span class="th-path-tree__hint">じっくり読む時間がないときは</span>
+            </span>
+            <span class="th-read-meter th-read-meter--path">
+              <span class="th-read-gauge" aria-hidden="true"><span class="th-read-gauge__fill"></span></span>
+              <span class="th-read-badge text-xs" data-read-count>{`0/${freeReadGroup.length} 読了`}</span>
+            </span>
+          </div>
+          <div class="th-path-tree__children">
+            <a href="/anthology" class="th-path-tree__item">
+              <span class="th-path-tree__label">住人から</span>
+              <span class="th-path-tree__text">顔を見て選ぶ</span>
+            </a>
+            <a href="/themes" class="th-path-tree__item">
+              <span class="th-path-tree__label">業から</span>
+              <span class="th-path-tree__text">悩みから選ぶ</span>
+            </a>
+          </div>
+        </div>
+        <a href="/tea-time" class="th-path-tree__item th-path-tree__item--tea-time">
+          <span class="th-path-tree__main">
+            <span class="th-path-tree__label">004 / TEA TIME</span>
+            <span class="th-path-tree__text">けふのティータイム</span>
+            <span class="th-path-tree__hint">いまの話題が、住人たちのお茶の席に並ぶ</span>
+          </span>
+          {
+            latestTeaTime && (
+              <span class="th-path-tree__latest" aria-label={`最新の話題: ${latestTeaTime.title}`}>
+                <span class="th-path-tree__latest-label">新着</span>
+                <span class="th-path-tree__latest-title">{latestTeaTime.title}</span>
+              </span>
+            )
+          }
+        </a>
+      </nav>
+    </section>
+  </div>
+  <ReadMarks />
+</LibraryLayout>
+
+<script>
+  import { getStoryProgress } from "../lib/storyProgress";
+
+  const cover = document.querySelector<HTMLElement>(".th-cover--home");
+  const coverImage = cover?.querySelector<HTMLElement>("[data-cover-pan]");
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (cover && coverImage) {
+    let pan = 0;
+    let phase = 0;
+    let direction = 1;
+    let dragging = false;
+    let pointerId = -1;
+    let lastX = 0;
+    let lastTime = performance.now();
+    let frame = 0;
+
+    const isMobilePan = () => window.matchMedia("(max-width: 639px)").matches;
+    const clampPan = (value: number) => Math.max(0, Math.min(100, value));
+    const easeInOutSine = (value: number) => (1 - Math.cos(Math.PI * value)) / 2;
+    const inverseEaseInOutSine = (value: number) => Math.acos(1 - 2 * clampPan(value * 100) / 100) / Math.PI;
+    const setPan = (value: number) => {
+      pan = clampPan(value);
+      coverImage.style.setProperty("--th-cover-pan", `${pan.toFixed(3)}%`);
+    };
+    const overflowWidth = () => {
+      const rect = cover.getBoundingClientRect();
+      return Math.max(1, rect.height * (1672 / 941) - rect.width);
+    };
+
+    const tick = (now: number) => {
+      const delta = Math.min(64, now - lastTime);
+      lastTime = now;
+
+      if (isMobilePan() && !prefersReducedMotion && !dragging) {
+        phase += direction * (delta / 24000);
+        if (phase >= 1) {
+          phase = 1;
+          direction = -1;
+        } else if (phase <= 0) {
+          phase = 0;
+          direction = 1;
+        }
+        setPan(easeInOutSine(phase) * 100);
+      }
+
+      frame = window.requestAnimationFrame(tick);
+    };
+
+    const stopDrag = () => {
+      if (!dragging) return;
+      dragging = false;
+      pointerId = -1;
+      lastTime = performance.now();
+    };
+
+    cover.addEventListener("pointerdown", (event) => {
+      if (!isMobilePan() || event.pointerType === "mouse") return;
+      if ((event.target as Element | null)?.closest("a, button")) return;
+      dragging = true;
+      pointerId = event.pointerId;
+      lastX = event.clientX;
+      cover.setPointerCapture(pointerId);
+    });
+
+    cover.addEventListener("pointermove", (event) => {
+      if (!dragging || event.pointerId !== pointerId) return;
+      const dx = event.clientX - lastX;
+      lastX = event.clientX;
+      setPan(pan - (dx / overflowWidth()) * 100);
+      phase = inverseEaseInOutSine(pan / 100);
+    });
+
+    cover.addEventListener("pointerup", stopDrag);
+    cover.addEventListener("pointercancel", stopDrag);
+    window.addEventListener("resize", () => setPan(pan));
+
+    setPan(0);
+    frame = window.requestAnimationFrame(tick);
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        window.cancelAnimationFrame(frame);
+      } else {
+        lastTime = performance.now();
+        frame = window.requestAnimationFrame(tick);
+      }
+    });
+  }
+
+  function applyHomeStoryProgress() {
+    const root = document.querySelector<HTMLElement>("[data-story-progress]");
+    const target = root?.querySelector<HTMLElement>("[data-story-completed-latest]");
+    if (!root || !target) return;
+
+    const storyIds = JSON.parse(root.dataset.storyIds ?? "[]") as string[];
+    const titles = JSON.parse(root.dataset.storyTitles ?? "{}") as Record<string, string>;
+    const progress = getStoryProgress(storyIds);
+    const latestCompletedId = [...progress.completedStoryIds].pop();
+    const latestCompletedTitle = latestCompletedId ? titles[latestCompletedId] : undefined;
+
+    target.textContent = latestCompletedTitle ?? "まだ完読なし";
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", applyHomeStoryProgress);
+  } else {
+    applyHomeStoryProgress();
+  }
+</script>

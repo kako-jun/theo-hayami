@@ -1,0 +1,3517 @@
+{
+  "_comment": "脚本ファイル（content/scripts/ からの相対パス）→ 挿入する栞の配置一覧（Issue #173 Phase A/B, Issue #176 で after_block→block に改名）。block は 1始まりの話者ブロック番号（`**話者**` 行の出現順）で、栞はそのブロックの語り始め（話者行の直前）に灯る。id は docs/05_philosophy/citations.json の id。1本あたり最大2箇所（レビューで担保）。scripts/apply-citations.mjs がこのファイルを読んで脚本MDに `[テロップ: ..., 種別=しおり]` を挿入する。",
+  "current/temperature.md": [
+    {
+      "block": 2,
+      "id": "kantia-アンチノミー"
+    },
+    {
+      "block": 3,
+      "id": "hue-習慣慣れ"
+    },
+    {
+      "block": 4,
+      "id": "kantia-超越論的仮象"
+    },
+    {
+      "block": 5,
+      "id": "hue-想像力"
+    },
+    {
+      "block": 10,
+      "id": "kantia-理性の理念と統制的使用"
+    }
+  ],
+  "current/ai-job.md": [
+    {
+      "block": 4,
+      "id": "kantia-現象"
+    },
+    {
+      "block": 6,
+      "id": "ou-知行合一"
+    },
+    {
+      "block": 7,
+      "id": "kantia-目的それ自体の法式"
+    },
+    {
+      "block": 10,
+      "id": "makiya-自前の武器"
+    },
+    {
+      "block": 16,
+      "id": "kantia-自律と他律"
+    },
+    {
+      "block": 17,
+      "id": "ou-事上磨錬"
+    },
+    {
+      "block": 18,
+      "id": "makiya-実効的真理"
+    }
+  ],
+  "current/finite-life.md": [
+    {
+      "block": 4,
+      "id": "kantia-現象"
+    },
+    {
+      "block": 5,
+      "id": "hue-想像力"
+    },
+    {
+      "block": 14,
+      "id": "ou-知行合一"
+    }
+  ],
+  "current/genius.md": [
+    {
+      "block": 3,
+      "id": "dekaris-方法的懐疑"
+    },
+    {
+      "block": 4,
+      "id": "kantia-天才"
+    },
+    {
+      "block": 8,
+      "id": "hue-趣味の繊細さ"
+    },
+    {
+      "block": 9,
+      "id": "dekaris-方法の四つの規則"
+    }
+  ],
+  "current/media-agitation.md": [
+    {
+      "block": 2,
+      "id": "dekaris-方法的懐疑"
+    },
+    {
+      "block": 3,
+      "id": "spino-人間の隷属"
+    },
+    {
+      "block": 5,
+      "id": "dekaris-方法の四つの規則"
+    },
+    {
+      "block": 12,
+      "id": "spino-感情"
+    },
+    {
+      "block": 17,
+      "id": "hue-習慣慣れ"
+    }
+  ],
+  "current/scandal.md": [
+    {
+      "block": 1,
+      "id": "dekaris-方法的懐疑"
+    },
+    {
+      "block": 2,
+      "id": "kantia-目的それ自体の法式"
+    },
+    {
+      "block": 6,
+      "id": "hue-比較の原理"
+    }
+  ],
+  "current/unpersuadable.md": [
+    {
+      "block": 5,
+      "id": "hegru-矛盾"
+    },
+    {
+      "block": 6,
+      "id": "spino-愛"
+    },
+    {
+      "block": 7,
+      "id": "aristo-エンテュメーマと弁論の三類型"
+    },
+    {
+      "block": 8,
+      "id": "hegru-規定的否定"
+    },
+    {
+      "block": 9,
+      "id": "spino-感情"
+    },
+    {
+      "block": 14,
+      "id": "spino-思想言論の自由"
+    },
+    {
+      "block": 16,
+      "id": "hegru-止揚"
+    }
+  ],
+  "current/wc-luck.md": [
+    {
+      "block": 3,
+      "id": "makiya-フォルトゥナ"
+    },
+    {
+      "block": 5,
+      "id": "makiya-プルデンツァ"
+    },
+    {
+      "block": 6,
+      "id": "spino-必然性決定論"
+    },
+    {
+      "block": 8,
+      "id": "spino-感情"
+    },
+    {
+      "block": 9,
+      "id": "ou-良知"
+    },
+    {
+      "block": 11,
+      "id": "ou-事上磨錬"
+    },
+    {
+      "block": 12,
+      "id": "makiya-オッカジオーネ"
+    }
+  ],
+  "current/youtube-monetization.md": [
+    {
+      "block": 2,
+      "id": "makiya-実効的真理"
+    },
+    {
+      "block": 18,
+      "id": "makiya-フォルトゥナ"
+    },
+    {
+      "block": 19,
+      "id": "aristo-可能態と現実態"
+    },
+    {
+      "block": 20,
+      "id": "hue-習慣慣れ"
+    },
+    {
+      "block": 21,
+      "id": "makiya-オッカジオーネ"
+    },
+    {
+      "block": 22,
+      "id": "aristo-四原因"
+    },
+    {
+      "block": 23,
+      "id": "hue-帰納の問題"
+    },
+    {
+      "block": 24,
+      "id": "makiya-ヴィルトゥ"
+    },
+    {
+      "block": 25,
+      "id": "aristo-エウダイモニア"
+    }
+  ],
+  "main/ohako-dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-夢の論証"
+    },
+    {
+      "block": 7,
+      "id": "dekaris-誇張的懐疑"
+    },
+    {
+      "block": 11,
+      "id": "dekaris-コギト"
+    },
+    {
+      "block": 14,
+      "id": "dekaris-方法的懐疑"
+    }
+  ],
+  "main/ohako-hegru.md": [
+    {
+      "block": 9,
+      "id": "hegru-止揚"
+    },
+    {
+      "block": 11,
+      "id": "hegru-矛盾"
+    }
+  ],
+  "main/ohako-hue.md": [
+    {
+      "block": 7,
+      "id": "hue-帰納の問題"
+    },
+    {
+      "block": 9,
+      "id": "hue-習慣慣れ"
+    }
+  ],
+  "main/ohako-kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-現象"
+    },
+    {
+      "block": 9,
+      "id": "kantia-物自体"
+    }
+  ],
+  "main/ohako-makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-実効的真理"
+    }
+  ],
+  "main/ohako-ou.md": [
+    {
+      "block": 11,
+      "id": "ou-知は行の始め行は知の成"
+    },
+    {
+      "block": 15,
+      "id": "ou-知行合一"
+    }
+  ],
+  "main/ohako-spino.md": [
+    {
+      "block": 7,
+      "id": "spino-様態"
+    },
+    {
+      "block": 9,
+      "id": "spino-産出する自然"
+    }
+  ],
+  "free/ai__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-友愛"
+    }
+  ],
+  "free/aseri__aristo.md": [
+    {
+      "block": 9,
+      "id": "aristo-場所と自然な場所"
+    }
+  ],
+  "free/atarimae__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-第一原理と知性的把握"
+    },
+    {
+      "block": 7,
+      "id": "aristo-矛盾律"
+    }
+  ],
+  "free/douchou__aristo.md": [
+    {
+      "block": 3,
+      "id": "aristo-弁証術と通念"
+    }
+  ],
+  "free/fuan__aristo.md": [
+    {
+      "block": 3,
+      "id": "aristo-無限"
+    }
+  ],
+  "free/fushin__aristo.md": [
+    {
+      "block": 3,
+      "id": "aristo-帰納"
+    }
+  ],
+  "free/gensou__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-想像"
+    }
+  ],
+  "free/gouman__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-配分的正義"
+    }
+  ],
+  "free/henka__aristo.md": [
+    {
+      "block": 7,
+      "id": "aristo-自然"
+    }
+  ],
+  "free/ikari__aristo.md": [
+    {
+      "block": 6,
+      "id": "aristo-中庸"
+    }
+  ],
+  "free/imi__aristo.md": [
+    {
+      "block": 9,
+      "id": "aristo-目的論"
+    },
+    {
+      "block": 11,
+      "id": "aristo-機能論証"
+    }
+  ],
+  "free/izon__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-習慣づけと性向"
+    }
+  ],
+  "free/jikan__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-時間"
+    }
+  ],
+  "free/jiyuu__aristo.md": [
+    {
+      "block": 3,
+      "id": "aristo-自発的"
+    }
+  ],
+  "free/kitai__aristo.md": [
+    {
+      "block": 3,
+      "id": "aristo-詩と歴史"
+    }
+  ],
+  "free/kodoku__aristo.md": [
+    {
+      "block": 9,
+      "id": "aristo-政治的動物"
+    }
+  ],
+  "free/koufuku__aristo.md": [
+    {
+      "block": 3,
+      "id": "aristo-エウダイモニア"
+    },
+    {
+      "block": 11,
+      "id": "aristo-習慣づけと性向"
+    }
+  ],
+  "free/koukai__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-逆転と認知"
+    }
+  ],
+  "free/mayoi__aristo.md": [
+    {
+      "block": 9,
+      "id": "aristo-三段論法"
+    }
+  ],
+  "free/mie__aristo.md": [
+    {
+      "block": 7,
+      "id": "aristo-機能論証"
+    }
+  ],
+  "free/moke__aristo.md": [
+    {
+      "block": 7,
+      "id": "aristo-中庸"
+    }
+  ],
+  "free/mujun__aristo.md": [
+    {
+      "block": 3,
+      "id": "aristo-矛盾律"
+    }
+  ],
+  "free/namake__aristo.md": [
+    {
+      "block": 7,
+      "id": "aristo-欲求"
+    }
+  ],
+  "free/oi__aristo.md": [
+    {
+      "block": 6,
+      "id": "aristo-可能態と現実態"
+    }
+  ],
+  "free/ronpa__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-弁証術と通念"
+    }
+  ],
+  "free/shi__aristo.md": [
+    {
+      "block": 7,
+      "id": "aristo-魂"
+    }
+  ],
+  "free/shihai__aristo.md": [
+    {
+      "block": 9,
+      "id": "aristo-不動の動者"
+    }
+  ],
+  "free/shuuchaku__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-本質"
+    }
+  ],
+  "free/soushitsu__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-死んだ手の同名異義"
+    }
+  ],
+  "free/tadashisa__aristo.md": [
+    {
+      "block": 9,
+      "id": "aristo-思慮"
+    }
+  ],
+  "free/taikutsu__aristo.md": [
+    {
+      "block": 3,
+      "id": "aristo-観想"
+    }
+  ],
+  "free/uso__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-ミメーシス"
+    }
+  ],
+  "free/wakattete__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-アクラシア"
+    },
+    {
+      "block": 11,
+      "id": "aristo-習慣づけと性向"
+    }
+  ],
+  "free/yurushi__aristo.md": [
+    {
+      "block": 7,
+      "id": "aristo-カタルシス"
+    }
+  ],
+  "free/zaiakukan__aristo.md": [
+    {
+      "block": 3,
+      "id": "aristo-ハマルティア"
+    }
+  ],
+  "free/ai__hegru.md": [
+    {
+      "block": 5,
+      "id": "hegru-疎外外化"
+    },
+    {
+      "block": 11,
+      "id": "hegru-家族市民社会国家"
+    }
+  ],
+  "free/aseri__hegru.md": [
+    {
+      "block": 11,
+      "id": "hegru-世界史的個人"
+    }
+  ],
+  "free/atarimae__hegru.md": [
+    {
+      "block": 10,
+      "id": "hegru-感覚的確信"
+    },
+    {
+      "block": 13,
+      "id": "hegru-止揚"
+    }
+  ],
+  "free/douchou__hegru.md": [
+    {
+      "block": 3,
+      "id": "hegru-人倫"
+    }
+  ],
+  "free/fuan__hegru.md": [
+    {
+      "block": 5,
+      "id": "hegru-ミネルヴァの梟"
+    }
+  ],
+  "free/fukushuu__hegru.md": [
+    {
+      "block": 7,
+      "id": "hegru-抽象法道徳人倫"
+    }
+  ],
+  "free/fushin__hegru.md": [
+    {
+      "block": 5,
+      "id": "hegru-思弁的なもの"
+    },
+    {
+      "block": 11,
+      "id": "hegru-矛盾"
+    }
+  ],
+  "free/gensou__hegru.md": [
+    {
+      "block": 10,
+      "id": "hegru-絶対知"
+    },
+    {
+      "block": 14,
+      "id": "hegru-止揚"
+    }
+  ],
+  "free/gouman__hegru.md": [
+    {
+      "block": 9,
+      "id": "hegru-具体的普遍"
+    }
+  ],
+  "free/henka__hegru.md": [
+    {
+      "block": 5,
+      "id": "hegru-意識の経験の学"
+    }
+  ],
+  "free/ikari__hegru.md": [
+    {
+      "block": 6,
+      "id": "hegru-疎外外化"
+    }
+  ],
+  "free/imi__hegru.md": [
+    {
+      "block": 9,
+      "id": "hegru-世界精神"
+    }
+  ],
+  "free/izon__hegru.md": [
+    {
+      "block": 9,
+      "id": "hegru-真無限と悪無限"
+    }
+  ],
+  "free/jikan__hegru.md": [
+    {
+      "block": 7,
+      "id": "hegru-止揚"
+    }
+  ],
+  "free/jiyuu__hegru.md": [
+    {
+      "block": 7,
+      "id": "hegru-自由の意識の進歩"
+    }
+  ],
+  "free/kitai__hegru.md": [
+    {
+      "block": 7,
+      "id": "hegru-表象"
+    }
+  ],
+  "free/kodoku__hegru.md": [
+    {
+      "block": 5,
+      "id": "hegru-精神"
+    }
+  ],
+  "free/koufuku__hegru.md": [
+    {
+      "block": 7,
+      "id": "hegru-美理念の感性的顕現"
+    }
+  ],
+  "free/koukai__hegru.md": [
+    {
+      "block": 9,
+      "id": "hegru-根拠"
+    }
+  ],
+  "free/mayoi__hegru.md": [
+    {
+      "block": 10,
+      "id": "hegru-止揚"
+    },
+    {
+      "block": 12,
+      "id": "hegru-概念判断推論"
+    }
+  ],
+  "free/mie__hegru.md": [
+    {
+      "block": 9,
+      "id": "hegru-本質仮象反省"
+    }
+  ],
+  "free/moke__hegru.md": [
+    {
+      "block": 6,
+      "id": "hegru-理性の狡知"
+    }
+  ],
+  "free/namake__hegru.md": [
+    {
+      "block": 5,
+      "id": "hegru-質量度"
+    }
+  ],
+  "free/netami__hegru.md": [
+    {
+      "block": 6,
+      "id": "hegru-主と奴"
+    },
+    {
+      "block": 8,
+      "id": "hegru-承認"
+    }
+  ],
+  "free/oi__hegru.md": [
+    {
+      "block": 7,
+      "id": "hegru-有無成"
+    },
+    {
+      "block": 9,
+      "id": "hegru-止揚"
+    }
+  ],
+  "free/shi__hegru.md": [
+    {
+      "block": 8,
+      "id": "hegru-規定的否定"
+    }
+  ],
+  "free/shihai__hegru.md": [
+    {
+      "block": 9,
+      "id": "hegru-承認"
+    },
+    {
+      "block": 11,
+      "id": "hegru-自由意志"
+    }
+  ],
+  "free/shuuchaku__hegru.md": [
+    {
+      "block": 7,
+      "id": "hegru-定有或るもの"
+    }
+  ],
+  "free/soushitsu__hegru.md": [
+    {
+      "block": 9,
+      "id": "hegru-即自対自即且対自"
+    }
+  ],
+  "free/tadashisa__hegru.md": [
+    {
+      "block": 6,
+      "id": "hegru-理性的なものは現実的現実的なものは理性的"
+    }
+  ],
+  "free/taikutsu__hegru.md": [
+    {
+      "block": 9,
+      "id": "hegru-理性"
+    }
+  ],
+  "free/uso__hegru.md": [
+    {
+      "block": 10,
+      "id": "hegru-承認"
+    }
+  ],
+  "free/wakeru__hegru.md": [
+    {
+      "block": 13,
+      "id": "hegru-本質仮象反省"
+    }
+  ],
+  "free/yurushi__hegru.md": [
+    {
+      "block": 3,
+      "id": "hegru-止揚"
+    },
+    {
+      "block": 9,
+      "id": "hegru-和解"
+    }
+  ],
+  "free/zaiakukan__hegru.md": [
+    {
+      "block": 5,
+      "id": "hegru-不幸な意識"
+    },
+    {
+      "block": 9,
+      "id": "hegru-疎外外化"
+    },
+    {
+      "block": 11,
+      "id": "hegru-止揚"
+    }
+  ],
+  "free/ai__kantia.md": [
+    {
+      "block": 9,
+      "id": "kantia-神の存在証明批判"
+    }
+  ],
+  "free/aseri__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-最高善"
+    }
+  ],
+  "free/atarimae__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-コペルニクス的転回"
+    }
+  ],
+  "free/douchou__kantia.md": [
+    {
+      "block": 13,
+      "id": "kantia-共通感覚"
+    }
+  ],
+  "free/fuan__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-超越論的仮象"
+    }
+  ],
+  "free/fukushuu__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-普遍化の法式"
+    }
+  ],
+  "free/fushin__kantia.md": [
+    {
+      "block": 5,
+      "id": "kantia-永遠平和"
+    }
+  ],
+  "free/gensou__kantia.md": [
+    {
+      "block": 3,
+      "id": "kantia-現象"
+    },
+    {
+      "block": 5,
+      "id": "kantia-物自体"
+    },
+    {
+      "block": 9,
+      "id": "kantia-超越論的観念論"
+    }
+  ],
+  "free/gouman__kantia.md": [
+    {
+      "block": 5,
+      "id": "kantia-目的それ自体の法式"
+    },
+    {
+      "block": 12,
+      "id": "kantia-普遍化の法式"
+    },
+    {
+      "block": 14,
+      "id": "kantia-目的の王国"
+    }
+  ],
+  "free/henka__kantia.md": [
+    {
+      "block": 9,
+      "id": "kantia-根本悪"
+    },
+    {
+      "block": 11,
+      "id": "kantia-道徳的回心と理性宗教"
+    }
+  ],
+  "free/ikari__kantia.md": [
+    {
+      "block": 9,
+      "id": "kantia-自律と他律"
+    }
+  ],
+  "free/imi__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-自然目的としての有機体"
+    }
+  ],
+  "free/izon__kantia.md": [
+    {
+      "block": 9,
+      "id": "kantia-因果性への回答"
+    }
+  ],
+  "free/jikan__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-純粋直観としての空間と時間"
+    }
+  ],
+  "free/jiyuu__kantia.md": [
+    {
+      "block": 11,
+      "id": "kantia-意志の自由"
+    }
+  ],
+  "free/kitai__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-理性の理念と統制的使用"
+    }
+  ],
+  "free/kodoku__kantia.md": [
+    {
+      "block": 3,
+      "id": "kantia-非社交的社交性"
+    }
+  ],
+  "free/koufuku__kantia.md": [
+    {
+      "block": 5,
+      "id": "kantia-善意志"
+    }
+  ],
+  "free/koukai__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-構想力"
+    }
+  ],
+  "free/mayoi__kantia.md": [
+    {
+      "block": 8,
+      "id": "kantia-反省的判断力"
+    },
+    {
+      "block": 13,
+      "id": "kantia-啓蒙"
+    }
+  ],
+  "free/mie__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-義務"
+    }
+  ],
+  "free/moke__kantia.md": [
+    {
+      "block": 3,
+      "id": "kantia-仮言命法"
+    },
+    {
+      "block": 9,
+      "id": "kantia-定言命法"
+    }
+  ],
+  "free/mujun__kantia.md": [
+    {
+      "block": 3,
+      "id": "kantia-アンチノミー"
+    }
+  ],
+  "free/netami__kantia.md": [
+    {
+      "block": 9,
+      "id": "kantia-尊厳と価格"
+    },
+    {
+      "block": 11,
+      "id": "kantia-目的それ自体の法式"
+    },
+    {
+      "block": 13,
+      "id": "kantia-自律と他律"
+    },
+    {
+      "block": 15,
+      "id": "kantia-目的の王国"
+    }
+  ],
+  "free/namake__kantia.md": [
+    {
+      "block": 3,
+      "id": "kantia-実用的見地の人間学"
+    }
+  ],
+  "free/oi__kantia.md": [
+    {
+      "block": 3,
+      "id": "kantia-現象"
+    },
+    {
+      "block": 5,
+      "id": "kantia-純粋直観としての空間と時間"
+    },
+    {
+      "block": 7,
+      "id": "kantia-超越論的統覚"
+    },
+    {
+      "block": 14,
+      "id": "kantia-誤謬推理"
+    }
+  ],
+  "free/ronpa__kantia.md": [
+    {
+      "block": 9,
+      "id": "kantia-啓蒙"
+    }
+  ],
+  "free/shi__kantia.md": [
+    {
+      "block": 3,
+      "id": "kantia-物自体"
+    },
+    {
+      "block": 9,
+      "id": "kantia-実践理性の要請"
+    }
+  ],
+  "free/shihai__kantia.md": [
+    {
+      "block": 5,
+      "id": "kantia-法論と徳論"
+    }
+  ],
+  "free/shuuchaku__kantia.md": [
+    {
+      "block": 5,
+      "id": "kantia-趣味判断と無関心の満足"
+    }
+  ],
+  "free/soushitsu__kantia.md": [
+    {
+      "block": 11,
+      "id": "kantia-美と崇高"
+    }
+  ],
+  "free/tadashisa__kantia.md": [
+    {
+      "block": 9,
+      "id": "kantia-アプリオリ"
+    },
+    {
+      "block": 11,
+      "id": "kantia-普遍化の法式"
+    }
+  ],
+  "free/taikutsu__kantia.md": [
+    {
+      "block": 9,
+      "id": "kantia-目的なき合目的性"
+    }
+  ],
+  "free/wakattete__kantia.md": [
+    {
+      "block": 9,
+      "id": "kantia-根本悪"
+    },
+    {
+      "block": 11,
+      "id": "kantia-道徳的回心と理性宗教"
+    }
+  ],
+  "free/yurushi__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-現象"
+    },
+    {
+      "block": 9,
+      "id": "kantia-超越論的仮象"
+    }
+  ],
+  "free/zaiakukan__kantia.md": [
+    {
+      "block": 7,
+      "id": "kantia-美と崇高"
+    },
+    {
+      "block": 9,
+      "id": "kantia-道徳法則への尊敬"
+    },
+    {
+      "block": 11,
+      "id": "kantia-普遍化の法式"
+    }
+  ],
+  "free/ai__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-六つの基本情念"
+    },
+    {
+      "block": 13,
+      "id": "dekaris-高邁"
+    }
+  ],
+  "free/aseri__dekaris.md": [
+    {
+      "block": 11,
+      "id": "dekaris-普遍数学"
+    }
+  ],
+  "free/atarimae__dekaris.md": [
+    {
+      "block": 11,
+      "id": "dekaris-枚挙"
+    }
+  ],
+  "free/douchou__dekaris.md": [
+    {
+      "block": 3,
+      "id": "dekaris-機械論的自然観"
+    },
+    {
+      "block": 7,
+      "id": "dekaris-微粒子論と三元素"
+    },
+    {
+      "block": 11,
+      "id": "dekaris-心身二元論"
+    },
+    {
+      "block": 13,
+      "id": "dekaris-自由意志"
+    }
+  ],
+  "free/fuan__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-渦動説"
+    }
+  ],
+  "free/fukushuu__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-六つの基本情念"
+    }
+  ],
+  "free/fushin__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-欺く神悪霊"
+    },
+    {
+      "block": 13,
+      "id": "dekaris-欺かない神"
+    }
+  ],
+  "free/gouman__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-良識"
+    }
+  ],
+  "free/henka__dekaris.md": [
+    {
+      "block": 9,
+      "id": "dekaris-実体属性様態"
+    }
+  ],
+  "free/ikari__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-身体機械"
+    },
+    {
+      "block": 7,
+      "id": "dekaris-情念"
+    }
+  ],
+  "free/imi__dekaris.md": [
+    {
+      "block": 12,
+      "id": "dekaris-神の因果論証"
+    }
+  ],
+  "free/izon__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-松果腺"
+    }
+  ],
+  "free/jikan__dekaris.md": [
+    {
+      "block": 7,
+      "id": "dekaris-単純本性"
+    }
+  ],
+  "free/jiyuu__dekaris.md": [
+    {
+      "block": 7,
+      "id": "dekaris-自由意志"
+    },
+    {
+      "block": 15,
+      "id": "dekaris-誤謬の理論"
+    }
+  ],
+  "free/kitai__dekaris.md": [
+    {
+      "block": 3,
+      "id": "dekaris-六つの基本情念"
+    }
+  ],
+  "free/kodoku__dekaris.md": [
+    {
+      "block": 7,
+      "id": "dekaris-心身合一"
+    }
+  ],
+  "free/koufuku__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-六つの基本情念"
+    },
+    {
+      "block": 9,
+      "id": "dekaris-高邁"
+    }
+  ],
+  "free/koukai__dekaris.md": [
+    {
+      "block": 3,
+      "id": "dekaris-六つの基本情念"
+    }
+  ],
+  "free/mayoi__dekaris.md": [
+    {
+      "block": 7,
+      "id": "dekaris-方法の四つの規則"
+    }
+  ],
+  "free/mie__dekaris.md": [
+    {
+      "block": 7,
+      "id": "dekaris-観念の三種"
+    }
+  ],
+  "free/moke__dekaris.md": [
+    {
+      "block": 7,
+      "id": "dekaris-暫定道徳"
+    }
+  ],
+  "free/mujun__dekaris.md": [
+    {
+      "block": 9,
+      "id": "dekaris-誤謬の理論"
+    }
+  ],
+  "free/namake__dekaris.md": [
+    {
+      "block": 7,
+      "id": "dekaris-運動法則と運動量保存"
+    }
+  ],
+  "free/netami__dekaris.md": [
+    {
+      "block": 9,
+      "id": "dekaris-高邁"
+    }
+  ],
+  "free/ronpa__dekaris.md": [
+    {
+      "block": 11,
+      "id": "dekaris-明晰判明"
+    }
+  ],
+  "free/shi__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-身体機械"
+    },
+    {
+      "block": 9,
+      "id": "dekaris-思考する実体"
+    }
+  ],
+  "free/shihai__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-充満と真空否定"
+    },
+    {
+      "block": 7,
+      "id": "dekaris-運動法則と運動量保存"
+    }
+  ],
+  "free/shuuchaku__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-延長する実体"
+    }
+  ],
+  "free/soushitsu__dekaris.md": [
+    {
+      "block": 7,
+      "id": "dekaris-蜜蝋の分析"
+    }
+  ],
+  "free/tadashisa__dekaris.md": [
+    {
+      "block": 7,
+      "id": "dekaris-神の存在論的証明"
+    },
+    {
+      "block": 13,
+      "id": "dekaris-方法的懐疑"
+    }
+  ],
+  "free/taikutsu__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-六つの基本情念"
+    }
+  ],
+  "free/uso__dekaris.md": [
+    {
+      "block": 13,
+      "id": "dekaris-心身二元論"
+    }
+  ],
+  "free/wakattete__dekaris.md": [
+    {
+      "block": 7,
+      "id": "dekaris-情念"
+    },
+    {
+      "block": 11,
+      "id": "dekaris-動物精気"
+    }
+  ],
+  "free/wakeru__dekaris.md": [
+    {
+      "block": 5,
+      "id": "dekaris-延長する実体"
+    },
+    {
+      "block": 9,
+      "id": "dekaris-思考する実体"
+    }
+  ],
+  "free/yurushi__dekaris.md": [
+    {
+      "block": 9,
+      "id": "dekaris-誤謬の理論"
+    }
+  ],
+  "free/zaiakukan__dekaris.md": [
+    {
+      "block": 9,
+      "id": "dekaris-デカルトの循環"
+    }
+  ],
+  "free/ai__spino.md": [
+    {
+      "block": 3,
+      "id": "spino-愛"
+    }
+  ],
+  "free/aseri__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-感情の定義全48"
+    },
+    {
+      "block": 7,
+      "id": "spino-コナトゥス"
+    }
+  ],
+  "free/atarimae__spino.md": [
+    {
+      "block": 9,
+      "id": "spino-第一種想像知"
+    },
+    {
+      "block": 11,
+      "id": "spino-妥当"
+    }
+  ],
+  "free/fuan__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-第一種想像知"
+    }
+  ],
+  "free/fukushuu__spino.md": [
+    {
+      "block": 3,
+      "id": "spino-感情の定義全48"
+    }
+  ],
+  "free/fushin__spino.md": [
+    {
+      "block": 15,
+      "id": "spino-社会契約国家"
+    }
+  ],
+  "free/gensou__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-第一種想像知"
+    },
+    {
+      "block": 7,
+      "id": "spino-第二種理性知"
+    },
+    {
+      "block": 9,
+      "id": "spino-観念"
+    }
+  ],
+  "free/gouman__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-高慢"
+    }
+  ],
+  "free/henka__spino.md": [
+    {
+      "block": 9,
+      "id": "spino-徳力"
+    }
+  ],
+  "free/ikari__spino.md": [
+    {
+      "block": 7,
+      "id": "spino-感情"
+    },
+    {
+      "block": 11,
+      "id": "spino-妥当"
+    }
+  ],
+  "free/imi__spino.md": [
+    {
+      "block": 7,
+      "id": "spino-必然性決定論"
+    }
+  ],
+  "free/izon__spino.md": [
+    {
+      "block": 7,
+      "id": "spino-人間の隷属"
+    }
+  ],
+  "free/jikan__spino.md": [
+    {
+      "block": 7,
+      "id": "spino-無限と永遠"
+    },
+    {
+      "block": 9,
+      "id": "spino-永遠の相のもとに"
+    }
+  ],
+  "free/jiyuu__spino.md": [
+    {
+      "block": 3,
+      "id": "spino-必然性決定論"
+    },
+    {
+      "block": 7,
+      "id": "spino-自由自由な人"
+    }
+  ],
+  "free/kitai__spino.md": [
+    {
+      "block": 7,
+      "id": "spino-希望"
+    }
+  ],
+  "free/kodoku__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-実体"
+    },
+    {
+      "block": 7,
+      "id": "spino-様態"
+    }
+  ],
+  "free/koufuku__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-至福"
+    }
+  ],
+  "free/koukai__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-必然性決定論"
+    },
+    {
+      "block": 9,
+      "id": "spino-後悔"
+    }
+  ],
+  "free/mayoi__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-第一種想像知"
+    },
+    {
+      "block": 9,
+      "id": "spino-第二種理性知"
+    }
+  ],
+  "free/mie__spino.md": [
+    {
+      "block": 9,
+      "id": "spino-名誉虚栄"
+    },
+    {
+      "block": 11,
+      "id": "spino-自己満足"
+    }
+  ],
+  "free/moke__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-コナトゥス"
+    },
+    {
+      "block": 7,
+      "id": "spino-徳力"
+    }
+  ],
+  "free/mujun__spino.md": [
+    {
+      "block": 9,
+      "id": "spino-必然性決定論"
+    }
+  ],
+  "free/namake__spino.md": [
+    {
+      "block": 7,
+      "id": "spino-喜び"
+    },
+    {
+      "block": 9,
+      "id": "spino-悲しみ"
+    }
+  ],
+  "free/netami__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-嫉妬"
+    },
+    {
+      "block": 7,
+      "id": "spino-感情"
+    }
+  ],
+  "free/oi__spino.md": [
+    {
+      "block": 9,
+      "id": "spino-永遠の相のもとに"
+    }
+  ],
+  "free/ronpa__spino.md": [
+    {
+      "block": 11,
+      "id": "spino-自己満足"
+    }
+  ],
+  "free/shihai__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-思想言論の自由"
+    },
+    {
+      "block": 13,
+      "id": "spino-必然性決定論"
+    }
+  ],
+  "free/shuuchaku__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-感情の定義全48"
+    },
+    {
+      "block": 13,
+      "id": "spino-徳力"
+    }
+  ],
+  "free/soushitsu__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-感情の定義全48"
+    }
+  ],
+  "free/tadashisa__spino.md": [
+    {
+      "block": 7,
+      "id": "spino-共通概念"
+    },
+    {
+      "block": 11,
+      "id": "spino-第二種理性知"
+    }
+  ],
+  "free/taikutsu__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-喜び"
+    }
+  ],
+  "free/uso__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-精神身体の観念"
+    }
+  ],
+  "free/wakattete__spino.md": [
+    {
+      "block": 2,
+      "id": "spino-第一種想像知"
+    },
+    {
+      "block": 6,
+      "id": "spino-第三種直観知"
+    }
+  ],
+  "free/wakeru__spino.md": [
+    {
+      "block": 11,
+      "id": "spino-様態"
+    }
+  ],
+  "free/yurushi__spino.md": [
+    {
+      "block": 5,
+      "id": "spino-愛"
+    },
+    {
+      "block": 11,
+      "id": "spino-徳力"
+    }
+  ],
+  "free/zaiakukan__spino.md": [
+    {
+      "block": 9,
+      "id": "spino-後悔"
+    },
+    {
+      "block": 11,
+      "id": "spino-徳力"
+    }
+  ],
+  "free/ai__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-恐れられるか愛されるか"
+    }
+  ],
+  "free/aseri__makiya.md": [
+    {
+      "block": 3,
+      "id": "makiya-独裁官"
+    }
+  ],
+  "free/atarimae__makiya.md": [
+    {
+      "block": 3,
+      "id": "makiya-コルツィオーネ"
+    },
+    {
+      "block": 11,
+      "id": "makiya-原点回帰"
+    }
+  ],
+  "free/douchou__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-中立の禁"
+    }
+  ],
+  "free/fuan__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-ヴィヴェレシクーロ"
+    },
+    {
+      "block": 13,
+      "id": "makiya-プルデンツァ"
+    }
+  ],
+  "free/fukushuu__makiya.md": [
+    {
+      "block": 3,
+      "id": "makiya-残虐の善用"
+    }
+  ],
+  "free/fushin__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-傭兵と援軍"
+    },
+    {
+      "block": 7,
+      "id": "makiya-自前の武器"
+    }
+  ],
+  "free/gensou__makiya.md": [
+    {
+      "block": 3,
+      "id": "makiya-実効的真理"
+    },
+    {
+      "block": 7,
+      "id": "makiya-マンドラゴラ的シニシズム"
+    }
+  ],
+  "free/gouman__makiya.md": [
+    {
+      "block": 9,
+      "id": "makiya-民衆の知恵"
+    }
+  ],
+  "free/henka__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-オルディーニ"
+    },
+    {
+      "block": 11,
+      "id": "makiya-原点回帰"
+    }
+  ],
+  "free/ikari__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-フォルトゥナ"
+    }
+  ],
+  "free/imi__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-実効的真理"
+    },
+    {
+      "block": 7,
+      "id": "makiya-宗教の政治利用"
+    }
+  ],
+  "free/izon__makiya.md": [
+    {
+      "block": 9,
+      "id": "makiya-オツィオ"
+    }
+  ],
+  "free/jikan__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-政体循環"
+    }
+  ],
+  "free/jiyuu__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-ヴィヴェレシクーロ"
+    },
+    {
+      "block": 7,
+      "id": "makiya-ヴィヴェレリベロ"
+    }
+  ],
+  "free/kitai__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-人間性の不変"
+    }
+  ],
+  "free/kodoku__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-新君主"
+    }
+  ],
+  "free/koufuku__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-混合政体"
+    }
+  ],
+  "free/koukai__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-原点回帰"
+    }
+  ],
+  "free/mayoi__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-規律と歩兵優位"
+    }
+  ],
+  "free/mie__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-寛大と吝嗇"
+    }
+  ],
+  "free/mujun__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-ライオンと狐"
+    },
+    {
+      "block": 7,
+      "id": "makiya-ネチェシタ"
+    },
+    {
+      "block": 11,
+      "id": "makiya-プルデンツァ"
+    }
+  ],
+  "free/namake__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-戦争の技術"
+    }
+  ],
+  "free/netami__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-ウモーリ"
+    }
+  ],
+  "free/oi__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-プルデンツァ"
+    },
+    {
+      "block": 9,
+      "id": "makiya-フォルトゥナ"
+    },
+    {
+      "block": 11,
+      "id": "makiya-オッカジオーネ"
+    }
+  ],
+  "free/ronpa__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-実効的真理"
+    },
+    {
+      "block": 9,
+      "id": "makiya-恐れられるか愛されるか"
+    }
+  ],
+  "free/shi__makiya.md": [
+    {
+      "block": 2,
+      "id": "makiya-古代の模倣"
+    },
+    {
+      "block": 6,
+      "id": "makiya-グロリア"
+    },
+    {
+      "block": 8,
+      "id": "makiya-人間性の不変"
+    }
+  ],
+  "free/shihai__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-アンビツィオーネ"
+    }
+  ],
+  "free/shuuchaku__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-要塞"
+    }
+  ],
+  "free/soushitsu__makiya.md": [
+    {
+      "block": 3,
+      "id": "makiya-フォルトゥナ"
+    },
+    {
+      "block": 7,
+      "id": "makiya-ヴィルトゥ"
+    }
+  ],
+  "free/tadashisa__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-トゥムルティ"
+    }
+  ],
+  "free/taikutsu__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-キリスト教批判"
+    },
+    {
+      "block": 7,
+      "id": "makiya-オツィオ"
+    }
+  ],
+  "free/uso__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-偽装と韜晦"
+    },
+    {
+      "block": 7,
+      "id": "makiya-実効的真理"
+    }
+  ],
+  "free/wakattete__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-武装した予言者"
+    },
+    {
+      "block": 13,
+      "id": "makiya-自前の武器"
+    }
+  ],
+  "free/wakeru__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-党派徒党"
+    }
+  ],
+  "free/yurushi__makiya.md": [
+    {
+      "block": 5,
+      "id": "makiya-告発と中傷"
+    }
+  ],
+  "free/zaiakukan__makiya.md": [
+    {
+      "block": 7,
+      "id": "makiya-パトリア"
+    }
+  ],
+  "free/ai__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-悲劇のパラドックス"
+    }
+  ],
+  "free/aseri__hue.md": [
+    {
+      "block": 9,
+      "id": "hue-必然的結合"
+    }
+  ],
+  "free/douchou__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-黙約"
+    }
+  ],
+  "free/fuan__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-宗教の自然史"
+    }
+  ],
+  "free/fukushuu__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-正義は人為的徳"
+    }
+  ],
+  "free/fushin__hue.md": [
+    {
+      "block": 9,
+      "id": "hue-蓋然性"
+    },
+    {
+      "block": 13,
+      "id": "hue-奇跡論"
+    }
+  ],
+  "free/gensou__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-構想可能性原理"
+    },
+    {
+      "block": 9,
+      "id": "hue-ヒュームのフォーク"
+    }
+  ],
+  "free/gouman__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-印象と観念の二重関係"
+    },
+    {
+      "block": 9,
+      "id": "hue-誇りと卑下"
+    }
+  ],
+  "free/henka__hue.md": [
+    {
+      "block": 9,
+      "id": "hue-約束と義務"
+    }
+  ],
+  "free/ikari__hue.md": [
+    {
+      "block": 5,
+      "id": "hue-理性は情念の奴隷"
+    },
+    {
+      "block": 7,
+      "id": "hue-穏やかな情念と激しい情念"
+    },
+    {
+      "block": 11,
+      "id": "hue-共感"
+    }
+  ],
+  "free/imi__hue.md": [
+    {
+      "block": 9,
+      "id": "hue-デザイン論証批判"
+    }
+  ],
+  "free/izon__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-直接情念と間接情念"
+    }
+  ],
+  "free/jikan__hue.md": [
+    {
+      "block": 3,
+      "id": "hue-束理論"
+    },
+    {
+      "block": 9,
+      "id": "hue-付録の困惑"
+    }
+  ],
+  "free/jiyuu__hue.md": [
+    {
+      "block": 5,
+      "id": "hue-自由と必然の両立"
+    }
+  ],
+  "free/kitai__hue.md": [
+    {
+      "block": 9,
+      "id": "hue-帰納の問題"
+    },
+    {
+      "block": 12,
+      "id": "hue-習慣慣れ"
+    }
+  ],
+  "free/kodoku__hue.md": [
+    {
+      "block": 5,
+      "id": "hue-二次印象"
+    }
+  ],
+  "free/koufuku__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-効用"
+    }
+  ],
+  "free/koukai__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-蓋然性"
+    }
+  ],
+  "free/mayoi__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-趣味の標準"
+    },
+    {
+      "block": 9,
+      "id": "hue-真の判定者"
+    }
+  ],
+  "free/mie__hue.md": [
+    {
+      "block": 5,
+      "id": "hue-共感"
+    }
+  ],
+  "free/moke__hue.md": [
+    {
+      "block": 5,
+      "id": "hue-ヒュームの法則"
+    }
+  ],
+  "free/mujun__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-穏やかな情念と激しい情念"
+    }
+  ],
+  "free/namake__hue.md": [
+    {
+      "block": 5,
+      "id": "hue-信念"
+    }
+  ],
+  "free/netami__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-比較の原理"
+    },
+    {
+      "block": 11,
+      "id": "hue-共感"
+    }
+  ],
+  "free/oi__hue.md": [
+    {
+      "block": 11,
+      "id": "hue-人格の同一性は虚構"
+    },
+    {
+      "block": 16,
+      "id": "hue-付録の困惑"
+    }
+  ],
+  "free/ronpa__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-習慣慣れ"
+    },
+    {
+      "block": 9,
+      "id": "hue-理性は情念の奴隷"
+    }
+  ],
+  "free/shi__hue.md": [
+    {
+      "block": 6,
+      "id": "hue-模写原理"
+    }
+  ],
+  "free/shihai__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-統治は世論に立つ"
+    }
+  ],
+  "free/shuuchaku__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-観念連合の三原理"
+    }
+  ],
+  "free/soushitsu__hue.md": [
+    {
+      "block": 5,
+      "id": "hue-想像力"
+    }
+  ],
+  "free/tadashisa__hue.md": [
+    {
+      "block": 5,
+      "id": "hue-ヒュームのフォーク"
+    },
+    {
+      "block": 7,
+      "id": "hue-道徳判断は理性に由来しない"
+    },
+    {
+      "block": 9,
+      "id": "hue-是認と否認"
+    },
+    {
+      "block": 11,
+      "id": "hue-一般的視点"
+    }
+  ],
+  "free/taikutsu__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-趣味の繊細さ"
+    }
+  ],
+  "free/uso__hue.md": [
+    {
+      "block": 9,
+      "id": "hue-束理論"
+    }
+  ],
+  "free/wakattete__hue.md": [
+    {
+      "block": 11,
+      "id": "hue-理性は情念の奴隷"
+    }
+  ],
+  "free/wakeru__hue.md": [
+    {
+      "block": 9,
+      "id": "hue-単純と複合"
+    },
+    {
+      "block": 11,
+      "id": "hue-想像力"
+    }
+  ],
+  "free/yurushi__hue.md": [
+    {
+      "block": 9,
+      "id": "hue-一般的視点"
+    }
+  ],
+  "free/zaiakukan__hue.md": [
+    {
+      "block": 7,
+      "id": "hue-是認と否認"
+    },
+    {
+      "block": 9,
+      "id": "hue-一般的視点"
+    }
+  ],
+  "free/ai__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-良知"
+    },
+    {
+      "block": 9,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/aseri__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-省察克治"
+    }
+  ],
+  "free/atarimae__ou.md": [
+    {
+      "block": 11,
+      "id": "ou-竹を格す"
+    }
+  ],
+  "free/douchou__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-四有と四無"
+    },
+    {
+      "block": 11,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/fuan__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-立志は種養うは時を待つ"
+    }
+  ],
+  "free/fushin__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-朱子晩年定論"
+    },
+    {
+      "block": 7,
+      "id": "ou-一念発動即是行"
+    }
+  ],
+  "free/gensou__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-本心本体"
+    }
+  ],
+  "free/gouman__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-明徳と親民"
+    },
+    {
+      "block": 11,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/henka__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-為善去悪"
+    }
+  ],
+  "free/ikari__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-龍場の悟り"
+    },
+    {
+      "block": 9,
+      "id": "ou-事上磨錬"
+    }
+  ],
+  "free/izon__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-一念発動即是行"
+    },
+    {
+      "block": 11,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/jiyuu__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-致良知"
+    },
+    {
+      "block": 9,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/kitai__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-真知"
+    }
+  ],
+  "free/kodoku__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-明徳と親民"
+    },
+    {
+      "block": 11,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/koufuku__ou.md": [
+    {
+      "block": 9,
+      "id": "ou-良知は現成"
+    },
+    {
+      "block": 13,
+      "id": "ou-省察克治"
+    }
+  ],
+  "free/koukai__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-知は行の始め行は知の成"
+    },
+    {
+      "block": 11,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/mayoi__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-知行本一"
+    },
+    {
+      "block": 13,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/mie__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-誠意"
+    },
+    {
+      "block": 11,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/moke__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-立志"
+    }
+  ],
+  "free/mujun__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-事上磨錬"
+    }
+  ],
+  "free/namake__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-知は行の始め行は知の成"
+    },
+    {
+      "block": 7,
+      "id": "ou-真知"
+    }
+  ],
+  "free/netami__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-万物一体の仁"
+    },
+    {
+      "block": 11,
+      "id": "ou-本心本体"
+    }
+  ],
+  "free/oi__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-本心本体"
+    },
+    {
+      "block": 11,
+      "id": "ou-不動心"
+    }
+  ],
+  "free/ronpa__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-良知"
+    },
+    {
+      "block": 7,
+      "id": "ou-省察克治"
+    },
+    {
+      "block": 9,
+      "id": "ou-良知の自知"
+    }
+  ],
+  "free/shi__ou.md": [
+    {
+      "block": 6,
+      "id": "ou-万物一体の仁"
+    }
+  ],
+  "free/shihai__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-格物"
+    },
+    {
+      "block": 11,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/shuuchaku__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-無善無悪心之体"
+    },
+    {
+      "block": 11,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/soushitsu__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-静坐"
+    },
+    {
+      "block": 13,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/taikutsu__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-心外無理心外無物"
+    },
+    {
+      "block": 13,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/uso__ou.md": [
+    {
+      "block": 9,
+      "id": "ou-心即理"
+    }
+  ],
+  "free/wakeru__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-是非の心"
+    }
+  ],
+  "free/yurushi__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-正心"
+    },
+    {
+      "block": 9,
+      "id": "ou-知行合一"
+    }
+  ],
+  "main/act3-04.md": [
+    {
+      "block": 3,
+      "id": "dekaris-方法的懐疑"
+    },
+    {
+      "block": 4,
+      "id": "dekaris-誇張的懐疑"
+    }
+  ],
+  "main/act4-01.md": [
+    {
+      "block": 7,
+      "id": "ou-知行合一"
+    },
+    {
+      "block": 22,
+      "id": "makiya-実効的真理"
+    }
+  ],
+  "current-drafts/adhd.md": [
+    {
+      "block": 4,
+      "id": "dekaris-方法の四つの規則"
+    },
+    {
+      "block": 5,
+      "id": "hue-観念連合の三原理"
+    },
+    {
+      "block": 8,
+      "id": "hue-穏やかな情念と激しい情念"
+    },
+    {
+      "block": 9,
+      "id": "hegru-不幸な意識"
+    },
+    {
+      "block": 11,
+      "id": "hegru-主と奴"
+    }
+  ],
+  "current-drafts/aging-parents-remote.md": [
+    {
+      "block": 4,
+      "id": "aristo-魂の三能力"
+    },
+    {
+      "block": 5,
+      "id": "kantia-法論と徳論"
+    },
+    {
+      "block": 9,
+      "id": "ou-知は行の始め行は知の成"
+    }
+  ],
+  "current/ai-extinction.md": [
+    {
+      "block": 2,
+      "id": "kantia-現象"
+    },
+    {
+      "block": 3,
+      "id": "makiya-実効的真理"
+    },
+    {
+      "block": 4,
+      "id": "hegru-矛盾"
+    },
+    {
+      "block": 8,
+      "id": "kantia-自律と他律"
+    },
+    {
+      "block": 17,
+      "id": "hegru-止揚"
+    }
+  ],
+  "current-drafts/beyond-life.md": [
+    {
+      "block": 4,
+      "id": "hegru-理性の狡知"
+    },
+    {
+      "block": 9,
+      "id": "ou-一念発動即是行"
+    },
+    {
+      "block": 13,
+      "id": "hegru-ミネルヴァの梟"
+    },
+    {
+      "block": 17,
+      "id": "ou-明徳と親民"
+    }
+  ],
+  "current-drafts/birth-country.md": [
+    {
+      "block": 4,
+      "id": "hue-共感"
+    },
+    {
+      "block": 6,
+      "id": "spino-同情憐れみ"
+    },
+    {
+      "block": 7,
+      "id": "hue-一般的視点"
+    },
+    {
+      "block": 9,
+      "id": "spino-必然性決定論"
+    },
+    {
+      "block": 11,
+      "id": "spino-感情"
+    },
+    {
+      "block": 12,
+      "id": "kantia-目的それ自体の法式"
+    },
+    {
+      "block": 17,
+      "id": "spino-多数者の力"
+    }
+  ],
+  "current-drafts/birth-origin.md": [
+    {
+      "block": 2,
+      "id": "aristo-四原因"
+    },
+    {
+      "block": 3,
+      "id": "dekaris-方法的懐疑"
+    },
+    {
+      "block": 5,
+      "id": "aristo-習慣づけと性向"
+    },
+    {
+      "block": 8,
+      "id": "aristo-エウダイモニア"
+    },
+    {
+      "block": 14,
+      "id": "spino-徳力"
+    }
+  ],
+  "current-drafts/birth.md": [
+    {
+      "block": 2,
+      "id": "dekaris-情念"
+    },
+    {
+      "block": 4,
+      "id": "dekaris-高邁"
+    },
+    {
+      "block": 6,
+      "id": "dekaris-心身合一"
+    },
+    {
+      "block": 7,
+      "id": "ou-不動心"
+    },
+    {
+      "block": 10,
+      "id": "aristo-可能態と現実態"
+    },
+    {
+      "block": 19,
+      "id": "ou-惻隠の心"
+    }
+  ],
+  "current-drafts/cancel-apology.md": [
+    {
+      "block": 3,
+      "id": "kantia-義務"
+    },
+    {
+      "block": 4,
+      "id": "spino-後悔"
+    },
+    {
+      "block": 7,
+      "id": "spino-徳力"
+    },
+    {
+      "block": 12,
+      "id": "hegru-不幸な意識"
+    },
+    {
+      "block": 19,
+      "id": "hegru-和解"
+    }
+  ],
+  "current-drafts/child-bored.md": [
+    {
+      "block": 3,
+      "id": "hue-印象と観念"
+    },
+    {
+      "block": 7,
+      "id": "makiya-ネチェシタ"
+    },
+    {
+      "block": 11,
+      "id": "aristo-観想"
+    },
+    {
+      "block": 12,
+      "id": "hue-欠けた青の色合い"
+    }
+  ],
+  "current-drafts/child-lies.md": [
+    {
+      "block": 4,
+      "id": "hue-黙約"
+    },
+    {
+      "block": 11,
+      "id": "dekaris-欺く神悪霊"
+    },
+    {
+      "block": 16,
+      "id": "dekaris-欺かない神"
+    },
+    {
+      "block": 17,
+      "id": "ou-誠意"
+    }
+  ],
+  "current-drafts/competition.md": [
+    {
+      "block": 4,
+      "id": "aristo-習慣づけと性向"
+    },
+    {
+      "block": 6,
+      "id": "aristo-機能論証"
+    },
+    {
+      "block": 11,
+      "id": "dekaris-良識"
+    },
+    {
+      "block": 13,
+      "id": "dekaris-直観と演繹"
+    },
+    {
+      "block": 14,
+      "id": "ou-立志"
+    }
+  ],
+  "current/confession.md": [
+    {
+      "block": 2,
+      "id": "hegru-承認"
+    },
+    {
+      "block": 4,
+      "id": "ou-知行合一"
+    },
+    {
+      "block": 6,
+      "id": "aristo-思慮"
+    },
+    {
+      "block": 7,
+      "id": "hegru-矛盾"
+    },
+    {
+      "block": 9,
+      "id": "hegru-主と奴"
+    },
+    {
+      "block": 11,
+      "id": "ou-良知"
+    },
+    {
+      "block": 13,
+      "id": "aristo-友愛"
+    },
+    {
+      "block": 17,
+      "id": "hegru-止揚"
+    }
+  ],
+  "current-drafts/cosmic-loneliness.md": [
+    {
+      "block": 5,
+      "id": "aristo-友愛"
+    },
+    {
+      "block": 10,
+      "id": "hue-共感"
+    },
+    {
+      "block": 12,
+      "id": "spino-様態"
+    }
+  ],
+  "current-drafts/death-pain.md": [
+    {
+      "block": 2,
+      "id": "spino-コナトゥス"
+    },
+    {
+      "block": 3,
+      "id": "hue-想像力"
+    },
+    {
+      "block": 4,
+      "id": "kantia-物自体"
+    },
+    {
+      "block": 5,
+      "id": "spino-徳力"
+    }
+  ],
+  "current-drafts/discrimination.md": [
+    {
+      "block": 1,
+      "id": "hegru-承認"
+    },
+    {
+      "block": 5,
+      "id": "kantia-目的それ自体の法式"
+    },
+    {
+      "block": 10,
+      "id": "hegru-規定的否定"
+    },
+    {
+      "block": 12,
+      "id": "spino-感情"
+    },
+    {
+      "block": 14,
+      "id": "kantia-自律と他律"
+    }
+  ],
+  "current-drafts/envied-by-friend.md": [
+    {
+      "block": 4,
+      "id": "dekaris-六つの基本情念"
+    },
+    {
+      "block": 5,
+      "id": "spino-愛"
+    },
+    {
+      "block": 8,
+      "id": "makiya-グロリア"
+    },
+    {
+      "block": 10,
+      "id": "makiya-偽装と韜晦"
+    },
+    {
+      "block": 14,
+      "id": "spino-名誉虚栄"
+    }
+  ],
+  "current-drafts/failed-work.md": [
+    {
+      "block": 2,
+      "id": "hegru-疎外外化"
+    },
+    {
+      "block": 3,
+      "id": "dekaris-明晰判明"
+    },
+    {
+      "block": 4,
+      "id": "aristo-習慣づけと性向"
+    },
+    {
+      "block": 10,
+      "id": "hegru-止揚"
+    },
+    {
+      "block": 12,
+      "id": "hegru-精神"
+    },
+    {
+      "block": 17,
+      "id": "aristo-思慮"
+    }
+  ],
+  "current-drafts/family-anger.md": [
+    {
+      "block": 3,
+      "id": "spino-愛"
+    },
+    {
+      "block": 4,
+      "id": "kantia-非社交的社交性"
+    },
+    {
+      "block": 6,
+      "id": "kantia-自律と他律"
+    },
+    {
+      "block": 10,
+      "id": "ou-静坐"
+    },
+    {
+      "block": 13,
+      "id": "ou-一念発動即是行"
+    }
+  ],
+  "current/farewell.md": [
+    {
+      "block": 2,
+      "id": "aristo-友愛"
+    },
+    {
+      "block": 11,
+      "id": "hegru-承認"
+    },
+    {
+      "block": 13,
+      "id": "aristo-習慣づけと性向"
+    },
+    {
+      "block": 15,
+      "id": "hue-想像力"
+    },
+    {
+      "block": 17,
+      "id": "hegru-規定的否定"
+    }
+  ],
+  "current-drafts/future-seen.md": [
+    {
+      "block": 1,
+      "id": "dekaris-方法的懐疑"
+    },
+    {
+      "block": 3,
+      "id": "hegru-矛盾"
+    },
+    {
+      "block": 5,
+      "id": "makiya-オッカジオーネ"
+    },
+    {
+      "block": 8,
+      "id": "hegru-規定的否定"
+    },
+    {
+      "block": 12,
+      "id": "makiya-フォルトゥナ"
+    }
+  ],
+  "current-drafts/illness.md": [
+    {
+      "block": 1,
+      "id": "aristo-可能態と現実態"
+    },
+    {
+      "block": 3,
+      "id": "spino-感情"
+    },
+    {
+      "block": 6,
+      "id": "spino-自由自由な人"
+    },
+    {
+      "block": 10,
+      "id": "aristo-友愛"
+    },
+    {
+      "block": 11,
+      "id": "hegru-承認"
+    },
+    {
+      "block": 14,
+      "id": "hegru-自由の意識の進歩"
+    },
+    {
+      "block": 18,
+      "id": "spino-至福"
+    }
+  ],
+  "current-drafts/immortal-state.md": [
+    {
+      "block": 2,
+      "id": "makiya-政体循環"
+    },
+    {
+      "block": 3,
+      "id": "dekaris-渦動説"
+    },
+    {
+      "block": 4,
+      "id": "makiya-原点回帰"
+    },
+    {
+      "block": 7,
+      "id": "hegru-理性的なものは現実的現実的なものは理性的"
+    },
+    {
+      "block": 9,
+      "id": "hegru-真無限と悪無限"
+    }
+  ],
+  "current-drafts/legacy.md": [
+    {
+      "block": 1,
+      "id": "ou-知行合一"
+    },
+    {
+      "block": 3,
+      "id": "kantia-尊厳と価格"
+    },
+    {
+      "block": 5,
+      "id": "aristo-エウダイモニア"
+    },
+    {
+      "block": 6,
+      "id": "kantia-目的それ自体の法式"
+    },
+    {
+      "block": 12,
+      "id": "aristo-四原因"
+    },
+    {
+      "block": 17,
+      "id": "ou-良知"
+    }
+  ],
+  "current-drafts/military.md": [
+    {
+      "block": 2,
+      "id": "hue-帰納の問題"
+    },
+    {
+      "block": 3,
+      "id": "makiya-傭兵と援軍"
+    },
+    {
+      "block": 5,
+      "id": "makiya-武装した予言者"
+    },
+    {
+      "block": 7,
+      "id": "kantia-永遠平和"
+    },
+    {
+      "block": 10,
+      "id": "hue-黙約"
+    },
+    {
+      "block": 13,
+      "id": "hue-統治は世論に立つ"
+    }
+  ],
+  "current-drafts/mob.md": [
+    {
+      "block": 1,
+      "id": "dekaris-方法的懐疑"
+    },
+    {
+      "block": 2,
+      "id": "kantia-カテゴリー"
+    },
+    {
+      "block": 3,
+      "id": "hue-共感"
+    },
+    {
+      "block": 5,
+      "id": "kantia-普遍化の法式"
+    },
+    {
+      "block": 13,
+      "id": "kantia-目的それ自体の法式"
+    }
+  ],
+  "current-drafts/national-interest.md": [
+    {
+      "block": 1,
+      "id": "dekaris-誤謬の理論"
+    },
+    {
+      "block": 2,
+      "id": "makiya-ウモーリ"
+    },
+    {
+      "block": 5,
+      "id": "hegru-家族市民社会国家"
+    },
+    {
+      "block": 8,
+      "id": "dekaris-方法の四つの規則"
+    },
+    {
+      "block": 10,
+      "id": "hegru-自由の意識の進歩"
+    },
+    {
+      "block": 17,
+      "id": "makiya-民衆の知恵"
+    }
+  ],
+  "current-drafts/one-world.md": [
+    {
+      "block": 2,
+      "id": "makiya-混合政体"
+    },
+    {
+      "block": 3,
+      "id": "ou-万物一体の仁"
+    },
+    {
+      "block": 6,
+      "id": "kantia-目的それ自体の法式"
+    },
+    {
+      "block": 8,
+      "id": "ou-知行合一"
+    },
+    {
+      "block": 9,
+      "id": "kantia-永遠平和"
+    },
+    {
+      "block": 13,
+      "id": "makiya-トゥムルティ"
+    },
+    {
+      "block": 14,
+      "id": "ou-事上磨錬"
+    }
+  ],
+  "current-drafts/parenting.md": [
+    {
+      "block": 1,
+      "id": "aristo-エウダイモニア"
+    },
+    {
+      "block": 2,
+      "id": "spino-コナトゥス"
+    },
+    {
+      "block": 3,
+      "id": "ou-知行合一"
+    },
+    {
+      "block": 5,
+      "id": "ou-良知"
+    },
+    {
+      "block": 6,
+      "id": "spino-悲しみ"
+    },
+    {
+      "block": 7,
+      "id": "aristo-中庸"
+    },
+    {
+      "block": 10,
+      "id": "aristo-四原因"
+    },
+    {
+      "block": 11,
+      "id": "ou-為善去悪"
+    },
+    {
+      "block": 13,
+      "id": "aristo-習慣づけと性向"
+    },
+    {
+      "block": 15,
+      "id": "spino-自己満足"
+    }
+  ],
+  "current-drafts/political-hack.md": [
+    {
+      "block": 1,
+      "id": "ou-知行合一"
+    },
+    {
+      "block": 3,
+      "id": "hegru-自由意志"
+    },
+    {
+      "block": 5,
+      "id": "ou-良知"
+    },
+    {
+      "block": 6,
+      "id": "hegru-承認"
+    },
+    {
+      "block": 7,
+      "id": "makiya-トゥムルティ"
+    },
+    {
+      "block": 8,
+      "id": "ou-事上磨錬"
+    },
+    {
+      "block": 9,
+      "id": "hegru-矛盾"
+    },
+    {
+      "block": 11,
+      "id": "hegru-ミネルヴァの梟"
+    },
+    {
+      "block": 12,
+      "id": "ou-一念発動即是行"
+    },
+    {
+      "block": 13,
+      "id": "makiya-実効的真理"
+    }
+  ],
+  "current-drafts/red-ocean.md": [
+    {
+      "block": 2,
+      "id": "spino-感情の定義全48"
+    },
+    {
+      "block": 5,
+      "id": "spino-妥当"
+    },
+    {
+      "block": 8,
+      "id": "spino-欲望"
+    },
+    {
+      "block": 12,
+      "id": "makiya-要塞"
+    },
+    {
+      "block": 13,
+      "id": "spino-徳力"
+    },
+    {
+      "block": 14,
+      "id": "aristo-複合種差による分類"
+    },
+    {
+      "block": 16,
+      "id": "spino-嫉妬"
+    }
+  ],
+  "current/rich.md": [
+    {
+      "block": 9,
+      "id": "makiya-プルデンツァ"
+    },
+    {
+      "block": 13,
+      "id": "spino-徳力"
+    },
+    {
+      "block": 14,
+      "id": "aristo-エウダイモニア"
+    }
+  ],
+  "current-drafts/someone-slacking.md": [
+    {
+      "block": 2,
+      "id": "hue-是認と否認"
+    },
+    {
+      "block": 3,
+      "id": "aristo-配分的正義"
+    },
+    {
+      "block": 9,
+      "id": "hegru-質量度"
+    }
+  ],
+  "current-drafts/undiagnosed.md": [
+    {
+      "block": 2,
+      "id": "dekaris-夢の論証"
+    },
+    {
+      "block": 3,
+      "id": "spino-悲しみ"
+    },
+    {
+      "block": 4,
+      "id": "ou-良知の自知"
+    },
+    {
+      "block": 8,
+      "id": "ou-省察克治"
+    },
+    {
+      "block": 14,
+      "id": "dekaris-明晰判明"
+    },
+    {
+      "block": 18,
+      "id": "ou-知行合一"
+    }
+  ],
+  "current-drafts/war.md": [
+    {
+      "block": 1,
+      "id": "makiya-実効的真理"
+    },
+    {
+      "block": 2,
+      "id": "hegru-矛盾"
+    },
+    {
+      "block": 3,
+      "id": "ou-知行合一"
+    },
+    {
+      "block": 4,
+      "id": "makiya-自前の武器"
+    },
+    {
+      "block": 7,
+      "id": "makiya-告発と中傷"
+    },
+    {
+      "block": 11,
+      "id": "hegru-止揚"
+    },
+    {
+      "block": 15,
+      "id": "ou-良知の自知"
+    }
+  ],
+  "current/puberty-desire.md": [
+    {
+      "block": 3,
+      "id": "spino-欲望"
+    },
+    {
+      "block": 4,
+      "id": "kantia-尊厳と価格"
+    },
+    {
+      "block": 6,
+      "id": "kantia-自己汚辱自然に反する情欲"
+    },
+    {
+      "block": 8,
+      "id": "spino-悲しみ"
+    },
+    {
+      "block": 9,
+      "id": "hue-共感"
+    },
+    {
+      "block": 16,
+      "id": "kantia-根本悪"
+    }
+  ],
+  "current/comiket-desire.md": [
+    {
+      "block": 2,
+      "id": "spino-悲しみ"
+    },
+    {
+      "block": 3,
+      "id": "makiya-実効的真理"
+    },
+    {
+      "block": 7,
+      "id": "aristo-死んだ手の同名異義"
+    },
+    {
+      "block": 9,
+      "id": "spino-自己満足"
+    },
+    {
+      "block": 14,
+      "id": "spino-嫉妬"
+    },
+    {
+      "block": 15,
+      "id": "makiya-パトリア"
+    },
+    {
+      "block": 16,
+      "id": "aristo-観想"
+    }
+  ],
+  "current/sage-time.md": [
+    {
+      "block": 2,
+      "id": "dekaris-動物精気"
+    },
+    {
+      "block": 4,
+      "id": "dekaris-六つの基本情念"
+    },
+    {
+      "block": 6,
+      "id": "aristo-魂の三能力"
+    },
+    {
+      "block": 8,
+      "id": "aristo-友愛"
+    },
+    {
+      "block": 12,
+      "id": "hegru-真無限と悪無限"
+    },
+    {
+      "block": 15,
+      "id": "dekaris-高邁"
+    }
+  ],
+  "free/douchou__spino.md": [
+    {
+      "block": 11,
+      "id": "spino-感情"
+    }
+  ],
+  "free/fukushuu__aristo.md": [
+    {
+      "block": 3,
+      "id": "aristo-配分的正義"
+    }
+  ],
+  "free/fukushuu__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-省察克治"
+    }
+  ],
+  "main/act3-01.md": [
+    {
+      "block": 11,
+      "id": "hegru-止揚"
+    },
+    {
+      "block": 14,
+      "id": "kantia-物自体"
+    }
+  ],
+  "free/imi__ou.md": [
+    {
+      "block": 3,
+      "id": "ou-本心本体"
+    },
+    {
+      "block": 9,
+      "id": "ou-心外無理心外無物"
+    },
+    {
+      "block": 13,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/jikan__ou.md": [
+    {
+      "block": 5,
+      "id": "ou-本心本体"
+    }
+  ],
+  "free/netami__aristo.md": [
+    {
+      "block": 5,
+      "id": "aristo-嫉み義憤競争心"
+    },
+    {
+      "block": 9,
+      "id": "aristo-配分的正義"
+    }
+  ],
+  "free/ronpa__hegru.md": [
+    {
+      "block": 11,
+      "id": "hegru-止揚"
+    }
+  ],
+  "free/tadashisa__ou.md": [
+    {
+      "block": 7,
+      "id": "ou-龍場の悟り"
+    },
+    {
+      "block": 9,
+      "id": "ou-心即理"
+    }
+  ],
+  "free/wakattete__hegru.md": [
+    {
+      "block": 4,
+      "id": "hegru-美しい魂"
+    }
+  ],
+  "free/wakeru__kantia.md": [
+    {
+      "block": 5,
+      "id": "kantia-反省的判断力"
+    },
+    {
+      "block": 11,
+      "id": "kantia-目的それ自体の法式"
+    }
+  ],
+  "free/zaiakukan__ou.md": [
+    {
+      "block": 9,
+      "id": "ou-知行合一"
+    }
+  ],
+  "free/oi__dekaris.md": [
+    {
+      "block": 6,
+      "id": "dekaris-連続創造"
+    }
+  ],
+  "main/ohako-aristo.md": [
+    {
+      "block": 7,
+      "id": "aristo-複合種差による分類"
+    }
+  ]
+}

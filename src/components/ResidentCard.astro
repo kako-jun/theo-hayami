@@ -1,0 +1,52 @@
+---
+import type { ResidentMeta } from "../data/residents";
+
+interface Props {
+  resident: ResidentMeta;
+  index: number;
+  /** この住人の全読むページ slug（`業__住人`）。既読数バッジ用（Issue #30・クライアントで集計）。 */
+  readGroup: string[];
+}
+const { resident, index, readGroup } = Astro.props;
+const residentNumber = String(index + 1).padStart(2, "0");
+---
+
+{/*
+  display:contents のラッパで <a>（扉）を .th-grid の直接の grid item のまま保ち、
+  参戦ムービースロットを <a> の外側＝兄弟に置く。将来ここへ置くトリガー
+  （<a>/<button>）は <a> の入れ子にできない（不正HTML・非機能）ため。
+*/}
+<div class="contents">
+  <a
+    href={`/residents/${resident.slug}`}
+    class="th-resident-card group block no-underline"
+    data-resident-choice={resident.slug}
+    data-read-group={readGroup.join(",")}
+  >
+    <div class="th-resident-card__art">
+      <img
+        src={`/images/promotional/residents/${resident.slug}-feature.webp`}
+        alt=""
+        loading="lazy"
+        width="1672"
+        height="941"
+      />
+    </div>
+    <div class="th-resident-card__body">
+      {/* 顔アップカードは LoRA 学習用のバストアップ絵（assets/images/<char>/bust.webp）を使う
+          （全身立ち絵の兼用ではない・Issue #20「顔アップカード＝LoRA 元の顔アップ」）。 */}
+      <div class="th-resident-card__portrait th-face-crop th-face-crop--bust">
+        <img src={`/images/${resident.slug}/bust.webp`} alt="" loading="lazy" />
+      </div>
+      <p class="th-resident-card__kicker">{`Resident ${residentNumber}`}</p>
+      <p class="th-resident-card__name">{resident.name}</p>
+      <p class="th-resident-card__meta">{resident.thought}</p>
+      <div class="th-read-meter">
+        <span class="th-read-gauge" aria-hidden="true"><span class="th-read-gauge__fill"></span></span>
+        <p class="th-read-badge text-xs" data-read-count>{`0/${readGroup.length} 読了`}</p>
+      </div>
+    </div>
+  </a>
+  {/* 将来: 参戦ムービー導線のスロット（画像制作リポ・Issue #21で後回し）。<a> の外側＝兄弟に置く。 */}
+  <div data-slot="entrance-movie" hidden></div>
+</div>
