@@ -15,6 +15,15 @@ export interface TeaTimeQuestion {
 
 export const publishedTeaTimeQuestions: TeaTimeQuestion[] = [
   {
+    slug: "aging-parents-remote",
+    title: "遠くの親の老い",
+    question: "遠くに住む親の老いを画面越しに見守るしかないとき、どう向き合えばよいでしょうか。",
+    number: 17,
+    publishedAt: "2026-12-11",
+    sceneId: "tea-aging-parents-remote",
+    residents: ["ou", "aristo", "kantia"],
+  },
+  {
     slug: "confession",
     title: "告白する怖さ",
     question: "好きな人に気持ちを伝えるのが怖いとき、どうすればよいでしょうか。",
@@ -238,7 +247,6 @@ export const teaTimeQuestions: TeaTimeQuestion[] = [
   { slug: "family-anger", title: "すぐ怒る家族", question: "家族がすぐ怒るとき、どう接すればよいでしょうか。" },
   { slug: "child-bored", title: "つまらないと言う子", question: "子どもが「つまらない」ばかり言うとき、親は何を渡せばよいでしょうか。" },
   { slug: "cancel-apology", title: "許されない謝罪", question: "謝罪しても許されない空気の中で、どう振る舞えばよいでしょうか。" },
-  { slug: "aging-parents-remote", title: "遠くの親の老い", question: "遠くに住む親の老いを画面越しに見守るしかないとき、どう向き合えばよいでしょうか。" },
   { slug: "ai-companion", title: "人工知能という友達", question: "人工知能を相談相手や友達のように感じてしまうのは、おかしいことでしょうか。" },
   { slug: "deepfake-truth", title: "本物が分からない", question: "本物かどうか分からない画像や動画があふれる中で、何を信じればよいでしょうか。" },
   { slug: "algorithm-feed", title: "おすすめに決められる", question: "おすすめ表示に自分の好みを決められている気がするとき、どう抜け出せばよいでしょうか。" },
