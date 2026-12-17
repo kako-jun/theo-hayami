@@ -1,5 +1,6 @@
 ---
 import { themeSymbolImage } from "../lib/scripts";
+import { localeFromPath, localePath, t } from "../i18n";
 
 interface Props {
   slug: string;
@@ -10,10 +11,11 @@ interface Props {
 const { slug, title, readGroup } = Astro.props;
 // 象徴画像（Issue #73）: 画像が実在する業だけ背景に敷く。今のところ netami のみ。
 const symbolImage = themeSymbolImage(slug);
+const locale = localeFromPath(Astro.url.pathname);
 ---
 
 <a
-  href={`/themes/${slug}`}
+  href={localePath(locale, `/themes/${slug}`)}
   class={`th-door block no-underline${symbolImage ? " th-door--symbol" : ""}`}
   style={symbolImage ? `background-image: url(${symbolImage})` : undefined}
   data-read-group={readGroup.join(",")}
@@ -21,6 +23,6 @@ const symbolImage = themeSymbolImage(slug);
   <p class="text-base leading-relaxed" style="color: var(--color-th-ivory);">{title}</p>
   <div class="th-read-meter">
     <span class="th-read-gauge" aria-hidden="true"><span class="th-read-gauge__fill"></span></span>
-    <p class="th-read-badge text-xs" data-read-count>{`0/${readGroup.length} 読了`}</p>
+    <p class="th-read-badge text-xs" data-read-count>{t(locale, "readCount", { n: 0, total: readGroup.length })}</p>
   </div>
 </a>

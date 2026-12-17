@@ -9,6 +9,11 @@ import {
   isStorySectionVisible,
   selectVisibleStoryIds,
 } from "../lib/storyProgress";
+import { localeFromPath, localePath, t } from "../i18n";
+import { actHeading, localizeResident, storyTitle } from "../i18n/names";
+
+const locale = localeFromPath(Astro.url.pathname);
+const L = (path: string) => localePath(locale, path);
 
 const storyButtons = loadStoryButtons();
 const storyIds = storyButtons.map((entry) => entry.slug);
@@ -32,13 +37,13 @@ const ACT_SECTION_HEADINGS: Record<number, string> = {
 ---
 
 <LibraryLayout
-  title="物語を辿る ── せおはやみ"
-  description="せおはやみ本編。ひとつ読み終えるたびに次の書架が開きます。"
+  title={t(locale, "storyTitle")}
+  description={t(locale, "storyDescription")}
   bgImage="shadow-library/history-hall.webp"
   ogImage="promotional/cast/story-opening.webp"
 >
   <div class="max-w-5xl mx-auto px-4 pt-10 pb-16">
-    <Breadcrumb trail={[{ label: "トップ", href: "/" }, { label: "物語を辿る" }]} />
+    <Breadcrumb trail={[{ label: t(locale, "crumbTop"), href: "/" }, { label: t(locale, "crumbStory") }]} />
 
     <section class="th-story-opening mt-8">
       <img
@@ -48,13 +53,13 @@ const ACT_SECTION_HEADINGS: Record<number, string> = {
       />
       <div class="th-story-opening__copy th-glow">
         <p class="th-magazine-section__folio">002 / STORY</p>
-        <h1>物語を辿る</h1>
+        <h1>{t(locale, "crumbStory")}</h1>
       </div>
     </section>
 
     <section class="th-story-index-intro mt-8">
       <p class="th-story-index__intro">
-        影の図書館への到着から、物語は始まります。ひとつ読み終えると、次の書架が開きます。住人たちとの初めての問答も、この第一幕の流れの中で辿ります。
+        {t(locale, "storyIntro")}
       </p>
     </section>
 
@@ -70,27 +75,28 @@ const ACT_SECTION_HEADINGS: Record<number, string> = {
           return (
             <div class:list={[sectionIndex > 0 && "mt-10"]} data-story-section hidden={!sectionInitiallyVisible}>
               <h2 class="text-base mb-3 th-glow" style="color: var(--color-th-gold-bright);">
-                {ACT_SECTION_HEADINGS[section.act] ?? `第${section.act}幕`}
+                {actHeading(section.act, ACT_SECTION_HEADINGS[section.act], locale) ?? t(locale, "storyActFallback", { n: section.act })}
               </h2>
               <ol class="th-story-button-grid">
                 {
                   section.buttons.map((entry) => {
-                    const resident = entry.character ? findResident(entry.character) : undefined;
+                    const baseResident = entry.character ? findResident(entry.character) : undefined;
+                    const resident = baseResident && localizeResident(baseResident, locale);
                     const initiallyUnlocked = initialVisibleStoryIds.has(entry.slug);
                     return (
                       <li data-story-item={entry.slug} hidden={!initiallyUnlocked}>
                         <a
-                          href={initiallyUnlocked ? `/main/${entry.slug}` : undefined}
-                          data-href={`/main/${entry.slug}`}
+                          href={initiallyUnlocked ? L(`/main/${entry.slug}`) : undefined}
+                          data-href={L(`/main/${entry.slug}`)}
                           data-story-link={entry.slug}
                           data-slug={entry.slug}
                           class="th-door th-story-button block no-underline"
                         >
                           <span class="th-story-button__number">{String(entry.orderInAct).padStart(2, "0")}</span>
-                          <p style="color: var(--color-th-ivory);">{entry.title}</p>
+                          <p style="color: var(--color-th-ivory);">{storyTitle(entry.slug, entry.title, locale)}</p>
                           {resident && (
                             <p class="text-xs mt-2" style="color: var(--color-th-ivory-dim);">
-                              {resident.name}（叡智：{resident.ability}）
+                              {t(locale, "residentNameAbility", { name: resident.name, ability: resident.ability })}
                             </p>
                           )}
                         </a>
@@ -107,22 +113,22 @@ const ACT_SECTION_HEADINGS: Record<number, string> = {
 
     <section class="th-completion-record mt-12" data-story-completion-record hidden>
       <p class="th-magazine-section__folio">AFTER STORY</p>
-      <h2>読了後の記録</h2>
+      <h2>{t(locale, "storyCompletionHeading")}</h2>
       <p class="th-story-index__intro mt-3">
-        最後まで辿ったあとに残る、セオとヴィンチアの像です。
+        {t(locale, "storyCompletionIntro")}
       </p>
-      <div class="th-completion-record__grid mt-6" aria-label="読了後のセオとヴィンチア">
+      <div class="th-completion-record__grid mt-6" aria-label={t(locale, "storyCompletionAria")}>
         <figure class="th-completion-record__item">
           <img
             src="/images/promotional/residents/theo-feature.webp"
-            alt="セオの記録"
+            alt={t(locale, "storyTheoRecordAlt")}
             class="th-completion-record__image"
             loading="lazy"
           />
           <figcaption class="th-completion-record__caption th-glow">
             <img
-              src="/images/nameplates/ja/theo.webp"
-              alt="セオ"
+              src={`/images/nameplates/${locale}/theo.webp`}
+              alt={locale === "en" ? "Theo" : "セオ"}
               class="th-completion-record__nameplate"
               loading="lazy"
             />
@@ -131,14 +137,14 @@ const ACT_SECTION_HEADINGS: Record<number, string> = {
         <figure class="th-completion-record__item">
           <img
             src="/images/promotional/residents/vincia-feature.webp"
-            alt="ヴィンチアの記録"
+            alt={t(locale, "storyVinciaRecordAlt")}
             class="th-completion-record__image"
             loading="lazy"
           />
           <figcaption class="th-completion-record__caption th-glow">
             <img
-              src="/images/nameplates/ja/vincia.webp"
-              alt="ヴィンチア"
+              src={`/images/nameplates/${locale}/vincia.webp`}
+              alt={locale === "en" ? "Vincia" : "ヴィンチア"}
               class="th-completion-record__nameplate"
               loading="lazy"
             />
@@ -146,7 +152,7 @@ const ACT_SECTION_HEADINGS: Record<number, string> = {
         </figure>
       </div>
       <p class="th-story-index__intro mt-4">
-        完読ありがとうございました。続きは自由行動と、けふのティータイムでお楽しみください。
+        {t(locale, "storyThanks")}
       </p>
     </section>
   </div>

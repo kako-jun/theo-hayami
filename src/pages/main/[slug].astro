@@ -4,6 +4,8 @@ import ReaderFrame from "../../components/ReaderFrame.astro";
 import LibraryLayout from "../../layouts/LibraryLayout.astro";
 import { findResident } from "../../data/residents";
 import { loadMainStories, loadOhako, loadStoryButtons, mainStoryActLabel } from "../../lib/scripts";
+import { localeFromPath, localePath, t } from "../../i18n";
+import { actLabel as localizeActLabel, localizeResident, storyTitle } from "../../i18n/names";
 
 // 本編（第一幕）の読むページ。free/[slug].astro を踏襲する
 // （額縁＋ReaderFrame 遅延埋め込み＋confinement 回避の「このあと」HTMLリンク＋既読受信）。
@@ -24,8 +26,12 @@ export function getStaticPaths() {
   return [...ohako, ...main];
 }
 
-const { slug, character, title, sceneId, background } = Astro.props;
-const resident = character ? findResident(character) : undefined;
+const { slug, character, title: jaTitle, sceneId, background } = Astro.props;
+const locale = localeFromPath(Astro.url.pathname);
+const L = (path: string) => localePath(locale, path);
+const title = storyTitle(slug, jaTitle, locale);
+const baseResident = character ? findResident(character) : undefined;
+const resident = baseResident && localizeResident(baseResident, locale);
 
 // このセルが実際に開く場面の背景（脚本MD先頭の [背景: ...] から取得）を額縁の背景にも使う。
 // 見つからない場合は選択画面と同じ既定背景にフォールバックする。
@@ -35,14 +41,17 @@ const storyIds = loadStoryButtons().map((entry) => entry.slug);
 // 本筋mdの見出し（「第一幕」「第二幕」等）はslugの幕番号から動的に導出する
 // （ハードコードすると act2 以降のページで「第一幕」と誤表示する回帰を生む）。
 // おはこ（character あり）にはそもそも幕見出しを出さないので undefined のままでよい。
-const actLabel = !character ? mainStoryActLabel(slug) : undefined;
+const actNumber = Number(slug.match(/^act(\d+)-/)?.[1]);
+const actLabel = !character
+  ? localizeActLabel(actNumber, mainStoryActLabel(slug), locale)
+  : undefined;
 ---
 
 <LibraryLayout
-  title={resident ? `${title} ── ${resident.name} ── せおはやみ` : `${title} ── せおはやみ`}
+  title={resident ? `${title} ── ${resident.name} ── ${t(locale, "siteName")}` : `${title} ── ${t(locale, "siteName")}`}
   description={resident
-    ? `${resident.name}（叡智：${resident.ability}）が、せおと初めて交わした問答。`
-    : `せおはやみ本編・${actLabel ?? "本編"}「${title}」。`}
+    ? t(locale, "mainOhakoDescription", { name: resident.name, ability: resident.ability })
+    : t(locale, "mainDescription", { act: actLabel ?? t(locale, "mainDefaultAct"), title })}
   bgImage={bgImage}
   ogImage="promotional/cast/story-opening.webp"
 >
@@ -50,17 +59,17 @@ const actLabel = !character ? mainStoryActLabel(slug) : undefined;
     {resident ? (
       <Breadcrumb
         trail={[
-          { label: "トップ", href: "/" },
-          { label: "物語を辿る", href: "/story" },
+          { label: t(locale, "crumbTop"), href: "/" },
+          { label: t(locale, "crumbStory"), href: "/story" },
           { label: resident.name, href: `/residents/${resident.slug}` },
-          { label: "はじめての問答" },
+          { label: t(locale, "crumbFirstDialogue") },
         ]}
       />
     ) : (
       <Breadcrumb
         trail={[
-          { label: "トップ", href: "/" },
-          { label: "物語を辿る", href: "/story" },
+          { label: t(locale, "crumbTop"), href: "/" },
+          { label: t(locale, "crumbStory"), href: "/story" },
           { label: title },
         ]}
       />
@@ -68,15 +77,15 @@ const actLabel = !character ? mainStoryActLabel(slug) : undefined;
 
     {resident ? (
       <header class="text-center my-8 th-glow">
-        <p class="text-sm" style="color: var(--color-th-gold-bright);">はじめての問答（おはこ）</p>
+        <p class="text-sm" style="color: var(--color-th-gold-bright);">{t(locale, "mainOhakoLabel")}</p>
         <h1 class="mt-2 text-xl sm:text-2xl" style="color: var(--color-th-theo);">{title}</h1>
         <p class="mt-2 text-sm" style="color: var(--color-th-gold-bright);">
-          {resident.name}（叡智：{resident.ability}）
+          {t(locale, "residentNameAbility", { name: resident.name, ability: resident.ability })}
         </p>
       </header>
     ) : (
       <header class="text-center my-8 th-glow">
-        <p class="text-sm" style="color: var(--color-th-gold-bright);">{actLabel ?? "本編"}</p>
+        <p class="text-sm" style="color: var(--color-th-gold-bright);">{actLabel ?? t(locale, "mainDefaultAct")}</p>
         <h1 class="mt-2 text-xl sm:text-2xl" style="color: var(--color-th-theo);">{title}</h1>
       </header>
     )}
@@ -92,22 +101,22 @@ const actLabel = !character ? mainStoryActLabel(slug) : undefined;
     </section>
 
     <section class="th-story-locked th-glow" data-story-locked hidden>
-      <p class="text-sm" style="color: var(--color-th-gold-bright);">まだ開いていない書架です</p>
+      <p class="text-sm" style="color: var(--color-th-gold-bright);">{t(locale, "mainLockedTitle")}</p>
       <p class="mt-3 leading-loose text-sm" style="color: var(--color-th-ivory-dim);">
-        本編は順に読み進めると、次の扉が開きます。物語の棚へ戻り、いま開いている扉から辿ってください。
+        {t(locale, "mainLockedBody")}
       </p>
       <div class="th-page-nav mt-5">
-        <a href="/story" class="th-link-button no-underline">物語の棚へ戻る</a>
+        <a href={L("/story")} class="th-link-button no-underline">{t(locale, "mainLockedBack")}</a>
       </div>
     </section>
 
-    <nav class="th-page-nav mt-10" aria-label="このあと">
+    <nav class="th-page-nav mt-10" aria-label={t(locale, "nextAria")}>
       {resident && (
-        <a href={`/residents/${resident.slug}`} class="th-link-button no-underline">
-          {resident.name}に、業を訊く
+        <a href={L(`/residents/${resident.slug}`)} class="th-link-button no-underline">
+          {t(locale, "mainAskThemes", { name: resident.name })}
         </a>
       )}
-      <a href="/story" class="th-link-button no-underline">物語を辿る</a>
+      <a href={L("/story")} class="th-link-button no-underline">{t(locale, "crumbStory")}</a>
     </nav>
   </div>
 </LibraryLayout>

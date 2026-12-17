@@ -2,6 +2,8 @@
 import "../styles/global.css";
 import SiteFooter from "../components/SiteFooter.astro";
 import PwaInstallBanner from "../components/PwaInstallBanner.astro";
+import LangSwitch from "../components/LangSwitch.astro";
+import { LOCALES, localeFromPath, switchLocalePath, t } from "../i18n";
 
 interface Props {
   title: string;
@@ -20,6 +22,10 @@ const { title, description, bgImage, bgPosition = "center", bgPositionMobile, og
 
 const SITE = Astro.site ?? new URL("https://theo-hayami.llll-ll.com");
 const canonical = new URL(Astro.url.pathname, SITE).href;
+// Issue #2: 言語は URL から決まる（/en/ 以下が en、それ以外は ja）。各ページに prop を配らない。
+const locale = localeFromPath(Astro.url.pathname);
+const alternates = LOCALES.map((l) => ({ locale: l, href: new URL(switchLocalePath(Astro.url.pathname, l), SITE).href }));
+const defaultAlternate = alternates.find((a) => a.locale === "ja")!.href;
 
 // OGP/Twitter Card の既定画像＝耽美キービジュアル（本作の売り）。sync-assets.mjs が
 // assets/images/ を public/images/ へ複製するので配信URLは /images/...。
@@ -32,11 +38,11 @@ const seoJsonLd = {
     {
       "@type": "WebSite",
       "@id": `${siteUrl}#website`,
-      name: "せおはやみ",
-      alternateName: "Theo Hayami",
+      name: t(locale, "siteName"),
+      alternateName: t(locale, "siteAlternateName"),
       url: siteUrl,
-      inLanguage: "ja",
-      description: "「叡智の星海」で、哲学が人格化した住人たちに人の業を訊く、短い会話劇の哲学アンソロジー。",
+      inLanguage: locale,
+      description: t(locale, "siteDescription"),
     },
     {
       "@type": "WebPage",
@@ -44,7 +50,7 @@ const seoJsonLd = {
       url: canonical,
       name: title,
       description,
-      inLanguage: "ja",
+      inLanguage: locale,
       isPartOf: { "@id": `${siteUrl}#website` },
       image: ogImage,
     },
@@ -53,13 +59,15 @@ const seoJsonLd = {
 ---
 
 <!doctype html>
-<html lang="ja">
+<html lang={locale}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="description" content={description} />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href={canonical} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.locale} href={a.href} />)}
+    <link rel="alternate" hreflang="x-default" href={defaultAlternate} />
     <!-- Issue #59: manifest.theme_color/background_color と同じ色に揃える。
          PWA 起動スプラッシュではアイコン外周の #001231 と背景色を一致させ、
          アイコンの四辺が黒い額縁のように見えないようにする。 -->
@@ -77,8 +85,8 @@ const seoJsonLd = {
          manifest を発見できずインストール可能と認識されない（実機で確認済み）。 -->
     <link rel="manifest" href="/manifest.webmanifest" />
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="ja_JP" />
-    <meta property="og:site_name" content="せおはやみ" />
+    <meta property="og:locale" content={t(locale, "ogLocale")} />
+    <meta property="og:site_name" content={t(locale, "siteName")} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
@@ -109,17 +117,20 @@ const seoJsonLd = {
       </main>
       <SiteFooter />
     </div>
-    <button
-      class="th-share-page"
-      type="button"
-      data-share-page
-      data-share-title={title}
-      data-share-text={description}
-      data-share-url={canonical}
-      aria-label="このページをシェア"
-    >
-      <span class="th-share-page__text" data-share-label>シェア</span>
-    </button>
+    <div class="th-topbar">
+      <LangSwitch locale={locale} alternates={alternates} />
+      <button
+        class="th-share-page"
+        type="button"
+        data-share-page
+        data-share-title={title}
+        data-share-text={description}
+        data-share-url={canonical}
+        aria-label={t(locale, "shareAria")}
+      >
+        <span class="th-share-page__text" data-share-label>{t(locale, "shareLabel")}</span>
+      </button>
+    </div>
     <PwaInstallBanner />
 
     <script>
@@ -202,6 +213,7 @@ const seoJsonLd = {
         recordUpdateAt,
         shouldSkipUpdate,
       } from "../lib/pwa-update";
+      import { documentLocale, t } from "../i18n";
 
       // controllerchange が来ない場合に備えたfallback reloadまでの待ち時間。
       const FALLBACK_RELOAD_MS = 2000;
@@ -243,7 +255,7 @@ const seoJsonLd = {
         overlay.setAttribute("aria-live", "polite");
         const panel = document.createElement("div");
         panel.className = "th-pwa-overlay__panel th-panel";
-        panel.textContent = "新しい版があります。再起動します…";
+        panel.textContent = t(documentLocale(), "pwaUpdating");
         overlay.appendChild(panel);
         document.body.appendChild(overlay);
 
@@ -269,11 +281,13 @@ const seoJsonLd = {
     </script>
 
     <script>
+      import { documentLocale, t } from "../i18n";
+
       const shareButton = document.querySelector<HTMLButtonElement>("[data-share-page]");
       const shareLabel = shareButton?.querySelector<HTMLElement>("[data-share-label]");
 
       if (shareButton && shareLabel) {
-        const defaultLabel = shareLabel.textContent ?? "シェア";
+        const defaultLabel = shareLabel.textContent ?? t(documentLocale(), "shareLabel");
         let resetTimer = 0;
 
         const setTemporaryLabel = (label: string) => {
@@ -295,10 +309,10 @@ const seoJsonLd = {
               return;
             }
             await navigator.clipboard.writeText(url);
-            setTemporaryLabel("頁のURLを写しました");
+            setTemporaryLabel(t(documentLocale(), "shareCopied"));
           } catch (error) {
             if ((error as DOMException | undefined)?.name === "AbortError") return;
-            setTemporaryLabel("写せませんでした");
+            setTemporaryLabel(t(documentLocale(), "shareFailed"));
           }
         });
       }

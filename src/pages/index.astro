@@ -3,17 +3,22 @@ import ReadMarks from "../components/ReadMarks.astro";
 import LibraryLayout from "../layouts/LibraryLayout.astro";
 import { publishedTeaTimeQuestions } from "../data/teaTime";
 import { loadEpisodes, loadStoryButtons } from "../lib/scripts";
+import { localeFromPath, localePath, t } from "../i18n";
+import { localizeTeaTime, storyTitle } from "../i18n/names";
 
-const latestTeaTime = publishedTeaTimeQuestions[0];
+const locale = localeFromPath(Astro.url.pathname);
+const L = (path: string) => localePath(locale, path);
+
+const latestTeaTime = publishedTeaTimeQuestions[0] && localizeTeaTime(publishedTeaTimeQuestions[0], locale);
 const storyButtons = loadStoryButtons();
 const storyIds = storyButtons.map((entry) => entry.slug);
-const storyTitles = Object.fromEntries(storyButtons.map((entry) => [entry.slug, entry.title]));
+const storyTitles = Object.fromEntries(storyButtons.map((entry) => [entry.slug, storyTitle(entry.slug, entry.title, locale)]));
 const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
 ---
 
 <LibraryLayout
-  title="せおはやみ ── 叡智の星海"
-  description="「叡智の星海」で、哲学が人格化した住人たちに人の業を訊く。駅間で読める、短い会話劇の哲学アンソロジー。"
+  title={t(locale, "homeTitle")}
+  description={t(locale, "homeDescription")}
   bgImage="promotional/cast/shadow-library-reading-guide.webp"
   bgPosition="50% 38%"
   bgPositionMobile="50% 18%"
@@ -34,20 +39,20 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
       />
     </div>
     <div class="th-cover__copy th-glow">
-      <p class="th-cover__issue">叡智の星海</p>
-      <h1 class="sr-only">せおはやみ</h1>
+      <p class="th-cover__issue">{t(locale, "homeIssue")}</p>
+      <h1 class="sr-only">{t(locale, "siteName")}</h1>
       <img
-        src="/images/logo/theo-logo.webp"
+        src={locale === "en" ? "/images/logo/theo-logo-en.webp" : "/images/logo/theo-logo.webp"}
         alt=""
         class="th-cover__logo"
         width="1200"
-        height="472"
+        height={locale === "en" ? 337 : 472}
         loading="eager"
       />
-      <p class="th-cover__tagline">人の業を、時を超えた知性に訊く</p>
-      <nav class="th-cover__nav" aria-label="扉">
-        <a href="/story" class="th-link-button th-link-button--primary no-underline">本編を読む</a>
-        <a href="/anthology" class="th-link-button no-underline">自由行動へ</a>
+      <p class="th-cover__tagline">{t(locale, "homeTagline")}</p>
+      <nav class="th-cover__nav" aria-label={t(locale, "homeDoorsAria")}>
+        <a href={L("/story")} class="th-link-button th-link-button--primary no-underline">{t(locale, "homeReadStory")}</a>
+        <a href={L("/anthology")} class="th-link-button no-underline">{t(locale, "homeGoFree")}</a>
       </nav>
     </div>
   </section>
@@ -55,15 +60,13 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
   <div class="max-w-4xl mx-auto px-4 pb-14">
     <section class="th-magazine-section th-magazine-section--home-guide">
       <p class="th-magazine-section__folio">001 / READING GUIDE</p>
-      <h2>一駅ぶんの問いを、ひとり選ぶ。</h2>
+      <h2>{t(locale, "homeGuideHeading")}</h2>
       <p>
-        駅と駅のあいだで読める、小さな会話劇です。長編ゲームではありません。
-        「消えるのが怖い」「人がうらやましい」「損得で動いてしまう」――誰もが抱える業を、
-        哲学が人格化した住人たちに、好きな組み合わせで尋ねてください。
+        {t(locale, "homeGuideBody")}
       </p>
-      <nav class="th-path-tree" aria-label="読み方">
+      <nav class="th-path-tree" aria-label={t(locale, "homeHowToReadAria")}>
         <a
-          href="/story"
+          href={L("/story")}
           class="th-path-tree__item th-path-tree__item--story-progress"
           data-story-progress
           data-story-ids={JSON.stringify(storyIds)}
@@ -71,46 +74,46 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
         >
           <span class="th-path-tree__main">
             <span class="th-path-tree__label">002 / STORY</span>
-            <span class="th-path-tree__text">物語を辿る</span>
+            <span class="th-path-tree__text">{t(locale, "homeStoryText")}</span>
           </span>
           <span class="th-path-tree__progress-note" aria-live="polite">
-            <span class="th-path-tree__progress-label">本編の進み</span>
-            <span class="th-path-tree__progress-list" data-story-completed-latest>まだ完読なし</span>
+            <span class="th-path-tree__progress-label">{t(locale, "homeStoryProgressLabel")}</span>
+            <span class="th-path-tree__progress-list" data-story-completed-latest>{t(locale, "homeStoryProgressNone")}</span>
           </span>
         </a>
-        <div class="th-path-tree__branch" aria-label="自由行動">
+        <div class="th-path-tree__branch" aria-label={t(locale, "homeFreeAria")}>
           <div class="th-path-tree__branch-head th-path-tree__branch-head--progress" data-read-group={freeReadGroup.join(",")}>
             <span class="th-path-tree__main">
               <span class="th-path-tree__label">003 / FREE ACTION</span>
-              <span class="th-path-tree__text">自由行動</span>
-              <span class="th-path-tree__hint">じっくり読む時間がないときは</span>
+              <span class="th-path-tree__text">{t(locale, "homeFreeText")}</span>
+              <span class="th-path-tree__hint">{t(locale, "homeFreeHint")}</span>
             </span>
             <span class="th-read-meter th-read-meter--path">
               <span class="th-read-gauge" aria-hidden="true"><span class="th-read-gauge__fill"></span></span>
-              <span class="th-read-badge text-xs" data-read-count>{`0/${freeReadGroup.length} 読了`}</span>
+              <span class="th-read-badge text-xs" data-read-count>{t(locale, "readCount", { n: 0, total: freeReadGroup.length })}</span>
             </span>
           </div>
           <div class="th-path-tree__children">
-            <a href="/anthology" class="th-path-tree__item">
-              <span class="th-path-tree__label">住人から</span>
-              <span class="th-path-tree__text">顔を見て選ぶ</span>
+            <a href={L("/anthology")} class="th-path-tree__item">
+              <span class="th-path-tree__label">{t(locale, "homeFromResidentsLabel")}</span>
+              <span class="th-path-tree__text">{t(locale, "homeFromResidentsText")}</span>
             </a>
-            <a href="/themes" class="th-path-tree__item">
-              <span class="th-path-tree__label">業から</span>
-              <span class="th-path-tree__text">悩みから選ぶ</span>
+            <a href={L("/themes")} class="th-path-tree__item">
+              <span class="th-path-tree__label">{t(locale, "homeFromThemesLabel")}</span>
+              <span class="th-path-tree__text">{t(locale, "homeFromThemesText")}</span>
             </a>
           </div>
         </div>
-        <a href="/tea-time" class="th-path-tree__item th-path-tree__item--tea-time">
+        <a href={L("/tea-time")} class="th-path-tree__item th-path-tree__item--tea-time">
           <span class="th-path-tree__main">
             <span class="th-path-tree__label">004 / TEA TIME</span>
-            <span class="th-path-tree__text">けふのティータイム</span>
-            <span class="th-path-tree__hint">いまの話題が、住人たちのお茶の席に並ぶ</span>
+            <span class="th-path-tree__text">{t(locale, "homeTeaText")}</span>
+            <span class="th-path-tree__hint">{t(locale, "homeTeaHint")}</span>
           </span>
           {
             latestTeaTime && (
-              <span class="th-path-tree__latest" aria-label={`最新の話題: ${latestTeaTime.title}`}>
-                <span class="th-path-tree__latest-label">新着</span>
+              <span class="th-path-tree__latest" aria-label={t(locale, "homeTeaLatestAria", { title: latestTeaTime.title })}>
+                <span class="th-path-tree__latest-label">{t(locale, "homeTeaLatestLabel")}</span>
                 <span class="th-path-tree__latest-title">{latestTeaTime.title}</span>
               </span>
             )
@@ -124,6 +127,7 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
 
 <script>
   import { getStoryProgress } from "../lib/storyProgress";
+  import { documentLocale, t } from "../i18n";
 
   const cover = document.querySelector<HTMLElement>(".th-cover--home");
   const coverImage = cover?.querySelector<HTMLElement>("[data-cover-pan]");
@@ -223,7 +227,7 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
     const latestCompletedId = [...progress.completedStoryIds].pop();
     const latestCompletedTitle = latestCompletedId ? titles[latestCompletedId] : undefined;
 
-    target.textContent = latestCompletedTitle ?? "まだ完読なし";
+    target.textContent = latestCompletedTitle ?? t(documentLocale(), "homeStoryProgressNone");
   }
 
   if (document.readyState === "loading") {

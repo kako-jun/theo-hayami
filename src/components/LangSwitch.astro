@@ -1,0 +1,28 @@
+---
+// Issue #2: 画面右上の言語切替（llll-ll.com のヘッダーと同じ方式）。
+// 「ja en」の文字だけを並べ、現在の言語は強調してリンクにせず、別の言語だけが同じページの
+// 別言語版（LibraryLayout が URL から作る alternates）へのリンクになる。装飾は足さず、
+// 隣のシェアボタンと同じ枠・字面に揃える（スタイルは global.css の .th-lang）。
+import type { Locale } from "../i18n";
+import { t } from "../i18n";
+
+interface Props {
+  locale: Locale;
+  alternates: { locale: Locale; href: string }[];
+}
+const { locale, alternates } = Astro.props;
+---
+
+<nav class="th-lang" aria-label={t(locale, "langSwitchAria")}>
+  {
+    alternates.map((a) =>
+      a.locale === locale ? (
+        <span class="th-lang__item is-current" lang={a.locale} aria-current="true">{a.locale}</span>
+      ) : (
+        <a class="th-lang__item" lang={a.locale} hreflang={a.locale} href={new URL(a.href).pathname}>
+          {a.locale}
+        </a>
+      ),
+    )
+  }
+</nav>

@@ -5,6 +5,8 @@ import ReaderFrame from "../../components/ReaderFrame.astro";
 import type { TeaTimeQuestion } from "../../data/teaTime";
 import { publishedTeaTimeQuestions } from "../../data/teaTime";
 import { findTeaTimeSpeaker } from "../../data/teaTimeSpeakers";
+import { localeFromPath, localePath, t } from "../../i18n";
+import { localizeTeaTime } from "../../i18n/names";
 
 export function getStaticPaths() {
   return publishedTeaTimeQuestions.map((question, index) => ({
@@ -13,16 +15,19 @@ export function getStaticPaths() {
   }));
 }
 
-const { question, index } = Astro.props as { question: TeaTimeQuestion; index: number };
+const { question: baseQuestion, index } = Astro.props as { question: TeaTimeQuestion; index: number };
+const locale = localeFromPath(Astro.url.pathname);
+const L = (path: string) => localePath(locale, path);
+const question = localizeTeaTime(baseQuestion, locale);
 const speakers = (question.residents ?? [])
-  .map((slug) => findTeaTimeSpeaker(slug))
+  .map((slug) => findTeaTimeSpeaker(slug, locale))
   .filter((r): r is NonNullable<typeof r> => r !== undefined);
 const sceneId = question.sceneId ?? `tea-${question.slug}`;
 const teaNumber = String(question.number ?? index + 1).padStart(2, "0");
 ---
 
 <LibraryLayout
-  title={`${question.title} ── けふのティータイム`}
+  title={t(locale, "teaReadTitle", { title: question.title })}
   description={question.question}
   bgImage="shadow-library/history-hall.webp"
   ogImage="promotional/cast/tea-time-cast.webp"
@@ -30,8 +35,8 @@ const teaNumber = String(question.number ?? index + 1).padStart(2, "0");
   <div class="max-w-4xl mx-auto px-4 pt-10 pb-16">
     <Breadcrumb
       trail={[
-        { label: "トップ", href: "/" },
-        { label: "けふのティータイム", href: "/tea-time" },
+        { label: t(locale, "crumbTop"), href: "/" },
+        { label: t(locale, "crumbTeaTime"), href: "/tea-time" },
         { label: question.title },
       ]}
     />
@@ -43,7 +48,7 @@ const teaNumber = String(question.number ?? index + 1).padStart(2, "0");
 
     <figure class="th-tea-quote th-glow mt-6">
       <span class="th-tea-mark" aria-hidden="true">Q</span>
-      <blockquote>「{question.question}」</blockquote>
+      <blockquote>{t(locale, "quoteOpen")}{question.question}{t(locale, "quoteClose")}</blockquote>
     </figure>
 
     <hr class="th-tea-rule mt-6" aria-hidden="true" />
@@ -79,8 +84,8 @@ const teaNumber = String(question.number ?? index + 1).padStart(2, "0");
       />
     </div>
 
-    <nav class="th-page-nav mt-10" aria-label="このあと">
-      <a href="/tea-time" class="th-link-button no-underline">けふのティータイム</a>
+    <nav class="th-page-nav mt-10" aria-label={t(locale, "nextAria")}>
+      <a href={L("/tea-time")} class="th-link-button no-underline">{t(locale, "crumbTeaTime")}</a>
     </nav>
   </div>
 </LibraryLayout>
