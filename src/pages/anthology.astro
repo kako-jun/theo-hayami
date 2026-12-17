@@ -25,7 +25,7 @@ const readGroups = new Map(characterThemes.map((c) => [c.slug, c.themes.map((t) 
     <Breadcrumb trail={[{ label: t(locale, "crumbTop"), href: "/" }, { label: t(locale, "crumbResidents") }]} />
 
     <header class="text-center my-8 th-glow">
-      <p class="th-magazine-section__folio">003 / FREE ACTION</p>
+      <p class="th-magazine-section__folio">{t(locale, "folioFree")}</p>
       <h1 class="text-2xl sm:text-3xl" style="color: var(--color-th-theo);">{t(locale, "crumbResidents")}</h1>
       <p class="mt-2 text-sm" style="color: var(--color-th-ivory-dim);">
         {t(locale, "anthologyLead")}

@@ -202,3 +202,9 @@ mypace（`repos/2025/mypace/apps/web`）方式に揃える。hanoba は `generat
 - 言語切替は画面右上（シェアボタンの左）の「ja en」。現在の言語は強調・リンクなし、もう一方が同じページの別言語版へのリンク。
 - 範囲外: 脚本本文（`content/scripts/*`）は日本語のまま。main/free/tea-time の読むページは `/en/` でも枠 UI だけ英語で、「英訳準備中」の案内を出す。栞（出典）の著作名も脚本の表記のまま。
 - クライアントスクリプトの文言は `documentLocale()`（`<html lang>`）で辞書を引く。既読は slug 単位なので言語を跨いで共有される。投票（Nostalgic ランキング）の保存キーは言語に関わらず ja の名前のまま。
+- 英語の用語: 自由行動 = Free Time（ペルソナ・ダンガンロンパの公式英訳）、業 = the Human Condition（「業から選ぶ」= By Human Condition。karma は仏教専門語で報いの意になるため使わない）。
+- 既知の制約（許容）:
+  - `/tea-time/community` の掲示板（Nostalgic BBS）の見出しは、Nostalgic 側の保存タイトルのため `/en/` でも日本語のまま（このリポでは直せない）。
+  - `/en/` の読むページ（main/free/tea-time）は英訳前は日本語脚本を ja と二重に持つ。SW のプリキャッシュも約5.2MB から約9.3MB に増えた（許容）。英訳後は脚本が言語別になる。
+  - `/en/` 配下の未存在 URL は、Cloudflare Pages の仕様でルートの日本語 404 が出る（`/en/404/` ページ自体は生成される）。
+

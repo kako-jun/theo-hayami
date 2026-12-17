@@ -84,7 +84,7 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
         <div class="th-path-tree__branch" aria-label={t(locale, "homeFreeAria")}>
           <div class="th-path-tree__branch-head th-path-tree__branch-head--progress" data-read-group={freeReadGroup.join(",")}>
             <span class="th-path-tree__main">
-              <span class="th-path-tree__label">003 / FREE ACTION</span>
+              <span class="th-path-tree__label">{t(locale, "folioFree")}</span>
               <span class="th-path-tree__text">{t(locale, "homeFreeText")}</span>
               <span class="th-path-tree__hint">{t(locale, "homeFreeHint")}</span>
             </span>

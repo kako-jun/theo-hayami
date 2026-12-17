@@ -55,7 +55,7 @@ export const RESIDENT_NAMES_EN: Record<string, ResidentNames> = {
   },
   spino: {
     name: "Spino",
-    ability: "Immanence",
+    ability: "Pantheism",
     thought: "Pantheism",
     sourceLight: "The Light of Spinoza",
     origin: "Spinoza",
@@ -82,8 +82,8 @@ export const RESIDENT_NAMES_EN: Record<string, ResidentNames> = {
   },
   ou: {
     name: "Ou",
-    ability: "Knowing-Acting",
-    thought: "Unity of Knowledge and Action",
+    ability: "Unity of Knowledge and Action",
+    thought: "Zhixing heyi",
     sourceLight: "The Light of Wang Yangming",
     origin: "Wang Yangming",
     blurb:
@@ -168,7 +168,7 @@ export const THEME_CATEGORIES_EN: Record<string, { label: string; description: s
   },
   uncategorized: {
     label: "Uncategorized",
-    description: "Newly added burdens that have not yet been given a category.",
+    description: "Newly added themes that have not yet been given a category.",
   },
 };
 
