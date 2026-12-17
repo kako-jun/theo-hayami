@@ -21,11 +21,11 @@ import {
   themeSymbolImage,
 } from "./scripts.ts";
 
-// 実 content/scripts/free/*.md を loadEpisodes() で実際に読み、名前ドリフト・見出し崩れ・
+// 実 content/scripts/ja/free/*.md を loadEpisodes() で実際に読み、名前ドリフト・見出し崩れ・
 // カバレッジ地図の破綻を将来検出する安全網。数値は「今後増えうる」ものは下限（>=）で押さえ、
 // 「意味的に固定」なもの（住人8人）だけ厳密に固定する。
 
-const FREE_DIR = fileURLToPath(new URL("../../content/scripts/free/", import.meta.url));
+const FREE_DIR = fileURLToPath(new URL("../../content/scripts/ja/free/", import.meta.url));
 const DISK_FILES = readdirSync(FREE_DIR).filter((f) => f.endsWith(".md"));
 const KNOWN_CHARACTERS = new Set(RESIDENTS.map((r) => r.slug));
 
@@ -186,7 +186,7 @@ describe("findEpisode", () => {
 });
 
 describe("loadOhako: おはこ（住人の初登場8本・main/ohako-*.md）の取り込み", () => {
-  const MAIN_DIR = fileURLToPath(new URL("../../content/scripts/main/", import.meta.url));
+  const MAIN_DIR = fileURLToPath(new URL("../../content/scripts/ja/main/", import.meta.url));
   const MAIN_ENTRIES = readdirSync(MAIN_DIR);
   const ohako = loadOhako();
 

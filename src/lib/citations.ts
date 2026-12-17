@@ -3,7 +3,7 @@
 // 正本は docs/05_philosophy/thinkers/*.md（住人ごとの概念インベントリ）。
 // docs/05_philosophy/citations.json（台帳・生成物）と docs/05_philosophy/citation_map.json
 // （配置・手編集）はどちらも scripts/build-citations.mjs 側の関心事で、ここは読むだけ。
-// content/scripts/*.md を fs でスキャンする src/lib/scripts.ts と同じ流儀
+// content/scripts/ja/*.md を fs でスキャンする src/lib/scripts.ts と同じ流儀
 // （process.cwd() 起点の相対パス・モジュールキャッシュ）に揃える。
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -64,7 +64,7 @@ function loadCitationMap(): Record<string, CitationPlacement[]> {
 }
 
 /**
- * citation_map.json のファイルキー（`content/scripts/` からの相対パス。例 `current/wc-luck.md`）を、
+ * citation_map.json のファイルキー（`content/scripts/ja/` からの相対パス。例 `current/wc-luck.md`）を、
  * 読むページの slug（ReaderFrame の `slug` prop・readStore の既読判定キーと同じ値）に変換する。
  * - `current/x.md`（けふのティータイム）→ ReaderFrame の slug は `tea-${question.slug}`
  *   （src/data/teaTime.ts の公開 slug 基準。tea-time/[slug].astro が
@@ -79,7 +79,7 @@ function loadCitationMap(): Record<string, CitationPlacement[]> {
  *
  * 受理する形は `^(current|current-drafts|free|main)\/([A-Za-z0-9_-]+)\.md$` のみに厳密化する
  * （レビュー指摘・#173テスト設計）。拡張子なし・二重スラッシュ・ファイル名に許可文字以外を
- * 含むキーは、既知ディレクトリ名で始まっていても null にする。実際の content/scripts/ 配下の
+ * 含むキーは、既知ディレクトリ名で始まっていても null にする。実際の content/scripts/ja/ 配下の
  * ファイル名は英数字・`_`・`-` のみ（本関数のテストで固定済み）なので実データには影響しない。
  */
 const VALID_FILE_KEY_RE = /^(current|current-drafts|free|main)\/([A-Za-z0-9_-]+)\.md$/;

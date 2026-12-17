@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 
 // 組版ルール（docs/09_production/script_format.md が正本）を機械照合する安全網。
-// content/scripts/**/*.md を実ファイルとして走査し、本文行のみを対象に、
+// content/scripts/ja/**/*.md を実ファイルとして走査し、本文行のみを対象に、
 // 将来スクリプトを再生成・編集した時の組版回帰（半角記号の混入・誤った横棒族の混入・
 // ？！後の半角スペース欠落）を検出する。各違反は「file:line 内容」で全件列挙して落とす。
 //
@@ -15,7 +15,7 @@ import { describe, expect, it } from "vitest";
 //   - frontmatter（先頭 `---` 〜 次の `---` の間）
 // これらは name-name 構文・メタ情報であり全角化ルールの対象外（script_format.md #13/#20）。
 
-const SCRIPTS_DIR = fileURLToPath(new URL("../../content/scripts/", import.meta.url));
+const SCRIPTS_DIR = fileURLToPath(new URL("../../content/scripts/ja/", import.meta.url));
 
 function walkMarkdown(dir: string): string[] {
   const out: string[] = [];
@@ -30,13 +30,13 @@ function walkMarkdown(dir: string): string[] {
 }
 
 function toRelative(full: string): string {
-  const marker = "content/scripts/";
+  const marker = "content/scripts/ja/";
   const idx = full.indexOf(marker);
   return idx >= 0 ? full.slice(idx) : full;
 }
 
 interface BodyLine {
-  file: string; // content/scripts/ からの相対パス
+  file: string; // content/scripts/ja/ からの相対パス
   line: number; // 1-indexed 行番号
   text: string; // 行の内容
 }

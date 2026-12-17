@@ -43,7 +43,7 @@ interface CitationPlacement {
 const ROOT = process.cwd();
 const PHILOSOPHY_DIR = path.join(ROOT, "docs", "05_philosophy");
 const THINKERS_DIR = path.join(PHILOSOPHY_DIR, "thinkers");
-const SCRIPTS_CONTENT_DIR = path.join(ROOT, "content", "scripts");
+const SCRIPTS_CONTENT_DIR = path.join(ROOT, "content", "scripts", "ja");
 
 const citations = JSON.parse(readFileSync(path.join(PHILOSOPHY_DIR, "citations.json"), "utf-8")) as Citation[];
 const readings = JSON.parse(readFileSync(path.join(PHILOSOPHY_DIR, "work_readings.json"), "utf-8")) as {
@@ -489,7 +489,7 @@ describe("getCitationsForSlug / fileKeyToReaderSlug（src/lib/citations.ts）", 
   });
 
   it("current/x.md はファイル名でなく公開 slug 基準で ReaderFrame の slug と一致する（#173 M2）", () => {
-    // content/scripts/current/wc-luck.md は publishedTeaTimeQuestions 上で
+    // content/scripts/ja/current/wc-luck.md は publishedTeaTimeQuestions 上で
     // slug: "world-cup" / sceneId: "tea-wc-luck"（sceneId の tea- 以降がファイル名と一致）。
     // ReaderFrame に渡る実際の slug は `tea-${question.slug}` = "tea-world-cup" であり、
     // ファイル名からナイーブに組んだ "tea-wc-luck" とは異なる。
