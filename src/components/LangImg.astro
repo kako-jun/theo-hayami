@@ -1,7 +1,8 @@
 ---
 // 言語で絵が変わる画像（英語ロゴ・題字）。ja 用と en 用の <img> を両方出し、<html data-lang> に合わせて
 // CSS（global.css の .i-ja / .i-en）が片方だけ表示する（Issue #4）。
-// 非表示側を無駄にダウンロードしないよう、両方 loading="lazy"（display:none の遅延読み込み画像は取得されない）。
+// 非表示側を無駄にダウンロードしないよう、初期値は両方 loading="lazy"。
+// eager 指定時は画像の直後に表示側だけ eager に切り替える（言語は head で決定済み）。
 // ラッパーは display:contents なので、<img> は今までどおり親の直下にいる扱いのレイアウトになる。
 interface Variant {
   src: string;
@@ -13,9 +14,23 @@ interface Props {
   ja: Variant;
   en: Variant;
   class?: string;
+  eager?: boolean;
   "aria-hidden"?: "true";
 }
-const { ja, en, class: className, "aria-hidden": ariaHidden } = Astro.props;
+const { ja, en, class: className, eager = false, "aria-hidden": ariaHidden } = Astro.props;
 ---
 
-<span class="i-ja"><img src={ja.src} alt={ja.alt ?? ""} class={className} width={ja.width} height={ja.height} loading="lazy" aria-hidden={ariaHidden} /></span><span class="i-en"><img src={en.src} alt={en.alt ?? ""} class={className} width={en.width} height={en.height} loading="lazy" aria-hidden={ariaHidden} /></span>
+<span class="i-ja"><img src={ja.src} alt={ja.alt ?? ""} class={className} width={ja.width} height={ja.height} loading="lazy" data-eager-visible={eager ? "" : undefined} aria-hidden={ariaHidden} /></span><span class="i-en" data-noscript-replaced={eager ? "" : undefined}><img src={en.src} alt={en.alt ?? ""} class={className} width={en.width} height={en.height} loading="lazy" data-eager-visible={eager ? "" : undefined} aria-hidden={ariaHidden} /></span>
+{eager && <script is:inline>
+  (() => {
+    const en = document.currentScript?.previousElementSibling;
+    const ja = en?.previousElementSibling;
+    const visible = document.documentElement.dataset.lang === "ja" ? ja : en;
+    const image = visible?.querySelector("img");
+    if (image) image.loading = "eager";
+  })();
+</script>}
+{eager && <noscript>
+  <style is:inline>.i-en[data-noscript-replaced] { display: none; }</style>
+  <img src={en.src} alt={en.alt ?? ""} class={className} width={en.width} height={en.height} loading="eager" aria-hidden={ariaHidden} />
+</noscript>}

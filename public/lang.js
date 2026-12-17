@@ -49,15 +49,24 @@
     if (title) title.textContent = title.getAttribute("data-" + lang);
   }
 
+  function updateImageLoading(lang) {
+    for (const img of document.querySelectorAll("img[data-eager-visible]")) {
+      img.loading = img.closest(".i-" + lang) ? "eager" : "lazy";
+    }
+  }
+
   function apply(lang) {
     html.dataset.lang = lang;
     html.lang = lang;
     if (document.readyState !== "loading") swapAttributes(lang);
+    updateImageLoading(lang);
     document.dispatchEvent(new CustomEvent("langchange", { detail: lang }));
   }
 
   apply(current());
-  document.addEventListener("DOMContentLoaded", () => swapAttributes(current()));
+  document.addEventListener("DOMContentLoaded", () => {
+    swapAttributes(current());
+  });
   // 他のタブで切り替えたら追従する。
   window.addEventListener("storage", (event) => {
     if (event.key === KEY) apply(current());

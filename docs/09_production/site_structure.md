@@ -201,7 +201,7 @@ mypace（`repos/2025/mypace/apps/web`）方式に揃える。hanoba は `generat
 - 言語の決定は `public/lang.js`（`<head>` で同期読み込み。描画前に `<html data-lang>`・`lang` を設定するので初回フレームでちらつかない）。順序は、localStorage `lang`（`en` | `ja`）の保存済み選択 → `navigator.languages[0]` が `ja` で始まるときだけ ja、それ以外は **en**。**既定は常に英語**（JS なし・HTML の素の状態も英語）。`<title>`（`data-ja` / `data-en`）・属性は JS が入れ替える。meta description・OGP・JSON-LD は静的なので英語のまま。
 - 切替は画面右上（シェアボタンの左）の地球儀ボタン。メニューは **English → 日本語** の 2 択（英語が先）。idle-agent-hub との違いは、メニューに「ブラウザの言語（auto）」項目が無いこと（保存を消して自動判定へ戻す操作は作らない）。選んだ言語は保存され、以後は自動判定より優先。他タブへは `storage` イベントで追従する。ボタン・メニューは `hidden` で出し lang.js が表示する（JS なしでは出さない）。
 - UI 文字列の辞書は `src/i18n/ui.ts`（ja/en を同じキーで持つ）。固有名詞・タイトルの英語表記（住人・業・本編題・ティータイム題・世界用語）は `src/i18n/names.ts` の1か所。ja の表示は従来どおり `content/` と `src/data/` が正本。
-- 画像: 英語ロゴ（`theo-logo-en`）・題字（`nameplates/{ja,en}`）は `LangImg.astro` が ja 用と en 用を両方出し、両方 `loading="lazy"`（`display:none` の遅延画像は取得されないので、非表示側はダウンロードされない。実ブラウザのネットワークで確認済み）。
+- 画像: 英語ロゴ（`theo-logo-en`）・題字（`nameplates/{ja,en}`）は `LangImg.astro` が ja 用と en 用を両方出し、初期値は両方 `loading="lazy"`。ホーム冒頭のロゴだけ `eager` を指定し、画像直後のインラインスクリプトが描画中に表示側だけ `loading="eager"` に切り替える。言語変更後は `lang.js` が表示側を更新する。JS 無効時は `<noscript>` 内の英語ロゴを eager で表示し、通常の英語ロゴを隠す。非表示側は遅延読み込みのままなのでダウンロードされない。
 - 範囲外: 脚本本文（`content/scripts/*`）は日本語のまま。main/free/tea-time の読むページは枠 UI だけ英語で、「英訳準備中」の案内を英語のときだけ出す（`.only-en`）。栞（出典）の著作名も脚本の表記のまま。
 - クライアントスクリプトの文言は `documentLocale()`（`<html lang>`）で辞書を引く。描画後に作る文言（既読バッジ・完読印・本編の読了題）は ja/en 両方の span で出すので、切替に追従する。既読は slug 単位で言語に依らない。投票（Nostalgic ランキング）の保存キーは言語に関わらず ja の名前のまま。
 - 英語の用語: 自由行動 = Free Time（ペルソナ・ダンガンロンパの公式英訳）、業 = the Human Condition（「業から選ぶ」= By Human Condition。karma は仏教専門語で報いの意になるため使わない）。
