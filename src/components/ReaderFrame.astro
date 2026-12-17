@@ -46,7 +46,7 @@
 //   コンポーネントの script は2本とも通常の module script にしてある。embedSrc/title は
 //   define:vars ではなく data-* 属性（ReadMarks.astro 等と同じ idiom）でDOMに載せて渡す。
 import { formatCitation, getCitationsForSlug } from "../lib/citations";
-import { localeFromPath, t } from "../i18n";
+import { t, tLocale } from "../i18n";
 
 interface Props {
   sceneId: string;
@@ -62,7 +62,6 @@ const embedSrc = `${NAME_NAME_ORIGIN}/play/theo-hayami?scene=${encodeURIComponen
 // 栞（出典）一覧（Issue #173 Phase A）。citation_map.json に配置が無いセルは空配列＝何も出さない。
 // 既読のときだけ灯す（.th-shiori-reveal.ts が isRead(slug) を見て hidden を外す）。
 const citations = getCitationsForSlug(slug);
-const locale = localeFromPath(Astro.url.pathname);
 ---
 
 <div
@@ -73,24 +72,23 @@ const locale = localeFromPath(Astro.url.pathname);
 >
   <div class="th-reader__stage">
     <button type="button" class="th-reader__cta th-reader__cta--embed" data-reader-start>
-      <span class="th-reader__cta-kanji">{t(locale, "readerStart")}</span>
-      <span class="th-reader__cta-sub">{t(locale, "readerStartSub")}</span>
+      <span class="th-reader__cta-kanji">{t("readerStart")}</span>
+      <span class="th-reader__cta-sub">{t("readerStartSub")}</span>
     </button>
     <button type="button" class="th-reader__cta th-reader__cta--fullscreen" data-reader-start-fullscreen>
-      <span class="th-reader__cta-kanji">{t(locale, "readerFullscreen")}</span>
-      <span class="th-reader__cta-sub">{t(locale, "readerFullscreenSub")}</span>
+      <span class="th-reader__cta-kanji">{t("readerFullscreen")}</span>
+      <span class="th-reader__cta-sub">{t("readerFullscreenSub")}</span>
     </button>
   </div>
-  {locale === "en" && (
-    <p class="th-reader__notice" role="note">
-      <strong>{t(locale, "scriptJaOnlyTitle")}</strong> {t(locale, "scriptJaOnlyBody")}
-    </p>
-  )}
+  {/* 脚本本文は日本語のまま。「英訳準備中」は英語表示のときだけ出す（.only-en）。 */}
+  <p class="th-reader__notice only-en" role="note">
+    <strong>{tLocale("en", "scriptJaOnlyTitle")}</strong> {tLocale("en", "scriptJaOnlyBody")}
+  </p>
 </div>
 
 {citations.length > 0 && (
   <section class="th-shiori" data-shiori-for={slug} hidden>
-    <h3 class="th-shiori__title">{t(locale, "shioriTitle")}</h3>
+    <h3 class="th-shiori__title">{t("shioriTitle")}</h3>
     <ul class="th-shiori__list">
       {citations.map((citation) =>
         citation.link ? (
@@ -111,7 +109,7 @@ const locale = localeFromPath(Astro.url.pathname);
   // 読む/全画面で読むボタン（Issue #61）。module script なので document.currentScript は
   // 使えない（module では常に null）。ReadMarks.astro 等と同じく data-* 属性で辿る。
   // 属性選択・判定の純粋ロジックは lib/fullscreenReader.ts（vitest で単体テスト済み）。
-  import { documentLocale, t } from "../i18n";
+  import { setBilingualAttr, tLocale } from "../i18n";
   import {
     buildReaderIframeAttrs,
     pickExitFullscreenFn,
@@ -167,7 +165,7 @@ const locale = localeFromPath(Astro.url.pathname);
     const toggle = document.createElement("button");
     toggle.type = "button";
     toggle.className = "th-reader__fs-toggle";
-    toggle.setAttribute("aria-label", t(documentLocale(), "readerToggleAria"));
+    setBilingualAttr(toggle, "aria-label", tLocale("ja", "readerToggleAria"), tLocale("en", "readerToggleAria"));
     // 初期状態は埋め込み（＝右上向き＝広げる）。fullscreenchange で随時上書きする。
     toggle.dataset.dir = "expand";
 

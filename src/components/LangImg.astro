@@ -1,0 +1,21 @@
+---
+// 言語で絵が変わる画像（英語ロゴ・題字）。ja 用と en 用の <img> を両方出し、<html data-lang> に合わせて
+// CSS（global.css の .i-ja / .i-en）が片方だけ表示する（Issue #4）。
+// 非表示側を無駄にダウンロードしないよう、両方 loading="lazy"（display:none の遅延読み込み画像は取得されない）。
+// ラッパーは display:contents なので、<img> は今までどおり親の直下にいる扱いのレイアウトになる。
+interface Variant {
+  src: string;
+  alt?: string;
+  width?: number;
+  height?: number;
+}
+interface Props {
+  ja: Variant;
+  en: Variant;
+  class?: string;
+  "aria-hidden"?: "true";
+}
+const { ja, en, class: className, "aria-hidden": ariaHidden } = Astro.props;
+---
+
+<span class="i-ja"><img src={ja.src} alt={ja.alt ?? ""} class={className} width={ja.width} height={ja.height} loading="lazy" aria-hidden={ariaHidden} /></span><span class="i-en"><img src={en.src} alt={en.alt ?? ""} class={className} width={en.width} height={en.height} loading="lazy" aria-hidden={ariaHidden} /></span>

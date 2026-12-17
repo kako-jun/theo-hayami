@@ -147,7 +147,7 @@ name-name は終劇（endStory）到達時、**埋め込み時のみ**親へ pos
 - `disappearedResidents` は本編完了時に導出して保存する。`act2-02` 完了で `spino`、`act3-01` 完了で `hegru`/`kantia`、`act3-02` 完了で `aristo`、`act3-04` 完了で `dekaris`、`act4-01` 完了で `hue`/`ou`/`makiya`。
 - `ReadMarks.astro` は保存済みの `disappearedResidents` を読み、`data-resident-choice` が付いた自由行動の住人選択を `.is-disappeared` にする。`href` を外し、`aria-disabled="true"` を付ける。表示は `DEAD` や灰色化ではなく階調反転で、現実側の UI へ侵食してきたホラーとして見せる。
 - `promotional/residents/<slug>-feature.webp`: 住人選択カードと住人詳細ページに使うキャラ別ワイド絵。2026-07-11 18:54:56〜19:02:07 の生成画像を古い順に `ou` → `makiya` → `hue` → `spino` → `dekaris` → `hegru` → `kantia` → `aristo` → `vincia` → `theo` と対応させた。
-- `nameplates/{ja,en}/<slug>.webp`: キャラ名タイポグラフィ画像。キャラ別ページの大判キービジュアル上に重ねる題字として使う。本文・読むページ内の見出しはテキストのまま維持し、画像文字は記事内へ持ち込まない。多言語化（Issue #2）で、`/en/` 以下では同じ位置の画像を `en` に切り替えている。
+- `nameplates/{ja,en}/<slug>.webp`: キャラ名タイポグラフィ画像。キャラ別ページの大判キービジュアル上に重ねる題字として使う。本文・読むページ内の見出しはテキストのまま維持し、画像文字は記事内へ持ち込まない。多言語化（Issue #4）で、英語表示のときは同じ位置の画像を `en` に切り替える（`LangImg.astro`）。
 
 ## OGP
 
@@ -194,17 +194,19 @@ mypace（`repos/2025/mypace/apps/web`）方式に揃える。hanoba は `generat
 - 参戦ムービー導線: `ResidentCard.astro` に `<div data-slot="entrance-movie" hidden>` を `<a>` の外（兄弟）に用意済み（`<a>` 入れ子の interactive trigger は不正HTMLになるため）。
 - 本編四幕（`/story`）・けふのティータイム（Issue #15）。
 
-## 多言語化（Issue #2）
+## 多言語化（Issue #2・#4）
 
-- 方式: Astro i18n（`defaultLocale: ja`・`prefixDefaultLocale: false`）。ja は従来どおりプレフィックスなし、英語は `/en/` 以下に全ページを持つ。`src/pages/en/` の各ファイルは ja のページを読み込むだけの薄い入口で、本体は ja 側の `src/pages/` に1つだけ置く。
-- 言語は URL から決まる（`src/i18n/index.ts` の `localeFromPath`）。`<html lang>`・hreflang・canonical・JSON-LD・sitemap（`@astrojs/sitemap` の i18n）はこれに従う。
+- 方式: **1 ページ 1 アドレスの同一 URL 切替**（idle-agent-hub と同じ。言語別のパス `/en/`・Astro i18n ルーティング・hreflang の相互参照・言語別 sitemap は使わない。ページ数は 395）。全ページが同じ HTML に ja と en を両方持ち、`<html data-lang>` に応じて `global.css` の `.l-ja` / `.l-en`（文字）・`.i-ja` / `.i-en`（画像）・`.only-en`（英語のときだけの案内）が片方だけを表示する。
+- 仕組み: `t()` と `src/i18n/names.ts` の関数は「ja と en の組」を 1 本の文字列（私用領域 3 文字で区切る）で返し、ページは言語を意識せずそのまま描画する。`LibraryLayout` の `<Bilingual>` が仕上がった HTML の組を `resolve()`（`src/i18n/index.ts`）で展開する。本文は `<span class="l-ja">…</span><span class="l-en" lang="en">…</span>`、属性（alt・aria-label・title など）は en を属性に、両言語を `data-ja-*` / `data-en-*` に置く。
+- 言語の決定は `public/lang.js`（`<head>` で同期読み込み。描画前に `<html data-lang>`・`lang` を設定するので初回フレームでちらつかない）。順序は、localStorage `lang`（`en` | `ja`）の保存済み選択 → `navigator.languages[0]` が `ja` で始まるときだけ ja、それ以外は **en**。**既定は常に英語**（JS なし・HTML の素の状態も英語）。`<title>`（`data-ja` / `data-en`）・属性は JS が入れ替える。meta description・OGP・JSON-LD は静的なので英語のまま。
+- 切替は画面右上（シェアボタンの左）の地球儀ボタン。メニューは **English → 日本語** の 2 択（英語が先）。idle-agent-hub との違いは、メニューに「ブラウザの言語（auto）」項目が無いこと（保存を消して自動判定へ戻す操作は作らない）。選んだ言語は保存され、以後は自動判定より優先。他タブへは `storage` イベントで追従する。ボタン・メニューは `hidden` で出し lang.js が表示する（JS なしでは出さない）。
 - UI 文字列の辞書は `src/i18n/ui.ts`（ja/en を同じキーで持つ）。固有名詞・タイトルの英語表記（住人・業・本編題・ティータイム題・世界用語）は `src/i18n/names.ts` の1か所。ja の表示は従来どおり `content/` と `src/data/` が正本。
-- 言語切替は画面右上（シェアボタンの左）の「ja en」。現在の言語は強調・リンクなし、もう一方が同じページの別言語版へのリンク。
-- 範囲外: 脚本本文（`content/scripts/*`）は日本語のまま。main/free/tea-time の読むページは `/en/` でも枠 UI だけ英語で、「英訳準備中」の案内を出す。栞（出典）の著作名も脚本の表記のまま。
-- クライアントスクリプトの文言は `documentLocale()`（`<html lang>`）で辞書を引く。既読は slug 単位なので言語を跨いで共有される。投票（Nostalgic ランキング）の保存キーは言語に関わらず ja の名前のまま。
+- 画像: 英語ロゴ（`theo-logo-en`）・題字（`nameplates/{ja,en}`）は `LangImg.astro` が ja 用と en 用を両方出し、両方 `loading="lazy"`（`display:none` の遅延画像は取得されないので、非表示側はダウンロードされない。実ブラウザのネットワークで確認済み）。
+- 範囲外: 脚本本文（`content/scripts/*`）は日本語のまま。main/free/tea-time の読むページは枠 UI だけ英語で、「英訳準備中」の案内を英語のときだけ出す（`.only-en`）。栞（出典）の著作名も脚本の表記のまま。
+- クライアントスクリプトの文言は `documentLocale()`（`<html lang>`）で辞書を引く。描画後に作る文言（既読バッジ・完読印・本編の読了題）は ja/en 両方の span で出すので、切替に追従する。既読は slug 単位で言語に依らない。投票（Nostalgic ランキング）の保存キーは言語に関わらず ja の名前のまま。
 - 英語の用語: 自由行動 = Free Time（ペルソナ・ダンガンロンパの公式英訳）、業 = the Human Condition（「業から選ぶ」= By Human Condition。karma は仏教専門語で報いの意になるため使わない）。
 - 既知の制約（許容）:
-  - `/tea-time/community` の掲示板（Nostalgic BBS）の見出しは、Nostalgic 側の保存タイトルのため `/en/` でも日本語のまま（このリポでは直せない）。
-  - `/en/` の読むページ（main/free/tea-time）は英訳前は日本語脚本を ja と二重に持つ。SW のプリキャッシュも約5.2MB から約9.3MB に増えた（許容）。英訳後は脚本が言語別になる。
-  - `/en/` 配下の未存在 URL は、Cloudflare Pages の仕様でルートの日本語 404 が出る（`/en/404/` ページ自体は生成される）。
+  - `/tea-time/community` の掲示板（Nostalgic BBS）の見出しは、Nostalgic 側の保存タイトルのため英語表示でも日本語のまま（このリポでは直せない。ウィジェットの `lang` 属性は言語に合わせて切り替える）。
+  - サーバーが返す HTML は英語（meta description・OGP・JSON-LD、JS なしの読者）。リンクプレビューは常に英語。日本語は CSS で隠されたまま HTML にあるため、検索エンジンが隠しテキストと見なす可能性がある（許容）。
+  - 日本語の本文も全ページに入るので HTML は増える（SW のプリキャッシュは約 6.6MB）。
 

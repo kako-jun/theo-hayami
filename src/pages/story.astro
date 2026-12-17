@@ -1,6 +1,7 @@
 ---
 import Breadcrumb from "../components/Breadcrumb.astro";
 import LibraryLayout from "../layouts/LibraryLayout.astro";
+import LangImg from "../components/LangImg.astro";
 import ReadMarks from "../components/ReadMarks.astro";
 import { findResident } from "../data/residents";
 import { groupStoryButtonsByAct, loadStoryButtons } from "../lib/scripts";
@@ -9,11 +10,9 @@ import {
   isStorySectionVisible,
   selectVisibleStoryIds,
 } from "../lib/storyProgress";
-import { localeFromPath, localePath, t } from "../i18n";
+import { t } from "../i18n";
 import { actHeading, localizeResident, storyTitle } from "../i18n/names";
 
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
 
 const storyButtons = loadStoryButtons();
 const storyIds = storyButtons.map((entry) => entry.slug);
@@ -37,13 +36,13 @@ const ACT_SECTION_HEADINGS: Record<number, string> = {
 ---
 
 <LibraryLayout
-  title={t(locale, "storyTitle")}
-  description={t(locale, "storyDescription")}
+  title={t("storyTitle")}
+  description={t("storyDescription")}
   bgImage="shadow-library/history-hall.webp"
   ogImage="promotional/cast/story-opening.webp"
 >
   <div class="max-w-5xl mx-auto px-4 pt-10 pb-16">
-    <Breadcrumb trail={[{ label: t(locale, "crumbTop"), href: "/" }, { label: t(locale, "crumbStory") }]} />
+    <Breadcrumb trail={[{ label: t("crumbTop"), href: "/" }, { label: t("crumbStory") }]} />
 
     <section class="th-story-opening mt-8">
       <img
@@ -53,13 +52,13 @@ const ACT_SECTION_HEADINGS: Record<number, string> = {
       />
       <div class="th-story-opening__copy th-glow">
         <p class="th-magazine-section__folio">002 / STORY</p>
-        <h1>{t(locale, "crumbStory")}</h1>
+        <h1>{t("crumbStory")}</h1>
       </div>
     </section>
 
     <section class="th-story-index-intro mt-8">
       <p class="th-story-index__intro">
-        {t(locale, "storyIntro")}
+        {t("storyIntro")}
       </p>
     </section>
 
@@ -75,28 +74,28 @@ const ACT_SECTION_HEADINGS: Record<number, string> = {
           return (
             <div class:list={[sectionIndex > 0 && "mt-10"]} data-story-section hidden={!sectionInitiallyVisible}>
               <h2 class="text-base mb-3 th-glow" style="color: var(--color-th-gold-bright);">
-                {actHeading(section.act, ACT_SECTION_HEADINGS[section.act], locale) ?? t(locale, "storyActFallback", { n: section.act })}
+                {actHeading(section.act, ACT_SECTION_HEADINGS[section.act]) ?? t("storyActFallback", { n: section.act })}
               </h2>
               <ol class="th-story-button-grid">
                 {
                   section.buttons.map((entry) => {
                     const baseResident = entry.character ? findResident(entry.character) : undefined;
-                    const resident = baseResident && localizeResident(baseResident, locale);
+                    const resident = baseResident && localizeResident(baseResident);
                     const initiallyUnlocked = initialVisibleStoryIds.has(entry.slug);
                     return (
                       <li data-story-item={entry.slug} hidden={!initiallyUnlocked}>
                         <a
-                          href={initiallyUnlocked ? L(`/main/${entry.slug}`) : undefined}
-                          data-href={L(`/main/${entry.slug}`)}
+                          href={initiallyUnlocked ? `/main/${entry.slug}` : undefined}
+                          data-href={`/main/${entry.slug}`}
                           data-story-link={entry.slug}
                           data-slug={entry.slug}
                           class="th-door th-story-button block no-underline"
                         >
                           <span class="th-story-button__number">{String(entry.orderInAct).padStart(2, "0")}</span>
-                          <p style="color: var(--color-th-ivory);">{storyTitle(entry.slug, entry.title, locale)}</p>
+                          <p style="color: var(--color-th-ivory);">{storyTitle(entry.slug, entry.title)}</p>
                           {resident && (
                             <p class="text-xs mt-2" style="color: var(--color-th-ivory-dim);">
-                              {t(locale, "residentNameAbility", { name: resident.name, ability: resident.ability })}
+                              {t("residentNameAbility", { name: resident.name, ability: resident.ability })}
                             </p>
                           )}
                         </a>
@@ -113,46 +112,44 @@ const ACT_SECTION_HEADINGS: Record<number, string> = {
 
     <section class="th-completion-record mt-12" data-story-completion-record hidden>
       <p class="th-magazine-section__folio">AFTER STORY</p>
-      <h2>{t(locale, "storyCompletionHeading")}</h2>
+      <h2>{t("storyCompletionHeading")}</h2>
       <p class="th-story-index__intro mt-3">
-        {t(locale, "storyCompletionIntro")}
+        {t("storyCompletionIntro")}
       </p>
-      <div class="th-completion-record__grid mt-6" aria-label={t(locale, "storyCompletionAria")}>
+      <div class="th-completion-record__grid mt-6" aria-label={t("storyCompletionAria")}>
         <figure class="th-completion-record__item">
           <img
             src="/images/promotional/residents/theo-feature.webp"
-            alt={t(locale, "storyTheoRecordAlt")}
+            alt={t("storyTheoRecordAlt")}
             class="th-completion-record__image"
             loading="lazy"
           />
           <figcaption class="th-completion-record__caption th-glow">
-            <img
-              src={`/images/nameplates/${locale}/theo.webp`}
-              alt={locale === "en" ? "Theo" : "セオ"}
+            <LangImg
+              ja={{ src: "/images/nameplates/ja/theo.webp", alt: "セオ" }}
+              en={{ src: "/images/nameplates/en/theo.webp", alt: "Theo" }}
               class="th-completion-record__nameplate"
-              loading="lazy"
             />
           </figcaption>
         </figure>
         <figure class="th-completion-record__item">
           <img
             src="/images/promotional/residents/vincia-feature.webp"
-            alt={t(locale, "storyVinciaRecordAlt")}
+            alt={t("storyVinciaRecordAlt")}
             class="th-completion-record__image"
             loading="lazy"
           />
           <figcaption class="th-completion-record__caption th-glow">
-            <img
-              src={`/images/nameplates/${locale}/vincia.webp`}
-              alt={locale === "en" ? "Vincia" : "ヴィンチア"}
+            <LangImg
+              ja={{ src: "/images/nameplates/ja/vincia.webp", alt: "ヴィンチア" }}
+              en={{ src: "/images/nameplates/en/vincia.webp", alt: "Vincia" }}
               class="th-completion-record__nameplate"
-              loading="lazy"
             />
           </figcaption>
         </figure>
       </div>
       <p class="th-story-index__intro mt-4">
-        {t(locale, "storyThanks")}
+        {t("storyThanks")}
       </p>
     </section>
   </div>

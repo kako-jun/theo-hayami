@@ -10,7 +10,7 @@
 import Breadcrumb from "../../components/Breadcrumb.astro";
 import LibraryLayout from "../../layouts/LibraryLayout.astro";
 import { VOTE_TARGETS } from "../../lib/rankingVote";
-import { localeFromPath, localePath, t } from "../../i18n";
+import { pair, part, t } from "../../i18n";
 import { GUEST_NAMES_EN } from "../../i18n/names";
 import { localizeResident } from "../../i18n/names";
 
@@ -28,39 +28,35 @@ import { localizeResident } from "../../i18n/names";
 // create すると同じID文字列になるのは必然（偶然ではない）。それぞれ /ranking?id=... と
 // /bbs?id=... のエンドポイントで名前空間が分かれているため、動作上の衝突はない）。
 const BBS_ID = "theo-hayami-fc727d17";
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
 // 投票の保存キー（Nostalgic ランキングの name）は言語に関わらず ja の名前のまま（言語を跨いで同じ票に集計する）。
 // 表示名だけをロケールで差し替える。
 const voteTargets = VOTE_TARGETS.map((r) => {
-  const display =
-    locale === "en"
-      ? ((r as { slug: string }).slug in GUEST_NAMES_EN
-          ? GUEST_NAMES_EN[r.slug]!.name
-          : localizeResident(r as Parameters<typeof localizeResident>[0], locale).name)
-      : r.name;
-  return { slug: r.slug, name: r.name, displayName: display };
+  const displayEn =
+    r.slug in GUEST_NAMES_EN
+      ? GUEST_NAMES_EN[r.slug]!.name
+      : part(localizeResident(r as Parameters<typeof localizeResident>[0]).name, "en");
+  return { slug: r.slug, name: r.name, displayName: pair(r.name, displayEn), displayNameJa: r.name, displayNameEn: displayEn };
 });
 ---
 
 <LibraryLayout
-  title={t(locale, "commTitle")}
-  description={t(locale, "commDescription")}
+  title={t("commTitle")}
+  description={t("commDescription")}
   bgImage="shadow-library/history-hall.webp"
   ogImage="promotional/cast/tea-time-cast.webp"
 >
   <div class="max-w-3xl mx-auto px-4 pt-10 pb-16">
     <Breadcrumb
       trail={[
-        { label: t(locale, "crumbTop"), href: "/" },
-        { label: t(locale, "crumbTeaTime"), href: "/tea-time" },
-        { label: t(locale, "crumbTerminal") },
+        { label: t("crumbTop"), href: "/" },
+        { label: t("crumbTeaTime"), href: "/tea-time" },
+        { label: t("crumbTerminal") },
       ]}
     />
 
     <header class="mt-8 th-glow">
       <p class="th-magazine-section__folio">004 / TEA TIME</p>
-      <h1 class="text-2xl sm:text-3xl mt-2" style="color: var(--color-th-theo);">{t(locale, "crumbTerminal")}</h1>
+      <h1 class="text-2xl sm:text-3xl mt-2" style="color: var(--color-th-theo);">{t("crumbTerminal")}</h1>
     </header>
 
     <!-- 導入文は姉妹ページ tea-time.astro と同じ本文規約（.th-story-index__intro=
@@ -68,16 +64,16 @@ const voteTargets = VOTE_TARGETS.map((r) => {
          本文のサイズ/行間/色/余白を本編・けふのティータイムと統一）。 -->
     <section class="th-story-index-intro mt-8">
       <p class="th-story-index__intro">
-        {t(locale, "commIntro")}
+        {t("commIntro")}
       </p>
     </section>
 
     <!-- 投票UIは枠・箱を持たせず、書庫の地色の上に顔を直接並べる（kako-jun指摘 #134:
          枠もいらない・一つの作品として）。外側の .th-panel の箱は撤去。 -->
     <section class="mt-8">
-      <h2 class="text-xl" style="color: var(--color-th-theo);">{t(locale, "commVoteHeading")}</h2>
+      <h2 class="text-xl" style="color: var(--color-th-theo);">{t("commVoteHeading")}</h2>
       <p class="th-story-index__intro mt-4">
-        {t(locale, "commVoteIntro")}
+        {t("commVoteIntro")}
       </p>
 
       <!-- 全10人（住人8＋せお＋ヴィンチア）を bust.webp で統一表示。ポートレート・カード
@@ -101,9 +97,10 @@ const voteTargets = VOTE_TARGETS.map((r) => {
                 type="button"
                 class="th-vote-card"
                 data-vote-name={resident.name}
-                data-display-name={resident.displayName}
+                data-display-name-ja={resident.displayNameJa}
+                data-display-name-en={resident.displayNameEn}
                 data-resident-slug={resident.slug}
-                aria-label={t(locale, "commVoteAria", { name: resident.displayName })}
+                aria-label={t("commVoteAria", { name: resident.displayName })}
                 disabled
               >
                 <span class="th-vote-card__portrait th-face-crop th-face-crop--bust">
@@ -129,10 +126,12 @@ const voteTargets = VOTE_TARGETS.map((r) => {
         mergeRankingEntries,
         parseVoteRateLimitSeconds,
       } from "../../lib/rankingVote";
-      import { documentLocale, t } from "../../i18n";
+      import { documentLocale, tLocale } from "../../i18n";
+      import type { UiKey } from "../../i18n";
       import type { RankingEntry } from "../../lib/rankingVote";
 
-      const locale = documentLocale();
+      // 言語は切り替わりうるので、文言は使う時点の言語で引く。
+      const T = (key: UiKey, vars?: Record<string, string | number>) => tLocale(documentLocale(), key, vars);
       const listEl = document.querySelector<HTMLUListElement>("[data-vote-list]");
       const statusEl = document.querySelector<HTMLElement>("[data-vote-status]");
 
@@ -187,7 +186,7 @@ const voteTargets = VOTE_TARGETS.map((r) => {
             const res = await fetch(buildRankingGetUrl(RANKING_ID, 100));
             const data: { success?: boolean; data?: { entries?: RankingEntry[] } } = await res.json();
             if (!res.ok || !data.success) {
-              setStatus(t(locale, "commLoadFailed"));
+              setStatus(T("commLoadFailed"));
               return;
             }
             cachedEntries = data.data?.entries ?? [];
@@ -195,7 +194,7 @@ const voteTargets = VOTE_TARGETS.map((r) => {
             setButtonsDisabled(false);
           } catch {
             // 取得に失敗した場合はボタンを disabled のまま残す（レイアウトは壊れない）。
-            setStatus(t(locale, "commLoadFailed"));
+            setStatus(T("commLoadFailed"));
           }
         }
 
@@ -210,7 +209,7 @@ const voteTargets = VOTE_TARGETS.map((r) => {
 
         async function vote(name: string, displayName: string, button: HTMLButtonElement) {
           setButtonsDisabled(true);
-          setStatus(t(locale, "commVoting", { name: displayName }));
+          setStatus(T("commVoting", { name: displayName }));
           try {
             const currentScore = findCurrentScore(cachedEntries, name);
             const submitRes = await fetch(buildRankingSubmitUrl(RANKING_ID, name, currentScore + 1));
@@ -221,14 +220,14 @@ const voteTargets = VOTE_TARGETS.map((r) => {
               const seconds = parseVoteRateLimitSeconds(submitData.error ?? "");
               setStatus(
                 seconds !== null
-                  ? formatVoteWaitMessage(seconds, locale)
-                  : t(locale, "commVoteBusy")
+                  ? formatVoteWaitMessage(seconds)
+                  : T("commVoteBusy")
               );
               return;
             }
 
             if (!submitRes.ok || !submitData.success) {
-              setStatus(t(locale, "commVoteFailed"));
+              setStatus(T("commVoteFailed"));
               return;
             }
 
@@ -236,11 +235,11 @@ const voteTargets = VOTE_TARGETS.map((r) => {
             // （追加の get は呼ばない＝API呼び出しは submit の1回だけ。「丸ごと置換」ではなく
             // マージにする理由は mergeRankingEntries のコメント参照）。
             cachedEntries = mergeRankingEntries(cachedEntries, submitData.data?.entries ?? []);
-            setStatus(t(locale, "commVoted", { name: displayName }));
+            setStatus(T("commVoted", { name: displayName }));
             renderRows(cachedEntries);
             lightUp(button);
           } catch {
-            setStatus(t(locale, "commVoteNetFailed"));
+            setStatus(T("commVoteNetFailed"));
           } finally {
             setButtonsDisabled(false);
           }
@@ -250,7 +249,7 @@ const voteTargets = VOTE_TARGETS.map((r) => {
           const name = button.dataset.voteName;
           if (!name) continue;
           button.addEventListener("click", () => {
-            void vote(name, button.dataset.displayName ?? name, button);
+            void vote(name, (documentLocale() === "ja" ? button.dataset.displayNameJa : button.dataset.displayNameEn) ?? name, button);
           });
         }
 
@@ -264,12 +263,12 @@ const voteTargets = VOTE_TARGETS.map((r) => {
          （kako-jun指摘 #134: タイトル二重・箱過剰）。説明文と mt-10 のセクション間隔は維持。 -->
     <section class="mt-10">
       <p class="th-story-index__intro">
-        {t(locale, "commBbsIntro")}
+        {t("commBbsIntro")}
       </p>
       <figure class="th-atmosphere-image th-atmosphere-image--bbs">
         <img
           src="/images/promotional/cast/tea-topic-table.webp"
-          alt={t(locale, "commBbsAlt")}
+          alt={t("commBbsAlt")}
           loading="lazy"
         />
       </figure>
@@ -281,7 +280,7 @@ const voteTargets = VOTE_TARGETS.map((r) => {
         <nostalgic-bbs
           id={BBS_ID}
           theme="dark"
-          lang={t(locale, "commBbsLang")}
+          lang={t("commBbsLang")}
           width="100%"
           style="
             --bbs-bg-color: #12111a;
@@ -300,8 +299,8 @@ const voteTargets = VOTE_TARGETS.map((r) => {
       <script is:inline src="https://nostalgic.llll-ll.com/components/bbs.js" defer></script>
     </section>
 
-    <nav class="th-page-nav mt-10" aria-label={t(locale, "nextAria")}>
-      <a href={L("/tea-time")} class="th-link-button no-underline">{t(locale, "crumbTeaTime")}</a>
+    <nav class="th-page-nav mt-10" aria-label={t("nextAria")}>
+      <a href="/tea-time" class="th-link-button no-underline">{t("crumbTeaTime")}</a>
     </nav>
   </div>
 </LibraryLayout>

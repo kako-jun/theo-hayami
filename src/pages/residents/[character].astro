@@ -1,6 +1,7 @@
 ---
 import Breadcrumb from "../../components/Breadcrumb.astro";
 import LibraryLayout from "../../layouts/LibraryLayout.astro";
+import LangImg from "../../components/LangImg.astro";
 import ReadMarks from "../../components/ReadMarks.astro";
 import { RESIDENTS, findResident } from "../../data/residents";
 import {
@@ -10,7 +11,7 @@ import {
   loadThemes,
   themeSymbolImage,
 } from "../../lib/scripts";
-import { localeFromPath, localePath, t } from "../../i18n";
+import { t } from "../../i18n";
 import { localizeCategory, localizeResident, localizeThemes, storyTitle } from "../../i18n/names";
 
 export function getStaticPaths() {
@@ -21,31 +22,29 @@ export function getStaticPaths() {
 
 const { character } = Astro.params;
 const baseResident = findResident(character);
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
 // getStaticPaths は RESIDENTS からしか params を作らないため、ここに来る時点で必ず見つかる。
 if (!baseResident) {
   throw new Error(`未知の住人スラッグ: ${character}`);
 }
-const resident = localizeResident(baseResident, locale);
+const resident = localizeResident(baseResident);
 
 const themeSlugs = new Set(loadCharacterThemes().find((c) => c.slug === character)?.themes ?? []);
 // 業の日本語名・並び順はハブ(script.md)正本の loadThemes() から引く。
-const themes = localizeThemes(loadThemes().filter((th) => themeSlugs.has(th.slug)), locale);
-const themeCategories = groupThemesByCategory(themes).map((g) => ({ ...g, category: localizeCategory(g.category, locale) }));
+const themes = localizeThemes(loadThemes().filter((th) => themeSlugs.has(th.slug)));
+const themeCategories = groupThemesByCategory(themes).map((g) => ({ ...g, category: localizeCategory(g.category) }));
 // この住人の「初めての問答（おはこ）」への恒久導線（Issue #41）。無ければ節ごと出さない。
 const ohako = findOhako(character);
 ---
 
 <LibraryLayout
-  title={`${resident.name} ── ${t(locale, "siteName")}`}
-  description={t(locale, "residentDescription", { name: resident.name, ability: resident.ability, blurb: resident.blurb })}
+  title={`${resident.name} ── ${t("siteName")}`}
+  description={t("residentDescription", { name: resident.name, ability: resident.ability, blurb: resident.blurb })}
   bgImage="shadow-library/grand-reading-room-v.webp"
   ogImage={`promotional/residents/${resident.slug}-feature.webp`}
 >
   <div class="max-w-5xl mx-auto px-4 pt-10 pb-16">
     <Breadcrumb
-      trail={[{ label: t(locale, "crumbTop"), href: "/" }, { label: t(locale, "crumbResidents"), href: "/anthology" }, { label: resident.name }]}
+      trail={[{ label: t("crumbTop"), href: "/" }, { label: t("crumbResidents"), href: "/anthology" }, { label: resident.name }]}
     />
 
     <div class="max-w-3xl mx-auto">
@@ -58,16 +57,15 @@ const ohako = findOhako(character);
           loading="eager"
         />
         <div class="th-resident-feature__copy th-glow">
-          <p class="th-resident-feature__kicker">{t(locale, "residentFileKicker", { slug: resident.slug })}</p>
+          <p class="th-resident-feature__kicker">{t("residentFileKicker", { slug: resident.slug })}</p>
           <h1 class="sr-only">{resident.name}</h1>
-          <img
-            src={`/images/nameplates/${locale}/${resident.slug}.webp`}
-            alt=""
+          <LangImg
+            ja={{ src: `/images/nameplates/ja/${resident.slug}.webp` }}
+            en={{ src: `/images/nameplates/en/${resident.slug}.webp` }}
             class="th-resident-feature__nameplate"
-            loading="eager"
             aria-hidden="true"
           />
-          <p class="th-resident-feature__ability">{t(locale, "residentAbility", { ability: resident.ability, thought: resident.thought })}</p>
+          <p class="th-resident-feature__ability">{t("residentAbility", { ability: resident.ability, thought: resident.thought })}</p>
         </div>
       </header>
 
@@ -80,14 +78,14 @@ const ohako = findOhako(character);
         ohako && (
           <section class="mb-10">
             <h2 class="text-base mb-3" style="color: var(--color-th-gold-bright);">
-              {t(locale, "residentOhakoHeading")}
+              {t("residentOhakoHeading")}
             </h2>
             {/* data-slug は ReaderFrame が完読時に markRead する slug（= ohako.slug = `ohako-${character}`）
                 と同一。free の扉と同じ規約で ReadMarks が既読なら金の完読印（.th-door.is-read）を付ける。 */}
-            <a href={L(`/main/${ohako.slug}`)} data-slug={ohako.slug} class="th-door block no-underline">
-              <p style="color: var(--color-th-ivory);">{storyTitle(ohako.slug, ohako.title, locale)}</p>
+            <a href={`/main/${ohako.slug}`} data-slug={ohako.slug} class="th-door block no-underline">
+              <p style="color: var(--color-th-ivory);">{storyTitle(ohako.slug, ohako.title)}</p>
               <p class="text-xs mt-2" style="color: var(--color-th-ivory-dim);">
-                {t(locale, "residentOhakoNote", { name: resident.name })}
+                {t("residentOhakoNote", { name: resident.name })}
               </p>
             </a>
           </section>
@@ -96,7 +94,7 @@ const ohako = findOhako(character);
     </div>
 
     <h2 class="text-base mb-4" style="color: var(--color-th-gold-bright);">
-      {t(locale, "residentAnswersHeading", { name: resident.name })}
+      {t("residentAnswersHeading", { name: resident.name })}
     </h2>
     <div class="th-theme-category-list th-theme-category-list--compact">
       {
@@ -113,7 +111,7 @@ const ohako = findOhako(character);
                   const symbolImage = themeSymbolImage(theme.slug);
                   return (
                     <a
-                      href={L(`/free/${theme.slug}__${resident.slug}`)}
+                      href={`/free/${theme.slug}__${resident.slug}`}
                       data-slug={`${theme.slug}__${resident.slug}`}
                       data-resident-choice={resident.slug}
                       class={`th-door block no-underline${symbolImage ? " th-door--symbol" : ""}`}

@@ -1,0 +1,9 @@
+---
+// Issue #4: 子要素の HTML を描画し、その中の「ja と en の組」（src/i18n の pair()）を展開する。
+// 1 ページ 1 アドレスで、同じ HTML に両言語を持たせるための仕上げ処理（resolve の説明は src/i18n/index.ts）。
+import { resolve } from "../i18n";
+
+const html = await Astro.slots.render("default");
+---
+
+<Fragment set:html={resolve(html)} />

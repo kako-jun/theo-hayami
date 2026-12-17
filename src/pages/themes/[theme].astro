@@ -4,7 +4,7 @@ import LibraryLayout from "../../layouts/LibraryLayout.astro";
 import ReadMarks from "../../components/ReadMarks.astro";
 import { RESIDENTS } from "../../data/residents";
 import { loadThemes } from "../../lib/scripts";
-import { localeFromPath, localePath, t } from "../../i18n";
+import { t } from "../../i18n";
 import { localizeResident, themeTitle } from "../../i18n/names";
 
 export function getStaticPaths() {
@@ -15,32 +15,30 @@ export function getStaticPaths() {
 }
 
 const { theme: baseTheme } = Astro.props;
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
-const theme = { ...baseTheme, title: themeTitle(baseTheme.slug, baseTheme.title, locale) };
+const theme = { ...baseTheme, title: themeTitle(baseTheme.slug, baseTheme.title) };
 
 // 表示順は住人プロフィールの正典順（character_bible.md）で揃え、
 // このお題に実在する組み合わせだけに絞る（存在しない組み合わせは出さない＝カバレッジ地図）。
-const residents = RESIDENTS.filter((r) => theme.characters.includes(r.slug)).map((r) => localizeResident(r, locale));
+const residents = RESIDENTS.filter((r) => theme.characters.includes(r.slug)).map((r) => localizeResident(r));
 ---
 
 <LibraryLayout
-  title={`${theme.title} ── ${t(locale, "siteName")}`}
-  description={t(locale, "themeDescription", { title: theme.title })}
+  title={`${theme.title} ── ${t("siteName")}`}
+  description={t("themeDescription", { title: theme.title })}
   bgImage="shadow-library/grand-reading-room-v.webp"
 >
   <div class="max-w-3xl mx-auto px-4 pt-10 pb-16">
     <Breadcrumb
       trail={[
-        { label: t(locale, "crumbTop"), href: "/" },
-        { label: t(locale, "crumbThemes"), href: "/themes" },
+        { label: t("crumbTop"), href: "/" },
+        { label: t("crumbThemes"), href: "/themes" },
         { label: theme.title },
       ]}
     />
 
     <header class="text-center my-8 th-glow">
-      <h1 class="text-2xl sm:text-3xl" style="color: var(--color-th-theo);">{t(locale, "quoteOpen")}{theme.title}{t(locale, "quoteClose")}</h1>
-      <p class="mt-2 text-sm" style="color: var(--color-th-ivory-dim);">{t(locale, "themeLead")}</p>
+      <h1 class="text-2xl sm:text-3xl" style="color: var(--color-th-theo);">{t("quoteOpen")}{theme.title}{t("quoteClose")}</h1>
+      <p class="mt-2 text-sm" style="color: var(--color-th-ivory-dim);">{t("themeLead")}</p>
     </header>
 
     <ul class="grid gap-3 sm:grid-cols-2">
@@ -48,7 +46,7 @@ const residents = RESIDENTS.filter((r) => theme.characters.includes(r.slug)).map
         residents.map((resident) => (
           <li>
             <a
-              href={L(`/free/${theme.slug}__${resident.slug}`)}
+              href={`/free/${theme.slug}__${resident.slug}`}
               data-slug={`${theme.slug}__${resident.slug}`}
               data-resident={resident.slug}
               data-resident-choice={resident.slug}
@@ -61,8 +59,8 @@ const residents = RESIDENTS.filter((r) => theme.characters.includes(r.slug)).map
                 loading="lazy"
               />
               <span class="th-theme-resident-choice__body">
-                <span class="th-theme-resident-choice__name">{t(locale, "themeAskResident", { name: resident.name })}</span>
-                <span class="th-theme-resident-choice__meta">{t(locale, "residentAbility", { ability: resident.ability, thought: resident.thought })}</span>
+                <span class="th-theme-resident-choice__name">{t("themeAskResident", { name: resident.name })}</span>
+                <span class="th-theme-resident-choice__meta">{t("residentAbility", { ability: resident.ability, thought: resident.thought })}</span>
               </span>
             </a>
           </li>

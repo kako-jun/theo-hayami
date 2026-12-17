@@ -1,5 +1,5 @@
 ---
-import { localeFromPath, localePath, t } from "../i18n";
+import { t } from "../i18n";
 
 interface Crumb {
   label: string;
@@ -9,15 +9,14 @@ interface Props {
   trail: Crumb[];
 }
 const { trail } = Astro.props;
-const locale = localeFromPath(Astro.url.pathname);
 ---
 
-<nav class="th-breadcrumb" aria-label={t(locale, "breadcrumbAria")}>
+<nav class="th-breadcrumb" aria-label={t("breadcrumbAria")}>
   {
     trail.map((crumb, i) => (
       <>
         {i > 0 && <span aria-hidden="true"> › </span>}
-        {crumb.href ? <a href={localePath(locale, crumb.href)}>{crumb.label}</a> : <span>{crumb.label}</span>}
+        {crumb.href ? <a href={crumb.href}>{crumb.label}</a> : <span>{crumb.label}</span>}
       </>
     ))
   }

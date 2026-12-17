@@ -1,64 +1,62 @@
 ---
 import Breadcrumb from "../components/Breadcrumb.astro";
 import LibraryLayout from "../layouts/LibraryLayout.astro";
-import { localeFromPath, localePath, t } from "../i18n";
+import { t } from "../i18n";
 
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
 ---
 
 <LibraryLayout
-  title={t(locale, "aboutTitle")}
-  description={t(locale, "aboutDescription")}
+  title={t("aboutTitle")}
+  description={t("aboutDescription")}
   bgImage="shadow-library/grand-reading-room-v.webp"
 >
   <div class="max-w-3xl mx-auto px-4 pt-10 pb-16">
-    <Breadcrumb trail={[{ label: t(locale, "crumbTop"), href: "/" }, { label: t(locale, "crumbAbout") }]} />
+    <Breadcrumb trail={[{ label: t("crumbTop"), href: "/" }, { label: t("crumbAbout") }]} />
 
     <header class="text-center my-8 th-glow">
       <p class="th-magazine-section__folio">005 / ABOUT</p>
-      <h1 class="text-2xl sm:text-3xl" style="color: var(--color-th-theo);">{t(locale, "aboutHeading")}</h1>
+      <h1 class="text-2xl sm:text-3xl" style="color: var(--color-th-theo);">{t("aboutHeading")}</h1>
       <p class="mt-3 text-sm leading-loose" style="color: var(--color-th-ivory-dim);">
-        {t(locale, "aboutLead")}
+        {t("aboutLead")}
       </p>
     </header>
 
     <div class="space-y-6">
       <section class="th-panel p-6 sm:p-7">
-        <h2 class="text-xl" style="color: var(--color-th-theo);">{t(locale, "aboutWhatH")}</h2>
+        <h2 class="text-xl" style="color: var(--color-th-theo);">{t("aboutWhatH")}</h2>
         <p class="mt-4 text-sm leading-loose" style="color: var(--color-th-ivory);">
-          {t(locale, "aboutWhatBody")}
+          {t("aboutWhatBody")}
         </p>
       </section>
 
       <section class="th-panel p-6 sm:p-7">
-        <h2 class="text-xl" style="color: var(--color-th-theo);">{t(locale, "aboutHowH")}</h2>
+        <h2 class="text-xl" style="color: var(--color-th-theo);">{t("aboutHowH")}</h2>
         <p class="mt-4 text-sm leading-loose" style="color: var(--color-th-ivory);">
-          {t(locale, "aboutHowBody")}
+          {t("aboutHowBody")}
         </p>
       </section>
 
       <section class="th-panel p-6 sm:p-7">
-        <h2 class="text-xl" style="color: var(--color-th-theo);">{t(locale, "aboutStaffH")}</h2>
+        <h2 class="text-xl" style="color: var(--color-th-theo);">{t("aboutStaffH")}</h2>
         <p class="mt-4 text-sm leading-loose text-center" style="color: var(--color-th-ivory-dim);">
           Planning Div. 42
         </p>
         <dl class="mt-4 grid gap-3 text-sm leading-loose text-center" style="color: var(--color-th-ivory);">
           <div>
-            <dt style="color: var(--color-th-gold-bright);">{t(locale, "aboutRolePlanning")}</dt>
+            <dt style="color: var(--color-th-gold-bright);">{t("aboutRolePlanning")}</dt>
             <dd>kako-jun</dd>
           </div>
           <div>
-            <dt style="color: var(--color-th-gold-bright);">{t(locale, "aboutRoleGraphics")}</dt>
+            <dt style="color: var(--color-th-gold-bright);">{t("aboutRoleGraphics")}</dt>
             <dd>jokin</dd>
           </div>
         </dl>
       </section>
 
       <section class="th-panel p-6 sm:p-7">
-        <h2 class="text-xl" style="color: var(--color-th-theo);">{t(locale, "aboutSupportH")}</h2>
+        <h2 class="text-xl" style="color: var(--color-th-theo);">{t("aboutSupportH")}</h2>
         <p class="mt-4 text-sm leading-loose" style="color: var(--color-th-ivory);">
-          {t(locale, "aboutSupportBody")}
+          {t("aboutSupportBody")}
         </p>
         <div class="text-right">
           <a href="https://llll-ll.com" target="_blank" rel="noopener noreferrer" class="th-link-button inline-block mt-5 no-underline">

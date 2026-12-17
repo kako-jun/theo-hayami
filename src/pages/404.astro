@@ -1,26 +1,24 @@
 ---
 import LibraryLayout from "../layouts/LibraryLayout.astro";
-import { localeFromPath, localePath, t } from "../i18n";
+import { pairLines, t } from "../i18n";
 
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
-const notFoundBody = t(locale, "notFoundBody").split("\n");
+const notFoundBody = pairLines(t("notFoundBody"));
 ---
 
 <LibraryLayout
-  title={t(locale, "notFoundTitle")}
-  description={t(locale, "notFoundDescription")}
+  title={t("notFoundTitle")}
+  description={t("notFoundDescription")}
   bgImage="shadow-library/spiral-stacks.webp"
 >
   <div class="max-w-xl mx-auto px-4 pt-24 pb-16 text-center">
     <section class="th-panel p-8">
-      <h1 class="text-2xl mb-4" style="color: var(--color-th-theo);">{t(locale, "notFoundHeading")}</h1>
+      <h1 class="text-2xl mb-4" style="color: var(--color-th-theo);">{t("notFoundHeading")}</h1>
       <p class="leading-loose text-sm" style="color: var(--color-th-ivory-dim);">
         {notFoundBody[0]}<br />
         {notFoundBody[1]}
       </p>
       <div class="th-page-nav mt-6">
-        <a href={L("/")} class="th-link-button no-underline">{t(locale, "notFoundBack")}</a>
+        <a href="/" class="th-link-button no-underline">{t("notFoundBack")}</a>
       </div>
     </section>
   </div>

@@ -20,7 +20,7 @@
 //     レスポンス文言とは別物）。
 
 import { RESIDENTS } from "../data/residents";
-import { t } from "../i18n";
+import { tLocale } from "../i18n";
 import type { Locale } from "../i18n";
 
 export const NOSTALGIC_API_BASE = "https://api.nostalgic.llll-ll.com";
@@ -122,5 +122,5 @@ export function parseVoteRateLimitSeconds(message: string): number | null {
 
 /** 残り秒数から案内文を組み立てる（Issue #131 指定文言）。 */
 export function formatVoteWaitMessage(seconds: number, locale: Locale = "ja"): string {
-  return t(locale, "commVoteWait", { seconds });
+  return tLocale(locale, "commVoteWait", { seconds });
 }
