@@ -56,7 +56,7 @@ export const RESIDENT_NAMES_EN: Record<string, ResidentNames> = {
   spino: {
     name: "Spino",
     ability: "Pantheism",
-    thought: "Pantheism",
+    thought: "God or Nature",
     sourceLight: "The Light of Spinoza",
     origin: "Spinoza",
     blurb:

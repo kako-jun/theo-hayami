@@ -283,7 +283,7 @@ const en: UiDict = {
   themesToResidents: "Choose by resident",
   themeDescription:
     "The residents of the Starsea of Wisdom each answer \"{title}\" with their own thought.",
-  themeLead: "Whom will you ask about this?",
+  themeLead: "Whom will you ask about this theme?",
   themeAskResident: "Ask {name}",
   residentAbility: "Wisdom: {ability} ({thought})",
   residentAbilityShort: "Wisdom: {ability}",
