@@ -1,4 +1,5 @@
 ---
+import { localeFromPath, t } from "../i18n";
 // Issue #67: PWAインストール促しUI。mypace（repos/2025/mypace/apps/web/src/hooks/ui/usePWAInstall.ts
 // + components/pwa/InstallBanner.tsx）と同じ流れをAstro/vanilla JSに移植する
 // （theo-hayamiはReact等のUIフレームワークを持たない静的サイトのため、React hookではなく
@@ -15,19 +16,20 @@
 //   ページ読み込み時から常時DOMに存在させておく（表示時に初めて挿入する overlay とは
 //   その点だけ異なる。挿入済みの live region の中身/可視状態が変わった時にも
 //   読み上げられるのは同じ仕組み）。
+const locale = localeFromPath(Astro.url.pathname);
 ---
 
 <div id="th-pwa-install-banner" class="th-pwa-install-banner" role="status" aria-live="polite" hidden>
   <div class="th-pwa-install-banner__panel th-panel">
-    <p class="th-pwa-install-banner__message">ホーム画面に追加すると、次からすぐ開けます。</p>
+    <p class="th-pwa-install-banner__message">{t(locale, "pwaInstallMessage")}</p>
     <button
       type="button"
       id="th-pwa-install-btn"
       class="th-link-button th-link-button--primary th-pwa-install-banner__install"
     >
-      追加する
+      {t(locale, "pwaInstallButton")}
     </button>
-    <button type="button" id="th-pwa-install-dismiss" class="th-pwa-install-banner__dismiss" aria-label="閉じる">
+    <button type="button" id="th-pwa-install-dismiss" class="th-pwa-install-banner__dismiss" aria-label={t(locale, "pwaInstallClose")}>
       ×
     </button>
   </div>

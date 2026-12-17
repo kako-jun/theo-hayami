@@ -147,7 +147,7 @@ name-name は終劇（endStory）到達時、**埋め込み時のみ**親へ pos
 - `disappearedResidents` は本編完了時に導出して保存する。`act2-02` 完了で `spino`、`act3-01` 完了で `hegru`/`kantia`、`act3-02` 完了で `aristo`、`act3-04` 完了で `dekaris`、`act4-01` 完了で `hue`/`ou`/`makiya`。
 - `ReadMarks.astro` は保存済みの `disappearedResidents` を読み、`data-resident-choice` が付いた自由行動の住人選択を `.is-disappeared` にする。`href` を外し、`aria-disabled="true"` を付ける。表示は `DEAD` や灰色化ではなく階調反転で、現実側の UI へ侵食してきたホラーとして見せる。
 - `promotional/residents/<slug>-feature.webp`: 住人選択カードと住人詳細ページに使うキャラ別ワイド絵。2026-07-11 18:54:56〜19:02:07 の生成画像を古い順に `ou` → `makiya` → `hue` → `spino` → `dekaris` → `hegru` → `kantia` → `aristo` → `vincia` → `theo` と対応させた。
-- `nameplates/{ja,en}/<slug>.webp`: キャラ名タイポグラフィ画像。キャラ別ページの大判キービジュアル上に重ねる題字として使う。本文・読むページ内の見出しはテキストのまま維持し、画像文字は記事内へ持ち込まない。将来の多言語化では同じ位置で `ja` / `en` を切り替える。
+- `nameplates/{ja,en}/<slug>.webp`: キャラ名タイポグラフィ画像。キャラ別ページの大判キービジュアル上に重ねる題字として使う。本文・読むページ内の見出しはテキストのまま維持し、画像文字は記事内へ持ち込まない。多言語化（Issue #2）で、`/en/` 以下では同じ位置の画像を `en` に切り替えている。
 
 ## OGP
 
@@ -193,3 +193,18 @@ mypace（`repos/2025/mypace/apps/web`）方式に揃える。hanoba は `generat
 
 - 参戦ムービー導線: `ResidentCard.astro` に `<div data-slot="entrance-movie" hidden>` を `<a>` の外（兄弟）に用意済み（`<a>` 入れ子の interactive trigger は不正HTMLになるため）。
 - 本編四幕（`/story`）・けふのティータイム（Issue #15）。
+
+## 多言語化（Issue #2）
+
+- 方式: Astro i18n（`defaultLocale: ja`・`prefixDefaultLocale: false`）。ja は従来どおりプレフィックスなし、英語は `/en/` 以下に全ページを持つ。`src/pages/en/` の各ファイルは ja のページを読み込むだけの薄い入口で、本体は ja 側の `src/pages/` に1つだけ置く。
+- 言語は URL から決まる（`src/i18n/index.ts` の `localeFromPath`）。`<html lang>`・hreflang・canonical・JSON-LD・sitemap（`@astrojs/sitemap` の i18n）はこれに従う。
+- UI 文字列の辞書は `src/i18n/ui.ts`（ja/en を同じキーで持つ）。固有名詞・タイトルの英語表記（住人・業・本編題・ティータイム題・世界用語）は `src/i18n/names.ts` の1か所。ja の表示は従来どおり `content/` と `src/data/` が正本。
+- 言語切替は画面右上（シェアボタンの左）の「ja en」。現在の言語は強調・リンクなし、もう一方が同じページの別言語版へのリンク。
+- 範囲外: 脚本本文（`content/scripts/*`）は日本語のまま。main/free/tea-time の読むページは `/en/` でも枠 UI だけ英語で、「英訳準備中」の案内を出す。栞（出典）の著作名も脚本の表記のまま。
+- クライアントスクリプトの文言は `documentLocale()`（`<html lang>`）で辞書を引く。既読は slug 単位なので言語を跨いで共有される。投票（Nostalgic ランキング）の保存キーは言語に関わらず ja の名前のまま。
+- 英語の用語: 自由行動 = Free Time（ペルソナ・ダンガンロンパの公式英訳）、業 = the Human Condition（「業から選ぶ」= By Human Condition。karma は仏教専門語で報いの意になるため使わない）。
+- 既知の制約（許容）:
+  - `/tea-time/community` の掲示板（Nostalgic BBS）の見出しは、Nostalgic 側の保存タイトルのため `/en/` でも日本語のまま（このリポでは直せない）。
+  - `/en/` の読むページ（main/free/tea-time）は英訳前は日本語脚本を ja と二重に持つ。SW のプリキャッシュも約5.2MB から約9.3MB に増えた（許容）。英訳後は脚本が言語別になる。
+  - `/en/` 配下の未存在 URL は、Cloudflare Pages の仕様でルートの日本語 404 が出る（`/en/404/` ページ自体は生成される）。
+

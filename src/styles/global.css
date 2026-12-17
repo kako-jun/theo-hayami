@@ -386,18 +386,26 @@ a {
   margin-left: 0.9em;
 }
 
-/* 全ページ共通のシェア導線。パンくずは各ページ本文の左上に出るため、右上固定で
-   視線の邪魔をしない小さな蔵書票として置く。言葉は用途優先で短く「シェア」。 */
-.th-share-page {
+/* 画面右上（全ページ共通）: 言語切替（Issue #2・llll-ll と同じ「ja en」の文字だけの切替。現在の言語は
+   強調してリンクにせず、別の言語だけがリンク）と、シェア導線を横に並べる。パンくずは各ページ本文の左上に
+   出るため、右上固定で視線の邪魔をしない小さな蔵書票として置く。言語切替はシェアと同じ見た目の枠で隣に揃える。
+   以前は .th-share-page 単体が position:fixed だったが、言語切替を足すため固定位置は親 .th-topbar が持つ
+   （位置・余白・モバイル値は従来のシェア単体と同一）。 */
+.th-topbar {
   --th-share-offset-x: max(0.85rem, env(safe-area-inset-right, 0px));
   --th-share-offset-y: max(0.85rem, env(safe-area-inset-top, 0px));
   position: fixed;
   top: var(--th-share-offset-y);
   right: var(--th-share-offset-x);
   z-index: 80;
-  box-sizing: border-box;
+  display: flex;
+  align-items: stretch;
+  gap: 0.4rem;
   max-width: calc(100dvw - var(--th-share-offset-x) - 0.25rem);
-  overflow: hidden;
+}
+.th-lang,
+.th-share-page {
+  box-sizing: border-box;
   border: 1px solid rgba(184, 147, 79, 0.55);
   background: rgba(18, 17, 26, 0.68);
   color: var(--color-th-gold-bright);
@@ -407,15 +415,39 @@ a {
   letter-spacing: 0.12em;
   line-height: 1.2;
   white-space: nowrap;
-  text-overflow: ellipsis;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   box-shadow: 0 1px 0 rgba(230, 196, 126, 0.12) inset, 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+.th-share-page {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
   cursor: pointer;
   transition:
     border-color 0.2s ease,
     background-color 0.2s ease,
     color 0.2s ease;
+}
+.th-lang {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.7em;
+}
+.th-lang__item {
+  color: var(--color-th-gold-bright);
+  opacity: 0.7;
+}
+.th-lang__item.is-current {
+  color: var(--color-th-ivory);
+  font-weight: bold;
+  opacity: 1;
+}
+a.th-lang__item:hover,
+a.th-lang__item:focus-visible {
+  color: var(--color-th-ivory);
+  opacity: 1;
+  text-decoration: underline;
 }
 .th-share-page:hover,
 .th-share-page:focus-visible {
@@ -424,20 +456,24 @@ a {
   color: var(--color-th-ivory);
 }
 @media (max-width: 639px) {
-  .th-share-page {
+  .th-topbar {
     /* Android/Pixel では safe-area を足すと右上から下がり、本文へ被ることがある。 */
     --th-share-offset-x: 0.25rem;
     --th-share-offset-y: 0.25rem;
     top: 0.25rem;
     right: 0.25rem;
     max-width: calc(100dvw - 0.5rem);
+    gap: 0.25rem;
+  }
+  .th-lang,
+  .th-share-page {
     padding: 0.34rem 0.48rem;
     font-size: 0.64rem;
   }
 }
 @supports (-webkit-touch-callout: none) {
   @media (max-width: 639px) {
-    .th-share-page {
+    .th-topbar {
       --th-share-offset-x: max(0.25rem, env(safe-area-inset-right, 0px));
       --th-share-offset-y: max(0.25rem, env(safe-area-inset-top, 0px));
       top: var(--th-share-offset-y);
@@ -2236,4 +2272,18 @@ a {
 .th-shiori.is-lit .th-shiori__link:focus-visible {
   color: var(--color-th-gold-bright);
   text-decoration-color: var(--color-th-gold-bright);
+}
+
+/* 読むページの「英訳準備中」案内（Issue #2・en の読むページだけ）。脚本本文は日本語のまま。 */
+.th-reader__notice {
+  margin: 0.7rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+  color: var(--color-th-ivory-dim);
+  text-align: center;
+}
+.th-reader__notice strong {
+  color: var(--color-th-gold-bright);
+  font-weight: normal;
 }
