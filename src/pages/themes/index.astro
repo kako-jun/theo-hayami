@@ -4,33 +4,31 @@ import ReadMarks from "../../components/ReadMarks.astro";
 import ThemeCard from "../../components/ThemeCard.astro";
 import LibraryLayout from "../../layouts/LibraryLayout.astro";
 import { loadThemeCategories } from "../../lib/scripts";
-import { localeFromPath, localePath, t } from "../../i18n";
+import { t } from "../../i18n";
 import { localizeCategory, localizeThemes } from "../../i18n/names";
 
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
 
 const themeCategories = loadThemeCategories().map(({ category, themes }) => ({
-  category: localizeCategory(category, locale),
-  themes: localizeThemes(themes, locale),
+  category: localizeCategory(category),
+  themes: localizeThemes(themes),
 }));
 ---
 
 <LibraryLayout
-  title={t(locale, "themesTitle")}
-  description={t(locale, "themesDescription")}
+  title={t("themesTitle")}
+  description={t("themesDescription")}
   bgImage="shadow-library/grand-reading-room-v.webp"
 >
   <div class="max-w-5xl mx-auto px-4 pt-10 pb-16">
-    <Breadcrumb trail={[{ label: t(locale, "crumbTop"), href: "/" }, { label: t(locale, "crumbThemes") }]} />
+    <Breadcrumb trail={[{ label: t("crumbTop"), href: "/" }, { label: t("crumbThemes") }]} />
 
     <header class="text-center my-8 th-glow">
-      <p class="th-magazine-section__folio">{t(locale, "folioFree")}</p>
-      <h1 class="text-2xl sm:text-3xl" style="color: var(--color-th-theo);">{t(locale, "crumbThemes")}</h1>
+      <p class="th-magazine-section__folio">{t("folioFree")}</p>
+      <h1 class="text-2xl sm:text-3xl" style="color: var(--color-th-theo);">{t("crumbThemes")}</h1>
       <p class="mt-2 text-sm" style="color: var(--color-th-ivory-dim);">
-        {t(locale, "themesLead")}
+        {t("themesLead")}
       </p>
-      <a href={L("/anthology")} class="th-link-button inline-block mt-4 no-underline">{t(locale, "themesToResidents")}</a>
+      <a href="/anthology" class="th-link-button inline-block mt-4 no-underline">{t("themesToResidents")}</a>
     </header>
 
     <div class="th-theme-category-list">

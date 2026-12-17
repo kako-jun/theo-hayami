@@ -4,11 +4,9 @@ import LibraryLayout from "../layouts/LibraryLayout.astro";
 import ReadMarks from "../components/ReadMarks.astro";
 import { publishedTeaTimeQuestions, teaTimeQuestions } from "../data/teaTime";
 import { findResident } from "../data/residents";
-import { localeFromPath, localePath, t } from "../i18n";
+import { t } from "../i18n";
 import { localizeResident, localizeTeaTime } from "../i18n/names";
 
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
 
 // 索引の話者紹介文は各話題の residents 配列から生成する（二重管理を避ける）。
 const teaNumber = (number: number | undefined) => String(number ?? 0).padStart(2, "0");
@@ -16,23 +14,23 @@ const speakerLine = (residents: string[] | undefined) => {
   const names = (residents ?? [])
     .map((slug) => {
       const resident = findResident(slug);
-      return resident ? localizeResident(resident, locale).name : undefined;
+      return resident ? localizeResident(resident).name : undefined;
     })
     .filter((name): name is string => Boolean(name));
   return names.length > 0
-    ? t(locale, "teaSpeakersWith", { names: names.join(t(locale, "teaSpeakersJoin")) })
-    : t(locale, "teaSpeakersNone");
+    ? t("teaSpeakersWith", { names: names.join(t("teaSpeakersJoin")) })
+    : t("teaSpeakersNone");
 };
 ---
 
 <LibraryLayout
-  title={t(locale, "teaTitle")}
-  description={t(locale, "teaDescription")}
+  title={t("teaTitle")}
+  description={t("teaDescription")}
   bgImage="shadow-library/history-hall.webp"
   ogImage="promotional/cast/tea-time-cast.webp"
 >
   <div class="max-w-5xl mx-auto px-4 pt-10 pb-16">
-    <Breadcrumb trail={[{ label: t(locale, "crumbTop"), href: "/" }, { label: t(locale, "crumbTeaTime") }]} />
+    <Breadcrumb trail={[{ label: t("crumbTop"), href: "/" }, { label: t("crumbTeaTime") }]} />
 
     <section class="th-story-opening mt-8">
       <img
@@ -42,38 +40,38 @@ const speakerLine = (residents: string[] | undefined) => {
       />
       <div class="th-story-opening__copy th-glow">
         <p class="th-magazine-section__folio">004 / TEA TIME</p>
-        <h1>{t(locale, "crumbTeaTime")}</h1>
+        <h1>{t("crumbTeaTime")}</h1>
       </div>
     </section>
 
     <section class="th-story-index-intro mt-8">
       <p class="th-story-index__intro">
-        {t(locale, "teaIntro")}
+        {t("teaIntro")}
       </p>
     </section>
 
     <section class="mt-8">
-      <a href={L("/tea-time/community")} class="th-terminal-portal no-underline">
+      <a href="/tea-time/community" class="th-terminal-portal no-underline">
         <span class="th-terminal-portal__body">
-          <span class="th-terminal-portal__label">{t(locale, "teaPortalLabel")}</span>
+          <span class="th-terminal-portal__label">{t("teaPortalLabel")}</span>
           <span class="th-terminal-portal__desc">
-            {t(locale, "teaPortalDesc")}
+            {t("teaPortalDesc")}
           </span>
         </span>
-        <span class="th-terminal-portal__cue" aria-hidden="true">{t(locale, "teaPortalCue")}</span>
+        <span class="th-terminal-portal__cue" aria-hidden="true">{t("teaPortalCue")}</span>
       </a>
     </section>
 
     <section class="mt-10">
-      <h2 class="text-base mb-3 th-glow" style="color: var(--color-th-gold-bright);">{t(locale, "teaPublishedHeading")}</h2>
+      <h2 class="text-base mb-3 th-glow" style="color: var(--color-th-gold-bright);">{t("teaPublishedHeading")}</h2>
       <ol class="grid gap-3">
         {
           publishedTeaTimeQuestions.map((baseEntry) => {
-            const entry = localizeTeaTime(baseEntry, locale);
+            const entry = localizeTeaTime(baseEntry);
             return (
             <li>
               <a
-                href={L(`/tea-time/${entry.slug}`)}
+                href={`/tea-time/${entry.slug}`}
                 data-slug={`tea-${entry.slug}`}
                 class="th-door th-current-question th-current-question--featured block no-underline"
               >
@@ -90,25 +88,25 @@ const speakerLine = (residents: string[] | undefined) => {
     </section>
 
     <section class="mt-10">
-      <h2 class="text-base mb-3 th-glow" style="color: var(--color-th-gold-bright);">{t(locale, "teaPendingHeading")}</h2>
+      <h2 class="text-base mb-3 th-glow" style="color: var(--color-th-gold-bright);">{t("teaPendingHeading")}</h2>
       <figure class="th-atmosphere-image th-atmosphere-image--pending-topics">
         <img
           src="/images/promotional/cast/vincia-aristo-ou-study-table.webp"
-          alt={t(locale, "teaPendingAlt")}
+          alt={t("teaPendingAlt")}
           loading="lazy"
         />
       </figure>
       <ol class="grid gap-3">
         {
           teaTimeQuestions.map((baseEntry) => {
-            const entry = localizeTeaTime(baseEntry, locale);
+            const entry = localizeTeaTime(baseEntry);
             return (
             <li class="th-door th-current-question th-current-question--pending">
-              <span class="th-story-button__number">{t(locale, "teaPendingMark")}</span>
+              <span class="th-story-button__number">{t("teaPendingMark")}</span>
               <p style="color: var(--color-th-ivory);">{entry.title}</p>
               <p class="text-sm mt-2" style="color: var(--color-th-ivory-dim);">{entry.question}</p>
               <p class="text-xs mt-3" style="color: var(--color-th-gold-bright);">
-                {t(locale, "teaPendingNote")}
+                {t("teaPendingNote")}
               </p>
             </li>
             );

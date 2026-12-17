@@ -1,24 +1,29 @@
 ---
+import LangImg from "../components/LangImg.astro";
 import ReadMarks from "../components/ReadMarks.astro";
 import LibraryLayout from "../layouts/LibraryLayout.astro";
 import { publishedTeaTimeQuestions } from "../data/teaTime";
 import { loadEpisodes, loadStoryButtons } from "../lib/scripts";
-import { localeFromPath, localePath, t } from "../i18n";
+import { part, t } from "../i18n";
 import { localizeTeaTime, storyTitle } from "../i18n/names";
 
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
 
-const latestTeaTime = publishedTeaTimeQuestions[0] && localizeTeaTime(publishedTeaTimeQuestions[0], locale);
+const latestTeaTime = publishedTeaTimeQuestions[0] && localizeTeaTime(publishedTeaTimeQuestions[0]);
 const storyButtons = loadStoryButtons();
 const storyIds = storyButtons.map((entry) => entry.slug);
-const storyTitles = Object.fromEntries(storyButtons.map((entry) => [entry.slug, storyTitle(entry.slug, entry.title, locale)]));
+// 本編の題は ja/en 両方をスクリプトへ渡す（読了の表示は言語切替に追従できるよう両言語の span で出す）。
+const storyTitles = Object.fromEntries(
+  storyButtons.map((entry) => {
+    const title = storyTitle(entry.slug, entry.title);
+    return [entry.slug, { ja: part(title, "ja"), en: part(title, "en") }];
+  }),
+);
 const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
 ---
 
 <LibraryLayout
-  title={t(locale, "homeTitle")}
-  description={t(locale, "homeDescription")}
+  title={t("homeTitle")}
+  description={t("homeDescription")}
   bgImage="promotional/cast/shadow-library-reading-guide.webp"
   bgPosition="50% 38%"
   bgPositionMobile="50% 18%"
@@ -39,20 +44,18 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
       />
     </div>
     <div class="th-cover__copy th-glow">
-      <p class="th-cover__issue">{t(locale, "homeIssue")}</p>
-      <h1 class="sr-only">{t(locale, "siteName")}</h1>
-      <img
-        src={locale === "en" ? "/images/logo/theo-logo-en.webp" : "/images/logo/theo-logo.webp"}
-        alt=""
+      <p class="th-cover__issue">{t("homeIssue")}</p>
+      <h1 class="sr-only">{t("siteName")}</h1>
+      <LangImg
+        ja={{ src: "/images/logo/theo-logo.webp", width: 1200, height: 472 }}
+        en={{ src: "/images/logo/theo-logo-en.webp", width: 1200, height: 337 }}
         class="th-cover__logo"
-        width="1200"
-        height={locale === "en" ? 337 : 472}
-        loading="eager"
+        eager
       />
-      <p class="th-cover__tagline">{t(locale, "homeTagline")}</p>
-      <nav class="th-cover__nav" aria-label={t(locale, "homeDoorsAria")}>
-        <a href={L("/story")} class="th-link-button th-link-button--primary no-underline">{t(locale, "homeReadStory")}</a>
-        <a href={L("/anthology")} class="th-link-button no-underline">{t(locale, "homeGoFree")}</a>
+      <p class="th-cover__tagline">{t("homeTagline")}</p>
+      <nav class="th-cover__nav" aria-label={t("homeDoorsAria")}>
+        <a href="/story" class="th-link-button th-link-button--primary no-underline">{t("homeReadStory")}</a>
+        <a href="/anthology" class="th-link-button no-underline">{t("homeGoFree")}</a>
       </nav>
     </div>
   </section>
@@ -60,13 +63,13 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
   <div class="max-w-4xl mx-auto px-4 pb-14">
     <section class="th-magazine-section th-magazine-section--home-guide">
       <p class="th-magazine-section__folio">001 / READING GUIDE</p>
-      <h2>{t(locale, "homeGuideHeading")}</h2>
+      <h2>{t("homeGuideHeading")}</h2>
       <p>
-        {t(locale, "homeGuideBody")}
+        {t("homeGuideBody")}
       </p>
-      <nav class="th-path-tree" aria-label={t(locale, "homeHowToReadAria")}>
+      <nav class="th-path-tree" aria-label={t("homeHowToReadAria")}>
         <a
-          href={L("/story")}
+          href="/story"
           class="th-path-tree__item th-path-tree__item--story-progress"
           data-story-progress
           data-story-ids={JSON.stringify(storyIds)}
@@ -74,46 +77,46 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
         >
           <span class="th-path-tree__main">
             <span class="th-path-tree__label">002 / STORY</span>
-            <span class="th-path-tree__text">{t(locale, "homeStoryText")}</span>
+            <span class="th-path-tree__text">{t("homeStoryText")}</span>
           </span>
           <span class="th-path-tree__progress-note" aria-live="polite">
-            <span class="th-path-tree__progress-label">{t(locale, "homeStoryProgressLabel")}</span>
-            <span class="th-path-tree__progress-list" data-story-completed-latest>{t(locale, "homeStoryProgressNone")}</span>
+            <span class="th-path-tree__progress-label">{t("homeStoryProgressLabel")}</span>
+            <span class="th-path-tree__progress-list" data-story-completed-latest>{t("homeStoryProgressNone")}</span>
           </span>
         </a>
-        <div class="th-path-tree__branch" aria-label={t(locale, "homeFreeAria")}>
+        <div class="th-path-tree__branch" aria-label={t("homeFreeAria")}>
           <div class="th-path-tree__branch-head th-path-tree__branch-head--progress" data-read-group={freeReadGroup.join(",")}>
             <span class="th-path-tree__main">
-              <span class="th-path-tree__label">{t(locale, "folioFree")}</span>
-              <span class="th-path-tree__text">{t(locale, "homeFreeText")}</span>
-              <span class="th-path-tree__hint">{t(locale, "homeFreeHint")}</span>
+              <span class="th-path-tree__label">{t("folioFree")}</span>
+              <span class="th-path-tree__text">{t("homeFreeText")}</span>
+              <span class="th-path-tree__hint">{t("homeFreeHint")}</span>
             </span>
             <span class="th-read-meter th-read-meter--path">
               <span class="th-read-gauge" aria-hidden="true"><span class="th-read-gauge__fill"></span></span>
-              <span class="th-read-badge text-xs" data-read-count>{t(locale, "readCount", { n: 0, total: freeReadGroup.length })}</span>
+              <span class="th-read-badge text-xs" data-read-count>{t("readCount", { n: 0, total: freeReadGroup.length })}</span>
             </span>
           </div>
           <div class="th-path-tree__children">
-            <a href={L("/anthology")} class="th-path-tree__item">
-              <span class="th-path-tree__label">{t(locale, "homeFromResidentsLabel")}</span>
-              <span class="th-path-tree__text">{t(locale, "homeFromResidentsText")}</span>
+            <a href="/anthology" class="th-path-tree__item">
+              <span class="th-path-tree__label">{t("homeFromResidentsLabel")}</span>
+              <span class="th-path-tree__text">{t("homeFromResidentsText")}</span>
             </a>
-            <a href={L("/themes")} class="th-path-tree__item">
-              <span class="th-path-tree__label">{t(locale, "homeFromThemesLabel")}</span>
-              <span class="th-path-tree__text">{t(locale, "homeFromThemesText")}</span>
+            <a href="/themes" class="th-path-tree__item">
+              <span class="th-path-tree__label">{t("homeFromThemesLabel")}</span>
+              <span class="th-path-tree__text">{t("homeFromThemesText")}</span>
             </a>
           </div>
         </div>
-        <a href={L("/tea-time")} class="th-path-tree__item th-path-tree__item--tea-time">
+        <a href="/tea-time" class="th-path-tree__item th-path-tree__item--tea-time">
           <span class="th-path-tree__main">
             <span class="th-path-tree__label">004 / TEA TIME</span>
-            <span class="th-path-tree__text">{t(locale, "homeTeaText")}</span>
-            <span class="th-path-tree__hint">{t(locale, "homeTeaHint")}</span>
+            <span class="th-path-tree__text">{t("homeTeaText")}</span>
+            <span class="th-path-tree__hint">{t("homeTeaHint")}</span>
           </span>
           {
             latestTeaTime && (
-              <span class="th-path-tree__latest" aria-label={t(locale, "homeTeaLatestAria", { title: latestTeaTime.title })}>
-                <span class="th-path-tree__latest-label">{t(locale, "homeTeaLatestLabel")}</span>
+              <span class="th-path-tree__latest" aria-label={t("homeTeaLatestAria", { title: latestTeaTime.title })}>
+                <span class="th-path-tree__latest-label">{t("homeTeaLatestLabel")}</span>
                 <span class="th-path-tree__latest-title">{latestTeaTime.title}</span>
               </span>
             )
@@ -127,7 +130,7 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
 
 <script>
   import { getStoryProgress } from "../lib/storyProgress";
-  import { documentLocale, t } from "../i18n";
+  import { setBilingualText, tLocale } from "../i18n";
 
   const cover = document.querySelector<HTMLElement>(".th-cover--home");
   const coverImage = cover?.querySelector<HTMLElement>("[data-cover-pan]");
@@ -222,12 +225,13 @@ const freeReadGroup = loadEpisodes().map((episode) => episode.slug);
     if (!root || !target) return;
 
     const storyIds = JSON.parse(root.dataset.storyIds ?? "[]") as string[];
-    const titles = JSON.parse(root.dataset.storyTitles ?? "{}") as Record<string, string>;
+    const titles = JSON.parse(root.dataset.storyTitles ?? "{}") as Record<string, { ja: string; en: string }>;
     const progress = getStoryProgress(storyIds);
     const latestCompletedId = [...progress.completedStoryIds].pop();
     const latestCompletedTitle = latestCompletedId ? titles[latestCompletedId] : undefined;
 
-    target.textContent = latestCompletedTitle ?? t(documentLocale(), "homeStoryProgressNone");
+    if (latestCompletedTitle) setBilingualText(target, latestCompletedTitle.ja, latestCompletedTitle.en);
+    else setBilingualText(target, tLocale("ja", "homeStoryProgressNone"), tLocale("en", "homeStoryProgressNone"));
   }
 
   if (document.readyState === "loading") {

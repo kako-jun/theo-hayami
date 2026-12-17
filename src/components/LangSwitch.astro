@@ -1,28 +1,36 @@
 ---
-// Issue #2: 画面右上の言語切替（llll-ll.com のヘッダーと同じ方式）。
-// 「ja en」の文字だけを並べ、現在の言語は強調してリンクにせず、別の言語だけが同じページの
-// 別言語版（LibraryLayout が URL から作る alternates）へのリンクになる。装飾は足さず、
-// 隣のシェアボタンと同じ枠・字面に揃える（スタイルは global.css の .th-lang）。
-import type { Locale } from "../i18n";
+// Issue #4: 画面右上の言語切替。idle-agent-hub と同じ挙動（地球儀ボタン → 「English / 日本語」の
+// menuitemradio メニュー。English → 日本語 の 2 択で、「ブラウザの言語」へ戻す項目は無い）。ボタンとメニューは hidden で出し、public/lang.js が表示する（JS なしでは死んだボタンを出さない）。
+// 表示言語の決定・保存・タブ間同期（storage イベント）も lang.js。見た目はシェアボタンと同じ枠に揃える（global.css）。
 import { t } from "../i18n";
 
-interface Props {
-  locale: Locale;
-  alternates: { locale: Locale; href: string }[];
-}
-const { locale, alternates } = Astro.props;
+const items = [
+  { choice: "en", label: "English", lang: "en" },
+  { choice: "ja", label: "日本語", lang: "ja" },
+] as const;
 ---
 
-<nav class="th-lang" aria-label={t(locale, "langSwitchAria")}>
-  {
-    alternates.map((a) =>
-      a.locale === locale ? (
-        <span class="th-lang__item is-current" lang={a.locale} aria-current="true">{a.locale}</span>
-      ) : (
-        <a class="th-lang__item" lang={a.locale} hreflang={a.locale} href={new URL(a.href).pathname}>
-          {a.locale}
-        </a>
-      ),
-    )
-  }
-</nav>
+<div class="th-lang" id="lang-switch">
+  <button
+    type="button"
+    id="lang-button"
+    class="th-lang__button"
+    aria-label={t("langSwitchAria")}
+    aria-haspopup="menu"
+    aria-expanded="false"
+    aria-controls="lang-menu"
+    hidden
+  >
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM5.78 8.75a9.64 9.64 0 0 0 1.363 4.177c.255.426.542.832.857 1.215.245-.296.551-.705.857-1.215A9.64 9.64 0 0 0 10.22 8.75Zm4.44-1.5a9.64 9.64 0 0 0-1.363-4.177c-.307-.51-.612-.919-.857-1.215a9.927 9.927 0 0 0-.857 1.215A9.64 9.64 0 0 0 5.78 7.25Zm-5.944 1.5H1.543a6.507 6.507 0 0 0 4.666 5.5c-.123-.181-.24-.365-.352-.552-.715-1.192-1.437-2.874-1.581-4.948Zm-2.733-1.5h2.733c.144-2.074.866-3.756 1.58-4.948.12-.197.237-.381.353-.552a6.507 6.507 0 0 0-4.666 5.5Zm10.181 1.5c-.144 2.074-.866 3.756-1.58 4.948-.12.197-.237.381-.353.552a6.507 6.507 0 0 0 4.666-5.5Zm2.733-1.5a6.507 6.507 0 0 0-4.666-5.5c.123.181.24.365.353.552.714 1.192 1.436 2.874 1.58 4.948Z"></path></svg>
+  </button>
+  <div id="lang-menu" class="th-lang__menu" role="menu" aria-label={t("langSwitchAria")} hidden>
+    {
+      items.map((item) => (
+        <button type="button" role="menuitemradio" aria-checked="false" data-lang={item.choice}>
+          <span class="th-lang__check" aria-hidden="true">✓</span>
+          <span lang={item.lang}>{item.label}</span>
+        </button>
+      ))
+    }
+  </div>
+</div>

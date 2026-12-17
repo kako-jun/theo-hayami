@@ -1,5 +1,5 @@
 ---
-import { localeFromPath, t } from "../i18n";
+import { t } from "../i18n";
 // Issue #62: Nostalgic counter（visit サービス）の web component を埋め込む訪問カウンタ。
 // ID は発行済み: theo-hayami-0b7d9f8f（https://api.nostalgic.llll-ll.com）。
 // theo-hayami は output:"static" の MPA（クライアントルーターなし）で、このコンポーネントは
@@ -9,12 +9,11 @@ import { localeFromPath, t } from "../i18n";
 // 読み込みに失敗しても <nostalgic-counter> は中身が空のまま静かに残るだけでレイアウトは壊れない
 // （未定義カスタム要素はブラウザの既定動作で空描画される）。
 const COUNTER_ID = "theo-hayami-0b7d9f8f";
-const locale = localeFromPath(Astro.url.pathname);
 ---
 
 <span class="th-footer__visits">
   <nostalgic-counter id={COUNTER_ID} type="total" format="text"></nostalgic-counter>
-  {t(locale, "footerVisits")}
+  {t("footerVisits")}
 </span>
 
 <script is:inline src="https://nostalgic.llll-ll.com/components/visit.js" defer></script>

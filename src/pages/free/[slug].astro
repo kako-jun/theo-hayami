@@ -4,7 +4,7 @@ import ReaderFrame from "../../components/ReaderFrame.astro";
 import LibraryLayout from "../../layouts/LibraryLayout.astro";
 import { findResident } from "../../data/residents";
 import { loadEpisodes } from "../../lib/scripts";
-import { localeFromPath, localePath, t } from "../../i18n";
+import { t } from "../../i18n";
 import { localizeResident, themeTitle } from "../../i18n/names";
 
 export function getStaticPaths() {
@@ -15,14 +15,12 @@ export function getStaticPaths() {
 }
 
 const { episode: baseEpisode } = Astro.props;
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
-const episode = { ...baseEpisode, themeTitle: themeTitle(baseEpisode.theme, baseEpisode.themeTitle, locale) };
+const episode = { ...baseEpisode, themeTitle: themeTitle(baseEpisode.theme, baseEpisode.themeTitle) };
 const baseResident = findResident(episode.character);
 if (!baseResident) {
   throw new Error(`未知の住人スラッグ: ${episode.character}`);
 }
-const resident = localizeResident(baseResident, locale);
+const resident = localizeResident(baseResident);
 
 // このセルが実際に開く場面の背景（脚本MD先頭の [背景: ...] から取得）を額縁の背景にも使う。
 // 見つからない場合は選択画面と同じ既定背景にフォールバックする。
@@ -30,58 +28,58 @@ const bgImage = episode.background ?? "shadow-library/grand-reading-room-v.webp"
 ---
 
 <LibraryLayout
-  title={`${episode.themeTitle} ── ${resident.name} ── ${t(locale, "siteName")}`}
-  description={t(locale, "freeDescription", { title: episode.themeTitle, name: resident.name, thought: resident.thought })}
+  title={`${episode.themeTitle} ── ${resident.name} ── ${t("siteName")}`}
+  description={t("freeDescription", { title: episode.themeTitle, name: resident.name, thought: resident.thought })}
   bgImage={bgImage}
   ogImage={`promotional/residents/${resident.slug}-feature.webp`}
 >
   <div class="max-w-3xl mx-auto px-4 pt-10 pb-16">
     <Breadcrumb
       trail={[
-        { label: t(locale, "crumbTop"), href: "/" },
-        { label: t(locale, "crumbThemes"), href: "/themes" },
+        { label: t("crumbTop"), href: "/" },
+        { label: t("crumbThemes"), href: "/themes" },
         { label: episode.themeTitle, href: `/themes/${episode.theme}` },
         { label: resident.name },
       ]}
     />
 
     <header class="text-center my-8 th-glow">
-      <h1 class="text-xl sm:text-2xl" style="color: var(--color-th-theo);">{t(locale, "quoteOpen")}{episode.themeTitle}{t(locale, "quoteClose")}</h1>
+      <h1 class="text-xl sm:text-2xl" style="color: var(--color-th-theo);">{t("quoteOpen")}{episode.themeTitle}{t("quoteClose")}</h1>
       <p class="mt-2 text-sm" style="color: var(--color-th-gold-bright);">
-        {t(locale, "freeHeadline", { name: resident.name, thought: resident.thought })}
+        {t("freeHeadline", { name: resident.name, thought: resident.thought })}
       </p>
     </header>
 
     <ReaderFrame slug={episode.slug} sceneId={episode.sceneId} title={`${episode.themeTitle} ── ${resident.name}`} />
 
-    <nav class="th-path-tree th-path-tree--after-reader" aria-label={t(locale, "nextAria")}>
-      <div class="th-path-tree__branch" aria-label={t(locale, "freeAfterResidents")}>
+    <nav class="th-path-tree th-path-tree--after-reader" aria-label={t("nextAria")}>
+      <div class="th-path-tree__branch" aria-label={t("freeAfterResidents")}>
         <div class="th-path-tree__branch-head">
-          <p class="th-path-tree__label">{t(locale, "freeAfterResidents")}</p>
+          <p class="th-path-tree__label">{t("freeAfterResidents")}</p>
         </div>
         <div class="th-path-tree__children">
-          <a href={L(`/residents/${episode.character}`)} class="th-path-tree__item">
-            <span class="th-path-tree__label">{t(locale, "freeAfterCurrentResident")}</span>
-            <span class="th-path-tree__text">{t(locale, "freeAfterOtherThemes", { name: resident.name })}</span>
+          <a href={`/residents/${episode.character}`} class="th-path-tree__item">
+            <span class="th-path-tree__label">{t("freeAfterCurrentResident")}</span>
+            <span class="th-path-tree__text">{t("freeAfterOtherThemes", { name: resident.name })}</span>
           </a>
-          <a href={L("/anthology")} class="th-path-tree__item">
-            <span class="th-path-tree__label">{t(locale, "freeAfterResidentList")}</span>
-            <span class="th-path-tree__text">{t(locale, "freeAfterOtherResident")}</span>
+          <a href="/anthology" class="th-path-tree__item">
+            <span class="th-path-tree__label">{t("freeAfterResidentList")}</span>
+            <span class="th-path-tree__text">{t("freeAfterOtherResident")}</span>
           </a>
         </div>
       </div>
-      <div class="th-path-tree__branch" aria-label={t(locale, "freeAfterThemes")}>
+      <div class="th-path-tree__branch" aria-label={t("freeAfterThemes")}>
         <div class="th-path-tree__branch-head">
-          <p class="th-path-tree__label">{t(locale, "freeAfterThemes")}</p>
+          <p class="th-path-tree__label">{t("freeAfterThemes")}</p>
         </div>
         <div class="th-path-tree__children">
-          <a href={L(`/themes/${episode.theme}`)} class="th-path-tree__item">
-            <span class="th-path-tree__label">{t(locale, "freeAfterCurrentTheme")}</span>
-            <span class="th-path-tree__text">{t(locale, "freeAfterOtherResidentForTheme", { title: episode.themeTitle })}</span>
+          <a href={`/themes/${episode.theme}`} class="th-path-tree__item">
+            <span class="th-path-tree__label">{t("freeAfterCurrentTheme")}</span>
+            <span class="th-path-tree__text">{t("freeAfterOtherResidentForTheme", { title: episode.themeTitle })}</span>
           </a>
-          <a href={L("/themes")} class="th-path-tree__item">
-            <span class="th-path-tree__label">{t(locale, "freeAfterThemeList")}</span>
-            <span class="th-path-tree__text">{t(locale, "freeAfterOtherTheme")}</span>
+          <a href="/themes" class="th-path-tree__item">
+            <span class="th-path-tree__label">{t("freeAfterThemeList")}</span>
+            <span class="th-path-tree__text">{t("freeAfterOtherTheme")}</span>
           </a>
         </div>
       </div>

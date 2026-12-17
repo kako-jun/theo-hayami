@@ -4,7 +4,7 @@ import { RESIDENTS } from "../data/residents";
 import { publishedTeaTimeQuestions, teaTimeQuestions } from "../data/teaTime";
 import { THEME_CATEGORIES, loadStoryButtons, loadThemes } from "../lib/scripts";
 import { UI } from "./ui";
-import { localePath, localeFromPath, stripLocale, switchLocalePath } from "./index";
+import { pair, pairLines, part, resolve, t, tLocale } from "./index";
 
 describe("英語表記の網羅", () => {
   it("住人8人すべてに英語表記がある", () => {
@@ -39,21 +39,37 @@ describe("UI 辞書", () => {
   });
 });
 
-describe("パス変換", () => {
-  it("ja は無変更・en は /en/ を前置する", () => {
-    expect(localePath("ja", "/story")).toBe("/story");
-    expect(localePath("en", "/story")).toBe("/en/story");
-    expect(localePath("en", "/")).toBe("/en/");
-    expect(localePath("ja", "/")).toBe("/");
+describe("ja/en の組（同一 URL 切替・Issue #4）", () => {
+  it("pair・part・t は両言語を 1 本の文字列で持つ", () => {
+    const x = pair("日本語", "English");
+    expect(part(x, "ja")).toBe("日本語");
+    expect(part(x, "en")).toBe("English");
+    expect(pair("12", "12")).toBe("12");
+    expect(part(t("readStamp"), "ja")).toBe(UI.ja.readStamp);
+    expect(part(t("readStamp"), "en")).toBe(UI.en.readStamp);
   });
-  it("言語判定と相互切替", () => {
-    expect(localeFromPath("/en/story/")).toBe("en");
-    expect(localeFromPath("/english")).toBe("ja");
-    expect(stripLocale("/en/")).toBe("/");
-    expect(stripLocale("/en/themes/ai/")).toBe("/themes/ai/");
-    expect(switchLocalePath("/themes/ai/", "en")).toBe("/en/themes/ai/");
-    expect(switchLocalePath("/en/themes/ai/", "ja")).toBe("/themes/ai/");
-    expect(switchLocalePath("/", "en")).toBe("/en/");
-    expect(switchLocalePath("/en/", "ja")).toBe("/");
+  it("補間の値が組なら、各言語にその言語側が入る", () => {
+    const s = t("readCount", { n: 1, total: 3 });
+    expect(part(s, "en")).toBe(tLocale("en", "readCount", { n: 1, total: 3 }));
+    const named = t("residentNameAbility", { name: pair("アリスト", "Aristo"), ability: pair("観察", "Observation") });
+    expect(part(named, "en")).toContain("Aristo");
+    expect(part(named, "en")).not.toContain("アリスト");
+    expect(part(named, "ja")).toContain("アリスト");
+  });
+  it("resolve は本文を l-ja/l-en の span に、属性を data-ja-*/data-en-* に分ける（既定は en）", () => {
+    const html = `<p>${pair("あ", "a")}</p><img alt="${pair("画像", "image")}" src="/x.webp">`;
+    const out = resolve(html);
+    expect(out).toContain('<span class="l-ja">あ</span><span class="l-en" lang="en">a</span>');
+    expect(out).toContain('alt="image"');
+    expect(out).toContain('data-ja-alt="画像"');
+    expect(out).toContain('data-en-alt="image"');
+    expect(out).toContain("data-i18n");
+    expect(out).not.toMatch(/[\uE000-\uE002]/);
+  });
+  it("pairLines は行ごとに組にする", () => {
+    expect(pairLines(pair("a\nb", "c\nd")).map((l) => [part(l, "ja"), part(l, "en")])).toEqual([
+      ["a", "c"],
+      ["b", "d"],
+    ]);
   });
 });

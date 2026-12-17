@@ -5,11 +5,9 @@ import ResidentCard from "../components/ResidentCard.astro";
 import LibraryLayout from "../layouts/LibraryLayout.astro";
 import { RESIDENTS } from "../data/residents";
 import { loadCharacterThemes } from "../lib/scripts";
-import { localeFromPath, localePath, t } from "../i18n";
+import { t } from "../i18n";
 import { localizeResident } from "../i18n/names";
 
-const locale = localeFromPath(Astro.url.pathname);
-const L = (path: string) => localePath(locale, path);
 
 const characterThemes = loadCharacterThemes();
 // 住人ごとの読むページ slug 群（`業__住人`）。クライアント（ReadMarks）が既読数を集計する。
@@ -17,27 +15,27 @@ const readGroups = new Map(characterThemes.map((c) => [c.slug, c.themes.map((t) 
 ---
 
 <LibraryLayout
-  title={t(locale, "anthologyTitle")}
-  description={t(locale, "anthologyDescription")}
+  title={t("anthologyTitle")}
+  description={t("anthologyDescription")}
   bgImage="shadow-library/grand-reading-room-v.webp"
 >
   <div class="max-w-5xl mx-auto px-4 pt-10 pb-16">
-    <Breadcrumb trail={[{ label: t(locale, "crumbTop"), href: "/" }, { label: t(locale, "crumbResidents") }]} />
+    <Breadcrumb trail={[{ label: t("crumbTop"), href: "/" }, { label: t("crumbResidents") }]} />
 
     <header class="text-center my-8 th-glow">
-      <p class="th-magazine-section__folio">{t(locale, "folioFree")}</p>
-      <h1 class="text-2xl sm:text-3xl" style="color: var(--color-th-theo);">{t(locale, "crumbResidents")}</h1>
+      <p class="th-magazine-section__folio">{t("folioFree")}</p>
+      <h1 class="text-2xl sm:text-3xl" style="color: var(--color-th-theo);">{t("crumbResidents")}</h1>
       <p class="mt-2 text-sm" style="color: var(--color-th-ivory-dim);">
-        {t(locale, "anthologyLead")}
+        {t("anthologyLead")}
       </p>
-      <a href={L("/themes")} class="th-link-button inline-block mt-4 no-underline">{t(locale, "anthologyToThemes")}</a>
+      <a href="/themes" class="th-link-button inline-block mt-4 no-underline">{t("anthologyToThemes")}</a>
     </header>
 
     <div class="th-grid">
       {
         RESIDENTS.map((resident, index) => (
           <ResidentCard
-            resident={localizeResident(resident, locale)}
+            resident={localizeResident(resident)}
             index={index}
             readGroup={readGroups.get(resident.slug) ?? []}
           />

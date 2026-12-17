@@ -386,8 +386,8 @@ a {
   margin-left: 0.9em;
 }
 
-/* 画面右上（全ページ共通）: 言語切替（Issue #2・llll-ll と同じ「ja en」の文字だけの切替。現在の言語は
-   強調してリンクにせず、別の言語だけがリンク）と、シェア導線を横に並べる。パンくずは各ページ本文の左上に
+/* 画面右上（全ページ共通）: 言語切替（Issue #4・idle-agent-hub と同じ地球儀ボタン＋メニュー）と、
+   シェア導線を横に並べる。パンくずは各ページ本文の左上に
    出るため、右上固定で視線の邪魔をしない小さな蔵書票として置く。言語切替はシェアと同じ見た目の枠で隣に揃える。
    以前は .th-share-page 単体が position:fixed だったが、言語切替を足すため固定位置は親 .th-topbar が持つ
    （位置・余白・モバイル値は従来のシェア単体と同一）。 */
@@ -403,7 +403,7 @@ a {
   gap: 0.4rem;
   max-width: calc(100dvw - var(--th-share-offset-x) - 0.25rem);
 }
-.th-lang,
+.th-lang__button,
 .th-share-page {
   box-sizing: border-box;
   border: 1px solid rgba(184, 147, 79, 0.55);
@@ -430,24 +430,68 @@ a {
     color 0.2s ease;
 }
 .th-lang {
+  position: relative;
   display: flex;
   flex-shrink: 0;
-  gap: 0.7em;
 }
-.th-lang__item {
+.th-lang__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+.th-lang__button[hidden],
+.th-lang__menu[hidden] {
+  display: none;
+}
+.th-lang__button:hover,
+.th-lang__button:focus-visible {
+  border-color: var(--color-th-gold-bright);
+  background: rgba(10, 9, 16, 0.86);
+  color: var(--color-th-ivory);
+}
+.th-lang__menu {
+  position: absolute;
+  top: calc(100% + 0.3rem);
+  right: 0;
+  z-index: 1;
+  min-width: 11rem;
+  padding: 0.25rem 0;
+  border: 1px solid rgba(184, 147, 79, 0.55);
+  background: rgba(10, 9, 16, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+}
+.th-lang__menu button {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  border: 0;
+  background: none;
   color: var(--color-th-gold-bright);
-  opacity: 0.7;
+  font: inherit;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-align: left;
+  cursor: pointer;
 }
-.th-lang__item.is-current {
+.th-lang__menu button:hover,
+.th-lang__menu button:focus-visible {
+  background: rgba(184, 147, 79, 0.16);
   color: var(--color-th-ivory);
-  font-weight: bold;
-  opacity: 1;
 }
-a.th-lang__item:hover,
-a.th-lang__item:focus-visible {
-  color: var(--color-th-ivory);
-  opacity: 1;
-  text-decoration: underline;
+.th-lang__check {
+  visibility: hidden;
+}
+.th-lang__menu [aria-checked="true"] .th-lang__check {
+  visibility: visible;
 }
 .th-share-page:hover,
 .th-share-page:focus-visible {
@@ -465,7 +509,7 @@ a.th-lang__item:focus-visible {
     max-width: calc(100dvw - 0.5rem);
     gap: 0.25rem;
   }
-  .th-lang,
+  .th-lang__button,
   .th-share-page {
     padding: 0.34rem 0.48rem;
     font-size: 0.64rem;
@@ -2286,4 +2330,31 @@ a.th-lang__item:focus-visible {
 .th-reader__notice strong {
   color: var(--color-th-gold-bright);
   font-weight: normal;
+}
+
+/* 言語の切替（Issue #4）。全ページは同じ HTML に ja と en を両方持ち、public/lang.js が描画前に
+   <html data-lang> を決める。既定は英語（JS なしも英語。idle-agent-hub と同じ）。
+   .l-ja/.l-en は文字、.i-ja/.i-en は画像のラッパー（display:contents でレイアウトに影響しない）、
+   .only-en は英語表示のときだけ出す案内（脚本は日本語のままという注記）。 */
+.l-ja,
+.i-ja {
+  display: none;
+}
+html[data-lang="ja"] .l-en,
+html[data-lang="ja"] .i-en,
+html[data-lang="ja"] .only-en {
+  display: none;
+}
+html[data-lang="ja"] .l-ja {
+  display: inline;
+}
+.i-en,
+.i-ja {
+  display: contents;
+}
+.i-ja {
+  display: none;
+}
+html[data-lang="ja"] .i-ja {
+  display: contents;
 }

@@ -5,7 +5,7 @@
 // - 思想家名: 英語圏で通用する通称（Aristotle・Kant・Hegel・Descartes・Spinoza・Hume・Machiavelli・Wang Yangming）。
 // - 上記以外（叡智名・思想の一言・業名・本編題・ティータイム題・世界用語）は docs に英訳の根拠が無く、
 //   この PR で新規に付けた訳（PR 本文の一覧に列挙）。
-import type { Locale } from "./index";
+import { pair } from "./index";
 
 export interface ResidentNames {
   name: string;
@@ -91,10 +91,13 @@ export const RESIDENT_NAMES_EN: Record<string, ResidentNames> = {
   },
 };
 
-export function localizeResident<T extends { slug: string } & ResidentNames>(resident: T, locale: Locale): T {
-  if (locale === "ja") return resident;
+/** 住人の表示名・能力などを、ja と en の組にして返す（ja の元データを正本に、en を対訳として足す）。 */
+export function localizeResident<T extends { slug: string } & ResidentNames>(resident: T): T {
   const en = RESIDENT_NAMES_EN[resident.slug];
-  return en ? { ...resident, ...en } : resident;
+  if (!en) return resident;
+  const out = { ...resident };
+  for (const key of Object.keys(en) as (keyof ResidentNames)[]) out[key as keyof T] = pair(resident[key], en[key]) as T[keyof T];
+  return out;
 }
 
 /** セオ・ヴィンチア（ティータイムの参加者）。綴りは題字画像どおり。 */
@@ -483,43 +486,35 @@ export const TERMS_EN = {
   shadowLibrary: "Shadow Library",
 } as const;
 
-// --- ロケールに応じて ja の元データを en の対訳へ差し替えるヘルパー ---
+// --- ja の元データに en の対訳を足し、ja と en の組にして返すヘルパー ---
 // 対訳が無いキーは ja のまま返す（ビルドは落とさない）。網羅は src/i18n/names.test.ts が検査する。
 
-export function themeTitle(slug: string, jaTitle: string, locale: Locale): string {
-  return locale === "ja" ? jaTitle : (THEME_TITLES_EN[slug] ?? jaTitle);
+export function themeTitle(slug: string, jaTitle: string): string {
+  return pair(jaTitle, THEME_TITLES_EN[slug] ?? jaTitle);
 }
 
-export function localizeThemes<T extends { slug: string; title: string }>(themes: T[], locale: Locale): T[] {
-  return locale === "ja" ? themes : themes.map((th) => ({ ...th, title: themeTitle(th.slug, th.title, locale) }));
+export function localizeThemes<T extends { slug: string; title: string }>(themes: T[]): T[] {
+  return themes.map((th) => ({ ...th, title: themeTitle(th.slug, th.title) }));
 }
 
-export function localizeCategory<T extends { slug: string; label: string; description: string }>(
-  category: T,
-  locale: Locale,
-): T {
-  if (locale === "ja") return category;
+export function localizeCategory<T extends { slug: string; label: string; description: string }>(category: T): T {
   const en = THEME_CATEGORIES_EN[category.slug];
-  return en ? { ...category, ...en } : category;
+  return en ? { ...category, label: pair(category.label, en.label), description: pair(category.description, en.description) } : category;
 }
 
-export function storyTitle(slug: string, jaTitle: string, locale: Locale): string {
-  return locale === "ja" ? jaTitle : (STORY_TITLES_EN[slug] ?? jaTitle);
+export function storyTitle(slug: string, jaTitle: string): string {
+  return pair(jaTitle, STORY_TITLES_EN[slug] ?? jaTitle);
 }
 
-export function actHeading(act: number, jaHeading: string | undefined, locale: Locale): string | undefined {
-  return locale === "ja" ? jaHeading : (ACT_HEADINGS_EN[act] ?? jaHeading);
+export function actHeading(act: number, jaHeading: string | undefined): string | undefined {
+  return jaHeading === undefined ? undefined : pair(jaHeading, ACT_HEADINGS_EN[act] ?? jaHeading);
 }
 
-export function actLabel(act: number, jaLabel: string | undefined, locale: Locale): string | undefined {
-  return locale === "ja" ? jaLabel : (ACT_LABELS_EN[act] ?? jaLabel);
+export function actLabel(act: number, jaLabel: string | undefined): string | undefined {
+  return jaLabel === undefined ? undefined : pair(jaLabel, ACT_LABELS_EN[act] ?? jaLabel);
 }
 
-export function localizeTeaTime<T extends { slug: string; title: string; question: string }>(
-  q: T,
-  locale: Locale,
-): T {
-  if (locale === "ja") return q;
+export function localizeTeaTime<T extends { slug: string; title: string; question: string }>(q: T): T {
   const en = TEA_TIME_EN[q.slug];
-  return en ? { ...q, ...en } : q;
+  return en ? { ...q, title: pair(q.title, en.title), question: pair(q.question, en.question) } : q;
 }

@@ -19,18 +19,9 @@ import { defineConfig } from "astro/config";
 export default defineConfig({
   site: "https://theo-hayami.llll-ll.com",
   output: "static",
-  // Issue #2: 多言語化。既定の ja は URL にプレフィックスを付けず（既存 URL 不変）、en は /en/ 以下。
-  // 各ページの言語は URL から決まる（src/i18n/index.ts の localeFromPath）。
-  i18n: {
-    defaultLocale: "ja",
-    locales: ["ja", "en"],
-    routing: { prefixDefaultLocale: false },
-  },
-  integrations: [
-    sitemap({
-      i18n: { defaultLocale: "ja", locales: { ja: "ja", en: "en" } },
-    }),
-  ],
+  // Issue #4: 多言語化は 1 ページ 1 アドレス（言語別のパス・Astro i18n ルーティング・hreflang は使わない）。
+  // 全ページが ja と en を両方持ち、public/lang.js が表示言語を決める（src/i18n/index.ts 参照）。
+  integrations: [sitemap()],
   vite: {
     plugins: [tailwindcss()],
   },

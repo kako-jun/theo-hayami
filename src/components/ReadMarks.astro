@@ -17,11 +17,10 @@
 <script>
   import { getReadSet, readRatioPercent } from "../lib/readStore";
   import { getStoredDisappearedResidents } from "../lib/storyProgress";
-  import { documentLocale, t } from "../i18n";
+  import { setBilingualText, tLocale } from "../i18n";
 
   function applyReadMarks() {
     const readSet = getReadSet();
-    const locale = documentLocale();
 
     // 個別セル: 既読なら .is-read（完読印）。印は実DOM要素で挿す（::after だと
     // .th-theme-resident-choice など独自の ::before/::after 演出を使う扉と衝突し、
@@ -33,7 +32,7 @@
       if (el.querySelector(".th-read-stamp")) continue;
       const stamp = document.createElement("span");
       stamp.className = "th-read-stamp";
-      stamp.textContent = t(locale, "readStamp");
+      setBilingualText(stamp, tLocale("ja", "readStamp"), tLocale("en", "readStamp"));
       el.appendChild(stamp);
     }
 
@@ -44,7 +43,11 @@
       const readCount = members.filter((s) => readSet.has(s)).length;
       const badge = el.querySelector<HTMLElement>("[data-read-count]");
       if (badge) {
-        badge.textContent = t(locale, "readCount", { n: readCount, total: members.length });
+        setBilingualText(
+          badge,
+          tLocale("ja", "readCount", { n: readCount, total: members.length }),
+          tLocale("en", "readCount", { n: readCount, total: members.length }),
+        );
         badge.hidden = false;
       }
       const gaugeFill = el.querySelector<HTMLElement>(".th-read-gauge__fill");
@@ -58,7 +61,7 @@
         if (!el.querySelector(".th-read-stamp")) {
           const stamp = document.createElement("span");
           stamp.className = "th-read-stamp";
-          stamp.textContent = t(locale, "readStamp");
+          setBilingualText(stamp, tLocale("ja", "readStamp"), tLocale("en", "readStamp"));
           el.appendChild(stamp);
         }
       }
