@@ -182,7 +182,7 @@ name-name は終劇（endStory）到達時、**埋め込み時のみ**親へ pos
 mypace（`repos/2025/mypace/apps/web`）方式に揃える。hanoba は `generateSW` + `workbox` 設定 + `registerType: "autoUpdate"` だが、本サイトは手書き SW + vanilla service worker 登録（更新 overlay ＋ 自動 reload）にする。
 
 - **依存**: `workbox-precaching`（`src/sw.ts` が直接 import するため明示的な devDependency にした）。`@vite-pwa/astro` は Astro 6+ を peer 許容せず、`vite-plugin-pwa` は Astro 7 の build で SW 生成が走らないうえ transitive deprecated warning を持つため使わない。
-- **`public/manifest.webmanifest`**: 静的ファイルとして置く。`theme_color` / `background_color` は両方 `#001231`（PWA アイコン外周の濃紺）に揃える。PWA 起動スプラッシュでアイコン外側が別色になると黒い縁や境目に見えるため、html/body の実背景色ではなくアイコン外周色を優先する。`LibraryLayout.astro` の `<meta name="theme-color">` も同じ値に揃えてある。icons は `favicon-192x192.png` / `favicon-512x512.png`（`purpose: "any"` のPNG）2つだけ。maskable・SVGエントリは入れない（hanoba #511/#513 の教訓）。
+- **`public/manifest.webmanifest`**: 静的ファイルとして置く。言語で出し分けられないため、`name` / `short_name` / `description` は英語と日本語を併記する（ホーム画面に追加すると、どちらの言語の読者にも名前が読める）。`theme_color` / `background_color` は両方 `#001231`（PWA アイコン外周の濃紺）に揃える。PWA 起動スプラッシュでアイコン外側が別色になると黒い縁や境目に見えるため、html/body の実背景色ではなくアイコン外周色を優先する。`LibraryLayout.astro` の `<meta name="theme-color">` も同じ値に揃えてある。icons は `favicon-192x192.png` / `favicon-512x512.png`（`purpose: "any"` のPNG）2つだけ。maskable・SVGエントリは入れない（hanoba #511/#513 の教訓）。
 - **`scripts/build-sw.mjs`**: `src/sw.ts` を Vite で `dist/sw.js` に bundle し、`dist` 内の `js/css/html/svg/woff2` だけを走査して `self.__WB_MANIFEST` に注入する。画像（webp/png）は含めない。サイト全体の背景画像だけで35MB超（296組の読むページがそれぞれ全画面背景を持つ）あり、SW install 時に全部precacheすると初回が重すぎる。本文の生成絵は通常のネットワークナビゲーション＋ブラウザHTTPキャッシュに任せる。
 - **`package.json`**: `npm run build` は `astro build` の後に `npm run build:sw` を必ず実行する。Cloudflare Pages もこの build script を使うため、本番でも `dist/sw.js` が生成される。
 - **`src/sw.ts`**: `precacheAndRoute` + `cleanupOutdatedCaches` のみの最小構成（push通知・share targetは静的読み物サイトに不要なので持ち込まない）。`navigateFallback` 相当の「未一致ナビゲーションを `/` に束ねる」処理は絶対に追加しない（`/free/<業>__<住人>` 等のマルチページ構成で個別ページがトップページにすり替わる実害が hanoba #291/#538 で出た教訓）。
@@ -202,9 +202,10 @@ mypace（`repos/2025/mypace/apps/web`）方式に揃える。hanoba は `generat
 - 切替は画面右上（シェアボタンの左）の地球儀ボタン。メニューは **English → 日本語** の 2 択（英語が先）。idle-agent-hub との違いは、メニューに「ブラウザの言語（auto）」項目が無いこと（保存を消して自動判定へ戻す操作は作らない）。選んだ言語は保存され、以後は自動判定より優先。他タブへは `storage` イベントで追従する。ボタン・メニューは `hidden` で出し lang.js が表示する（JS なしでは出さない）。
 - UI 文字列の辞書は `src/i18n/ui.ts`（ja/en を同じキーで持つ）。固有名詞・タイトルの英語表記（住人・業・本編題・ティータイム題・世界用語）は `src/i18n/names.ts` の1か所。ja の表示は従来どおり `content/` と `src/data/` が正本。
 - 画像: 英語ロゴ（`theo-logo-en`）・題字（`nameplates/{ja,en}`）は `LangImg.astro` が ja 用と en 用を両方出し、初期値は両方 `loading="lazy"`。ホーム冒頭のロゴだけ `eager` を指定し、画像直後のインラインスクリプトが描画中に表示側だけ `loading="eager"` に切り替える。言語変更後は `lang.js` が表示側を更新する。JS 無効時は `<noscript>` 内の英語ロゴを eager で表示し、通常の英語ロゴを隠す。非表示側は遅延読み込みのままなのでダウンロードされない。
-- 範囲外: 脚本本文（`content/scripts/ja/*`）は日本語のまま。main/free/tea-time の読むページは枠 UI だけ英語で、「英訳準備中」の案内を英語のときだけ出す（`.only-en`）。栞（出典）の著作名も脚本の表記のまま。
+- 範囲外: 脚本本文（`content/scripts/ja/*`）は日本語のまま。main/free/tea-time の読むページは枠 UI だけ英語で、「英訳準備中」の案内を英語のときだけ出す（`.only-en`）。栞（出典）一覧は、英語 UI でも読了後（英語表示でも日本語の脚本を読み終える）に出るため、`src/i18n/citations.ts` が書名・章節を英語表記にする（書名は英語圏で通用する標準題のみ。著作名でない記述的な項目や、章節を機械的に訳せないものは日本語表記に `(Japanese)` を添える。リンク先は日本語版 Wikipedia のままなので英語表示では `(Japanese Wikipedia)` を添える）。
 - クライアントスクリプトの文言は `documentLocale()`（`<html lang>`）で辞書を引く。描画後に作る文言（既読バッジ・完読印・本編の読了題）は ja/en 両方の span で出すので、切替に追従する。既読は slug 単位で言語に依らない。投票（Nostalgic ランキング）の保存キーは言語に関わらず ja の名前のまま。
-- 英語の用語: 自由行動 = Free Time（ペルソナ・ダンガンロンパの公式英訳）、業 = the Human Condition（「業から選ぶ」= By Human Condition。karma は仏教専門語で報いの意になるため使わない）。
+- 英語の用語: 自由行動 = Free Time（ペルソナ・ダンガンロンパの公式英訳）。業は一律には訳さず、karma は仏教専門語で行為と果報の意が加わるため使わない（Issue #8）。使い分け: **`human condition` は作品全体の説明**（トップの説明・タグライン・About・siteDescription・OGP など、人間の生に共通する条件を指すとき）だけに使い、**業ごとの導線**（索引・住人・読後導線の `By question` / `Choose by question` / `Ask {name} another question` など）は `question` に統一する。個別の題は `I …` の一人称の悩み文。住人は実在の哲学者本人ではなく思想を人格化した存在なので `residents who embody different philosophies` と書く。
+- 英語の住人紹介文は代名詞を設定資料（`docs/07_visual/reference/IMAGE_PROMPTS.md` の成人男性・中性の指定）と合わせる。デカリスとアリスト（中性寄り）は代名詞を使わない。
 - 既知の制約（許容）:
   - `/tea-time/community` の掲示板（Nostalgic BBS）の見出しは、Nostalgic 側の保存タイトルのため英語表示でも日本語のまま（このリポでは直せない。ウィジェットの `lang` 属性は言語に合わせて切り替える）。
   - サーバーが返す HTML は英語（meta description・OGP・JSON-LD、JS なしの読者）。リンクプレビューは常に英語。日本語は CSS で隠されたまま HTML にあるため、検索エンジンが隠しテキストと見なす可能性がある（許容）。
