@@ -1,0 +1,135 @@
+# theo-hayami 英訳 対応表（translation glossary）
+
+> 本編・自由行動・ティータイムの脚本英訳のための**生きた対応表**。翻訳バッチの PR は、本表の更新を同じ PR に含めなければマージしない。
+> 新出の用語は訳出と同時に `暫定` で追加し、レビューで `確定` に上げる。`要判断` の行に触れるバッチは、着手前に kako-jun の判断を仰ぐ。
+> 変更時は行を書き換え、旧訳は「旧訳・備考」欄に `旧: 〜（PR #N で置換）` として残す。
+>
+> 列の約束: 状態 = `確定`（kako-jun 確定 or サイト正本で確定）/ `暫定`（翻訳者判断・レビュー待ち）/ `要判断`（kako-jun 判断待ち）。
+> サイト文字列の正本は `src/i18n/ui.ts`・`names.ts`・`citations.ts`。本表と値が重なる行は正本への参照を根拠欄に明記し、脚本側で別判断をした場合のみ差分と理由を本表に書く（二重管理を避ける）。
+> 方針の文章記録は `site_structure.md` の「多言語化」節が持つ。本表は訳語と運用ルールの対応表に徹する。
+
+## 1. 固有名・世界用語
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| せおはやみ（作品名） | Theo Hayami | 確定 | manifest / ui.ts siteName。題字ロゴ theo-logo-en | 意味「セオリーの早見表」は英題に移さない（notes dev/theo-hayami.md） |
+| セオ | Theo | 確定 | nameplates/en 題字 / names.ts GUEST_NAMES_EN | protagonist。Theory / Theoria に接続する名 |
+| ヴィンチア | Vincia | 確定 | nameplates/en 題字 / names.ts | metaLabel = Host |
+| 叡智の星海 | Starsea of Wisdom | 確定 | names.ts TERMS_EN.starsea | |
+| 影の図書館 | Shadow Library | 確定 | names.ts TERMS_EN.shadowLibrary | |
+| 住人 | residents | 確定 | Issue #8 / PR #9 | 説明文では `residents who embody different philosophies`。旧: personified philosophies（不採用） |
+| ○○の灯 | The Light of ○○ | 確定 | names.ts sourceLight（全員分確定） | 作中の地の言葉。一般名詞としての「灯」の運用は §5 参照 |
+| イデア／イデア界 | （台詞に出さない） | 確定 | world_design.md 公開語彙ルール | docs 内部語。脚本・UI では『灯』に寄せる。英語でも "idea" を素朴に出さない運用は要判断（§5） |
+| 自由行動 | Free Time | 確定 | session1374（kako-jun 決定。ペルソナ／ダンガンロンパ公式英訳） | |
+| 業 | （一律の訳なし） | 確定 | Issue #8 用語方針 | 旧: karma / burden（不採用）。作品全体の説明では human condition、導線では question（次行） |
+| 業（作品全体の説明） | the human condition | 確定 | Issue #8 / PR #9 / site_structure.md | タグライン: `Ask timeless minds about the human condition` |
+| 業（導線・索引） | question | 確定 | Issue #8 / PR #9 | `By question` / `Choose by question` / `Ask {name} another question`。旧: By human condition（導線では不採用） |
+| 悩み（導線） | what's on your mind | 確定 | Issue #8 | 旧: Choose by worry |
+| 完全なる答えの本 | （未定） | 要判断 | final_truth.md（万物の理論） | サイト側に確定訳なし。act4 の翻訳前に確定する |
+| 答えの本 | （未定） | 要判断 | four_act_structure.md 第四幕「答えの本と卒業」 | act4 見出しは `Act Four: The Book of Answers`（names.ts ACT_HEADINGS_EN で確定）。本文中の呼称は別途 |
+| 消失 | disappearing / vanish | 暫定 | Issue #8「物語の消失と響き合う disappearing は維持候補」/ STORY_TITLES_EN（The Rule of Vanishing 等） | 文脈で使い分け。確定化は本編レビュー時 |
+| 想起 | （未定） | 要判断 | world_design.md（アナムネーシス） | recollection / anamnesis の採否は act1 翻訳時 |
+| けふのティータイム（コーナー名） | Today's Tea Time | 確定 | Issue #8（コーナー名は維持） | 案内文は `Topical questions … at the residents' tea table` 側を参照 |
+| 情報の層 | A layer of information | 暫定 | act1-01 訳出（Issue #10） | 飾らない標準訳。資本化やシステム用語化をしない |
+| 本体 | the original | 暫定 | act1-01 訳出（Issue #10） | 写し身と対で使う中立な対語。"real body" 等の技術語にしない |
+| 写し身 | a copy | 暫定 | act1-01 訳出（Issue #10） | 「本体か写し身か」の対で "the original, or a copy?"。どちらが原か曖昧な原文の含みを保つ |
+| 崩れた（現実の崩壊） | collapsed / fell | 暫定 | act1-01 訳出（Issue #10） | 淡々とした事実として平易な動詞で。絶望の誇張をしない |
+
+## 2. 住人（名前・能力・思想）— 正本: `src/i18n/names.ts` RESIDENT_NAMES_EN
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| アリスト | Aristo | 確定 | nameplates/en 題字 | origin = Aristotle |
+| カンティア | Kantia | 確定 | 同上 | origin = Kant |
+| ヘグル | Hegru | 確定 | 同上 | origin = Hegel |
+| デカリス | Dekaris | 確定 | 同上 | origin = Descartes |
+| スピノ | Spino | 確定 | 同上 | origin = Spinoza |
+| ヒュー | Hue | 確定 | 同上 | origin = Hume |
+| マキヤ | Makiya | 確定 | 同上 | origin = Machiavelli |
+| オウ | Ou | 確定 | 同上 | origin = Wang Yangming |
+| 観察（アリスト能力） | Observation | 確定 | names.ts | |
+| 認識（カンティア能力） | Cognition | 確定 | names.ts | thought 側は Epistemology |
+| 弁証（ヘグル能力） | Dialectic | 確定 | names.ts | thought は Dialectics |
+| 懐疑（デカリス能力） | Doubt | 確定 | names.ts | thought は Methodological Doubt |
+| 汎神（スピノ能力） | God or Nature | 確定 | PR #9（Issue #8 の案から入替） | thought 側が Pantheism。ability と thought を同一語にしない |
+| 経験（ヒュー能力） | Experience | 確定 | names.ts | thought は Empiricism |
+| 現実（マキヤ能力） | Reality | 確定 | names.ts | thought は Realism |
+| 知行（オウ能力） | Knowledge and Action | 確定 | PR #9 | thought は `Unity of Knowledge and Action, zhixing heyi`（二重括弧回避形） |
+
+## 3. キャラ別 代名詞・呼称・声 — 正本: character_bible.md 口調表＋PR #9 代名詞確定
+
+| キャラ | 代名詞 | 一人称(JP) の英語での扱い | せおへの呼称 | 声のルール（英語） | 状態 |
+|---|---|---|---|---|---|
+| セオ Theo | **he/she を使わない**（避ける／they） | ボク → `I`（表記アノマリは再現不能・記録のみ） | — | 中性・素直。ためらいと素直な腑に落ち（"すっきりした" の定型は §4）。女性的終止に寄せない。視覚語彙を避け触覚・温度で受ける場面を保つ | 確定（代名詞）/ 暫定（声の運用） |
+| ヴィンチア Vincia | he / his | 僕 → `I` | Theo（名前） | 飄々・挑発と軽口。問いを開き、最後に揺り戻す。結論を与えない | 確定（代名詞） |
+| アリスト Aristo | he / his | 私 → `I` | you（穏やか） | 穏やかな博物学者。まず分けて並べる言い方 | 確定 |
+| カンティア Kantia | he / his | 私 → `I` | you（端正） | 硬め・精密。用語を定義してから進む。説教臭くしない | 確定 |
+| ヘグル Hegru | he / his | 僕 → `I` | you | 熱く高揚・長めの文。登る比喩 | 確定 |
+| デカリス Dekaris | he / his | 俺 → `I` | **お前 → 直接的で荒い you の用法**（命令形・短い詰問。他キャラはこの荒さを使わない） | 短く鋭く畳みかける。「本当か？」型の詰問。刺すが冷たくしない | 確定（専有ルール）/ 暫定（英語での再現法） |
+| スピノ Spino | he / his | 私 → `I` | you | 大らか・詩的。海と波の比喩。ゆったりした文長 | 確定 |
+| ヒュー Hue | he / his | 僕 → `I` | you | 砕けた口語・皮肉。「で、実際どうだった？」= "So, what actually happened?"（blurb で使用例あり） | 確定 |
+| マキヤ Makiya | he / his | 俺 → `I` | you | 辛口・ドライ。効用で測る短い文 | 確定 |
+| オウ Ou | he / his | 私 → `I` | you | 沈着。短い断定。「知って動かねば知らぬのと同じだ」= "To know and not act is not to know"（blurb 形） | 確定 |
+
+- 全員**方言（地域訛り）で声を分けない**（non_negotiable_rules）。弁別は語尾・温度・比喩・文長。
+- `she` / `her` は repo 内のどこにも残さない（PR #9 で grep 確認済みの検査観点）。
+
+## 4. 定型句・題
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| この物語で語られたことを、まず疑え | （未定） | **要判断** | non_negotiable_rules（エンディング文言・固定） | 英訳は未存在。act4-08 の前に kako-jun が確定する |
+| すっきりした（せおの定型） | Somehow, I feel clear now.（暫定使用中） | **要判断** | character_bible 感情アーク / act1-01 訳出（Issue #10） | 決め台詞級の定型。act1-01 では左記の暫定訳を使用。代替案: "Somehow, it all feels clearer now." 確定は kako-jun |
+| 題の副題区切り `〜副題〜` | `Title: Subtitle`（コロン） | 確定 | PR #9 / STORY_TITLES_EN | 本編28題は names.ts に確定訳あり（脚本 frontmatter の title もこれに一致させる） |
+| 業の題 | `I …` の一人称文 | 確定 | Issue #8 / THEME_TITLES_EN（38題確定） | ハブの選択肢テキストもこれを使う |
+| ティータイムの題・相談文 | TEA_TIME_EN の各行 | 確定 | names.ts（公開17題＋待機分） | 新規公開時はここへ先に訳を足す運用 |
+| 栞テロップ『書名』章節 | 標準英題＋ `Part I` / `Book I, Ch. 7` 式 | 確定 | citations.ts（302件）＋ PR #9 | 創作しない。訳せない章節は日本語表記＋ `(Japanese)` |
+
+## 5. 記法・形式（脚本フォーマット）
+
+| 項目 | ルール | 状態 | 根拠 |
+|---|---|---|---|
+| 置き場所 | `content/scripts/en/` に ja/ と同相対パス。同名ファイルが選択言語として優先、無ければ ja fallback | 確定 | name-name #1247/#1248 |
+| エントリ frontmatter | `fullscreen_toggle: false` を en/script.md にも入れる | 確定 | theo-hayami PR #7 / name-name #1246 |
+| セル frontmatter | `engine: name-name` と `title` の2行のみ | 確定 | content/scripts/README.md |
+| 訳さないもの | シーンID、ジャンプ先、ディレクティブのキー・資産 slug・表情キー、`[待機: 表示完了]` 等の構文、frontmatter キー | 確定 | 同上 |
+| 訳すもの | セリフ本文、場面見出しの表示部、title、選択肢テキスト、テロップ表示文、話者行の太字名 | 確定 | 同上 |
+| 冒頭演出ブロック | `[背景:]`→`[待機: 表示完了]`→`[登場: セオ]`→`[待機: 表示完了]` の順を変えない | 確定 | scripts.seo-wait.test.ts（不変条件） |
+| 脚本内のキャラ名（`[登場:]` の表示名・話者行の太字名） | **言語間で同一のキーのまま据え置く**（セオ／ヴィンチア等を訳さない）。台詞本文の中で名前で呼びかける箇所（例: ヴィンチアの "Theo, this place has guides…"）は通常の本文として訳す | 暫定 | Issue #10 で実測して確定した運用。根拠は次の2点: (1) script-parity の skeleton は Enter の `character` を構造として比較する（Dialog の話者名は対象外だが Enter は対象）ため、訳すと parity が落ちる。(2) ランタイムはキャラを名前文字列でキー管理し、Enter 名と話者名が食い違うと立ち絵と話者が別キャラになる。さらに novel 形式ではエントリの `protagonist` と名前で照合して役割配置を決めるため、en エントリが無い現状（ja hub の `protagonist: "セオ"` が効く）では名前だけ訳すと配置も壊れる。表示名の英訳は、name-name #1254（parity の Enter character 除外）が解決し、en エントリで `protagonist` を訳名にするバッチと同時に、全 en 脚本で一斉に行う |
+| `[登場:]`・話者行の位置語 `左`/`右` | 日本語のまま据え置く（act1-01 で採用。エンジン構文の一部として無訳。parity の skeleton でも position として比較される） | 暫定 | Issue #10（act1-01） |
+| hub の `protagonist` 値 | en エントリを作るバッチで `"Theo"` にするのが本筋（キャラ名の英訳と同時でなければならない。上行参照）。それまでは ja hub の `"セオ"` が en 再生にも効く前提で、キャラ名キーを日本語に揃える | **要判断** | hub 未訳のため保留（Issue #10／name-name #1254） |
+| parity | en/ は ja/ と構成一致（ファイル単位）。en に無いファイルは ja fallback で可、en だけの孤立ファイルは不可 | 確定 | name-name #1249 script-parity |
+| 読むページの言語受け渡し | ReaderFrame が iframe 生成時に現在の表示言語（`documentLocale()`）を `?lang=` で name-name に渡す。英訳済み脚本のあるページでは「英訳準備中」案内を出さない（`hasEnglishScript` 判定は `content/scripts/en/` の同相対パスの実在） | 確定 | Issue #10 |
+
+## 6. 訳し方の一般則（Issue #8 レビューから）
+
+| # | ルール | 出典 |
+|---|---|---|
+| 1 | 直訳の含意ずれを疑う（会計用語・物理的誤読など、別の意味に寄る訳を差し戻す） | Issue #8（moke / wakattete） |
+| 2 | 断定を強めない（不在・失敗などを事実化しない） | Issue #8（cosmic-loneliness / parenting / war） |
+| 3 | 駄洒落は無理に再現しない。意味を明示し、言葉遊びは可能な場所にだけ残す | Issue #8 / PR #9（sage-time） |
+| 4 | 対象を勝手に限定しない（人だけ／物だけにしない） | Issue #8 / PR #9（oshi-katsu） |
+| 5 | 原文の曖昧さは誤訳と断定せず、文脈で確定する | Issue #8 4周目（mujun） |
+| 6 | 哲学用語は標準訳に寄せ、解釈の断定（〜論者と決めつける等）を避ける | Issue #8（スピノ汎神論） |
+| 7 | 推測で直さない。作中の実体を確認してから訳す | Issue #8 3周目（act4-01）／代名詞の3回の誤り |
+| 8 | 繰り返しの定型は文脈ごとに訳し分ける | Issue #8（How should I face it の分散） |
+| 9 | 人物の性別は確定事項に従う。資料からの推測で決めない | PR #9（kako-jun 確定） |
+| 10 | 他リポの方式に合わせるときは実物を読んで同じにする（言い換えて足し引きしない） | session1374 の学び |
+
+## 7. 語彙（脚本バッチで追加）
+
+### act1-01（Issue #10）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| なんだか、すっきりした | Somehow, I feel clear now. | 要判断 | §4 の定型行と同一項目 | 定型としての確定は kako-jun。本話では暫定使用 |
+| 先達 | guides | 暫定 | act1-01 訳出 | 大げさな "masters" / "sages" を避け、ヴィンチアの軽さを保つ |
+| 連中 | A crowd | 暫定 | act1-01 訳出 | ヴィンチアの砕けた集合名詞。蔑称に寄せない |
+| いい飲み込みだ | You take things in well. | 暫定 | act1-01 訳出 | 素早い理解への褒め。従順さや頭の良さ一般の褒めに広げない |
+| 図書館を歩く（選択肢） | Walk through the library | 暫定 | act1-01 訳出 | ジャンプ先 `hub` は不変。図書館は単独表記なので小文字の library |
+| 洗った布の匂い | the scent of clean cloth | 暫定 | act1-01 訳出 | 知覚語彙。洗濯の主体や場面を足さない |
+| 指先で、足の裏で、空気の温度で | With your fingertips, the soles of your feet, the temperature of the air | 暫定 | act1-01 訳出 | セオの非視覚の3経路を原文の順でそのまま。視覚動詞を入れない |
+| 形が、光が、ぜんぶ、目のほうに来る | forms, and light, all of it comes toward my eyes | 暫定 | act1-01 訳出 | 運動の向きはセオへ向かうまま。能動的な「見る」に変えない |
+| 見失った | lost sight of | 暫定 | act1-01 訳出 | 一時的な見失いのみ。視力の恒常的変化とは言わない |
+| その見えるようになった目で | with those eyes of yours, eyes that have come to see | 暫定 | act1-01 訳出 | 見るようになった変化だけを言い、原因や以前の状態を名指ししない |
+| 灯（一般名詞としての台詞内使用） | （act1-01 に出現せず・未使用） | 要判断 | PREP §6-2 | 固有名 `The Light of ○○` は §1 で確定。一般名詞形の運用は初出バッチで決める |
