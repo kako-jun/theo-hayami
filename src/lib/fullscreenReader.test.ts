@@ -185,6 +185,18 @@ describe("buildReaderEmbedSrc", () => {
       "https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01&lang=ja",
     );
   });
+
+  it("既に lang を持つ base には二重に付けない", () => {
+    expect(buildReaderEmbedSrc("https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01&lang=en", "ja")).toBe(
+      "https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01&lang=en",
+    );
+  });
+
+  it("フラグメントがある場合はその前に lang を差し込む", () => {
+    expect(buildReaderEmbedSrc("https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01#top", "en")).toBe(
+      "https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01&lang=en#top",
+    );
+  });
 });
 
 describe("buildReaderIframeAttrs", () => {

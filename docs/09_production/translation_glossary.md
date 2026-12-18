@@ -19,7 +19,7 @@
 | 影の図書館 | Shadow Library | 確定 | names.ts TERMS_EN.shadowLibrary | |
 | 住人 | residents | 確定 | Issue #8 / PR #9 | 説明文では `residents who embody different philosophies`。旧: personified philosophies（不採用） |
 | ○○の灯 | The Light of ○○ | 確定 | names.ts sourceLight（全員分確定） | 作中の地の言葉。一般名詞としての「灯」の運用は §5 参照 |
-| イデア／イデア界 | （台詞に出さない） | 確定 | world_design.md 公開語彙ルール | docs 内部語。脚本・UI では『灯』に寄せる。英語でも "idea" を素朴に出さない運用は要判断（§5） |
+| イデア／イデア界 | （台詞に出さない） | 確定 | world_design.md 公開語彙ルール | docs 内部語。脚本・UI では『灯』に寄せる。英語でも "idea" を素朴に出さない運用は要判断（§7） |
 | 自由行動 | Free Time | 確定 | session1374（kako-jun 決定。ペルソナ／ダンガンロンパ公式英訳） | |
 | 業 | （一律の訳なし） | 確定 | Issue #8 用語方針 | 旧: karma / burden（不採用）。作品全体の説明では human condition、導線では question（次行） |
 | 業（作品全体の説明） | the human condition | 確定 | Issue #8 / PR #9 / site_structure.md | タグライン: `Ask timeless minds about the human condition` |
@@ -93,7 +93,7 @@
 | エントリ frontmatter | `fullscreen_toggle: false` を en/script.md にも入れる | 確定 | theo-hayami PR #7 / name-name #1246 |
 | セル frontmatter | `engine: name-name` と `title` の2行のみ | 確定 | content/scripts/README.md |
 | 訳さないもの | シーンID、ジャンプ先、ディレクティブのキー・資産 slug・表情キー、`[待機: 表示完了]` 等の構文、frontmatter キー | 確定 | 同上 |
-| 訳すもの | セリフ本文、場面見出しの表示部、title、選択肢テキスト、テロップ表示文、話者行の太字名 | 確定 | 同上 |
+| 訳すもの | セリフ本文、場面見出しの表示部、title、選択肢テキスト、テロップ表示文（話者行の太字名は下のキャラ名の専用行が例外で、訳さない） | 確定 | 同上 |
 | 冒頭演出ブロック | `[背景:]`→`[待機: 表示完了]`→`[登場: セオ]`→`[待機: 表示完了]` の順を変えない | 確定 | scripts.seo-wait.test.ts（不変条件） |
 | 脚本内のキャラ名（`[登場:]` の表示名・話者行の太字名） | **言語間で同一のキーのまま据え置く**（セオ／ヴィンチア等を訳さない）。台詞本文の中で名前で呼びかける箇所（例: ヴィンチアの "Theo, this place has guides…"）は通常の本文として訳す | 暫定 | Issue #10 で実測して確定した運用。根拠は次の2点: (1) script-parity の skeleton は Enter の `character` を構造として比較する（Dialog の話者名は対象外だが Enter は対象）ため、訳すと parity が落ちる。(2) ランタイムはキャラを名前文字列でキー管理し、Enter 名と話者名が食い違うと立ち絵と話者が別キャラになる。さらに novel 形式ではエントリの `protagonist` と名前で照合して役割配置を決めるため、en エントリが無い現状（ja hub の `protagonist: "セオ"` が効く）では名前だけ訳すと配置も壊れる。表示名の英訳は、name-name #1254（parity の Enter character 除外）が解決し、en エントリで `protagonist` を訳名にするバッチと同時に、全 en 脚本で一斉に行う |
 | `[登場:]`・話者行の位置語 `左`/`右` | 日本語のまま据え置く（act1-01 で採用。エンジン構文の一部として無訳。parity の skeleton でも position として比較される） | 暫定 | Issue #10（act1-01） |
@@ -133,3 +133,6 @@
 | 見失った | lost sight of | 暫定 | act1-01 訳出 | 一時的な見失いのみ。視力の恒常的変化とは言わない |
 | その見えるようになった目で | with those eyes of yours, eyes that have come to see | 暫定 | act1-01 訳出 | 見るようになった変化だけを言い、原因や以前の状態を名指ししない |
 | 灯（一般名詞としての台詞内使用） | （act1-01 に出現せず・未使用） | 要判断 | PREP §6-2 | 固有名 `The Light of ○○` は §1 で確定。一般名詞形の運用は初出バッチで決める |
+| イデア（英語での台詞内運用） | （act1-01 に出現せず・未使用） | 要判断 | §1 イデア行 / PREP §6-2 | 日本語では台詞に出さない（確定）。英語でも "idea" を素朴に出さないか、別の運用にするかは未判断。初出バッチで決める |
+| どうしても、思い出せない | try as I might, I can't recall | 暫定 | act1-01 訳出（PR #11 レビューで "no matter what" から差し替え） | 「どう試しても」の含み。"no matter what" は譲歩に寄るため不採用 |
+| ボクは、まだ、ここにいる | I am still…… here. | 暫定 | act1-01 訳出（PR #11 レビューで "present" から差し替え） | 「ここに」の位置の含みを残す |

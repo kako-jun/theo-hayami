@@ -6,6 +6,7 @@ import type { StoryButtonEntry, ThemeSummary } from "./scripts.ts";
 import {
   findEpisode,
   findOhako,
+  hasEnglishScript,
   groupStoryButtonsByAct,
   groupThemesByCategory,
   loadCharacterThemes,
@@ -464,6 +465,16 @@ describe("ハブ順序（script.md の [選択] 正本）", () => {
       { slug: real, title: "", characters: [] },
     ];
     expect(sortByHubOrder(input).map((t) => t.slug)).toEqual([real, "zzz-not-in-hub"]);
+  });
+});
+
+describe("hasEnglishScript: 実データの安全網（Issue #10）", () => {
+  it("英訳済みの本筋セルは true", () => {
+    expect(hasEnglishScript("main/act1-01.md")).toBe(true);
+  });
+
+  it("未訳の本筋セルは false", () => {
+    expect(hasEnglishScript("main/act1-02.md")).toBe(false);
   });
 });
 

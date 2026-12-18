@@ -118,6 +118,10 @@ export function buildReaderIframeAttrs(): ReaderIframeAttrs {
  * base が既にクエリを持つ場合は `&`、無ければ `?` でつなぐ。
  */
 export function buildReaderEmbedSrc(baseSrc: string, locale: "ja" | "en"): string {
-  const separator = baseSrc.includes("?") ? "&" : "?";
-  return `${baseSrc}${separator}lang=${locale}`;
+  if (/[?&]lang=/.test(baseSrc)) return baseSrc;
+  const hashIndex = baseSrc.indexOf("#");
+  const base = hashIndex >= 0 ? baseSrc.slice(0, hashIndex) : baseSrc;
+  const fragment = hashIndex >= 0 ? baseSrc.slice(hashIndex) : "";
+  const separator = base.includes("?") ? "&" : "?";
+  return `${base}${separator}lang=${locale}${fragment}`;
 }
