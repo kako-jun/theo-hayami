@@ -45,7 +45,8 @@
 //   （readStore.ts / pwa-update.ts と同じ流儀）。それらを import するため、この
 //   コンポーネントの script は2本とも通常の module script にしてある。embedSrc/title は
 //   define:vars ではなく data-* 属性（ReadMarks.astro 等と同じ idiom）でDOMに載せて渡す。
-import { formatCitation, getCitationsForSlug } from "../lib/citations";
+import { getCitationsForSlug } from "../lib/citations";
+import { citationLabel, citationLinkNote } from "../i18n/citations";
 import { t, tLocale } from "../i18n";
 
 interface Props {
@@ -94,11 +95,11 @@ const citations = getCitationsForSlug(slug);
         citation.link ? (
           <li>
             <a class="th-shiori__link" href={citation.link} target="_blank" rel="noopener noreferrer">
-              {formatCitation(citation)}
+              {citationLabel(citation)}{citationLinkNote(citation) && <span class="only-en">{citationLinkNote(citation)}</span>}
             </a>
           </li>
         ) : (
-          <li>{formatCitation(citation)}</li>
+          <li>{citationLabel(citation)}</li>
         ),
       )}
     </ul>

@@ -39,6 +39,18 @@ describe("UI 辞書", () => {
   });
 });
 
+describe("英語の用語方針（Issue #8）", () => {
+  it("業ごとの導線は human condition でなく question に統一し、karma は使わない", () => {
+    const routeKeys = ["crumbThemes", "anthologyToThemes", "themesTitle", "homeFromThemesLabel", "freeAfterThemes", "mainAskThemes", "residentAnswersHeading"] as const;
+    for (const k of routeKeys) expect(UI.en[k].toLowerCase(), k).not.toContain("human condition");
+    for (const v of Object.values(UI.en)) expect(v.toLowerCase()).not.toContain("karma");
+    expect(UI.en.footerQrAlt).not.toContain("/en/");
+  });
+  it("住人の英語表示に重複（例: Pantheism (Pantheism)）が無い", () => {
+    for (const [slug, r] of Object.entries(RESIDENT_NAMES_EN)) expect(r.ability, slug).not.toBe(r.thought);
+  });
+});
+
 describe("ja/en の組（同一 URL 切替・Issue #4）", () => {
   it("pair・part・t は両言語を 1 本の文字列で持つ", () => {
     const x = pair("日本語", "English");

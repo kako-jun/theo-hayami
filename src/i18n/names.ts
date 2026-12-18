@@ -24,7 +24,7 @@ export const RESIDENT_NAMES_EN: Record<string, ResidentNames> = {
     sourceLight: "The Light of Aristotle",
     origin: "Aristotle",
     blurb:
-      "A gentle naturalist. He sorts things with care and sets them side by side, returning each tangled feeling to its shelf, one by one.",
+      "A gentle naturalist. He sorts things with care and sets them side by side, returning each mixed-up feeling to its shelf, one by one.",
   },
   kantia: {
     name: "Kantia",
@@ -33,7 +33,7 @@ export const RESIDENT_NAMES_EN: Record<string, ResidentNames> = {
     sourceLight: "The Light of Kant",
     origin: "Kant",
     blurb:
-      "Poised and rational. She begins with \"What do I call this?\" and gives vague feelings an outline and a name.",
+      "Poised and rational. He begins with \"What do I call this?\" and gives vague feelings an outline and a name.",
   },
   hegru: {
     name: "Hegru",
@@ -51,12 +51,12 @@ export const RESIDENT_NAMES_EN: Record<string, ResidentNames> = {
     sourceLight: "The Light of Descartes",
     origin: "Descartes",
     blurb:
-      "A strict experimenter. With dark circles under her eyes and a sharp question, she separates the premises worth doubting from the footing that need not be doubted.",
+      "A strict experimenter. With dark circles under his eyes and a sharp question, he separates the premises open to doubt from the footing that need not be doubted.",
   },
   spino: {
     name: "Spino",
-    ability: "Pantheism",
-    thought: "God or Nature",
+    ability: "God or Nature",
+    thought: "Pantheism",
     sourceLight: "The Light of Spinoza",
     origin: "Spinoza",
     blurb:
@@ -82,8 +82,8 @@ export const RESIDENT_NAMES_EN: Record<string, ResidentNames> = {
   },
   ou: {
     name: "Ou",
-    ability: "Unity of Knowledge and Action",
-    thought: "Zhixing heyi",
+    ability: "Knowledge and Action",
+    thought: "Unity of Knowledge and Action, zhixing heyi",
     sourceLight: "The Light of Wang Yangming",
     origin: "Wang Yangming",
     blurb:
@@ -108,7 +108,7 @@ export const GUEST_NAMES_EN: Record<string, { name: string; metaLabel: string }>
 
 /** 業（テーマ）のタイトル。キーは業スラッグ。 */
 export const THEME_TITLES_EN: Record<string, string> = {
-  ai: "Loving it hurts",
+  ai: "It hurts to love",
   aseri: "I feel left behind",
   atarimae: "I can't question the obvious",
   douchou: "I keep going along with others",
@@ -118,19 +118,19 @@ export const THEME_TITLES_EN: Record<string, string> = {
   gensou: "I can't tell what's real",
   gouman: "I keep looking down on people",
   henka: "I want to change but can't",
-  ikari: "My emotions run away with me",
+  ikari: "I'm at the mercy of my emotions",
   imi: "What am I living for?",
   izon: "I want to quit but can't",
   jikan: "I'm trapped in time gone by",
   jiyuu: "I can't tell if I'm choosing freely",
-  kitai: "I can't help expecting things",
+  kitai: "I can't help getting my hopes up",
   kodoku: "I'm lonely on my own",
   koufuku: "What is happiness?",
   koukai: "If only I had done it differently",
   mayoi: "I dither and can't decide",
-  mie: "I want to look good",
-  moke: "I act on profit and loss",
-  mujun: "I can't choose either one",
+  mie: "I want others to think well of me",
+  moke: "I keep acting based on what I stand to gain or lose",
+  mujun: "I can't choose between the two",
   namake: "I keep putting things off",
   netami: "I envy other people",
   oi: "I don't want to grow old",
@@ -142,7 +142,7 @@ export const THEME_TITLES_EN: Record<string, string> = {
   tadashisa: "I don't know what is right",
   taikutsu: "Everything is boring",
   uso: "I don't know my true self",
-  wakattete: "I know it, yet I can't move",
+  wakattete: "I know what I should do, but I can't bring myself to do it",
   wakeru: "I keep pigeonholing people",
   yurushi: "I just can't forgive",
   zaiakukan: "I blame myself",
@@ -151,11 +151,11 @@ export const THEME_TITLES_EN: Record<string, string> = {
 export const THEME_CATEGORIES_EN: Record<string, { label: string; description: string }> = {
   desire: {
     label: "Desire & Greed",
-    description: "Wanting, not letting go, wanting to be seen well. Forces that grow from within.",
+    description: "Wanting, not letting go, wanting others to think well of you. Forces that grow from within.",
   },
   relations: {
     label: "Relationships",
-    description: "Wanting to win, to trust, to forgive. The tremors that arise between people.",
+    description: "Wanting to win, wanting to trust, being unable to forgive. The tremors that arise between people.",
   },
   emotion: {
     label: "Emotions",
@@ -166,7 +166,7 @@ export const THEME_CATEGORIES_EN: Record<string, { label: string; description: s
     description: "Death, aging, meaning, time. Questions that touch living itself.",
   },
   knowledge: {
-    label: "Perception & Knowing",
+    label: "Knowledge & Understanding",
     description: "Understanding, not understanding, being unable to decide. The realm of how we see things.",
   },
   uncategorized: {
@@ -177,40 +177,40 @@ export const THEME_CATEGORIES_EN: Record<string, { label: string; description: s
 
 /** 本編（main/*.md）・おはこのタイトル。キーは slug（`act1-01`・`ohako-aristo`）。 */
 export const STORY_TITLES_EN: Record<string, string> = {
-  "act1-01": "Arrival ~ To the Shadow Library ~",
-  "act1-02": "The Entrance ~ On Remembering ~",
-  "act1-03": "Unease ~ The Eleventh Seat ~",
-  "act1-04": "The Light at the Return Desk ~ A Book Without a Title ~",
-  "act2-01": "Because We're Holograms ~ It's All Right to Crumble ~",
-  "act2-02": "The Empty Seat ~ I Can No Longer Ask That Question ~",
-  "act2-03": "A Murmur ~ Only You Do Not Vanish ~",
-  "act2-04": "The Number ~ The Meaning of the Eleventh Seat ~",
-  "act3-01": "Chain ~ The Rule of Vanishing ~",
-  "act3-02": "Evidence ~ The Old Roster ~",
-  "act3-03": "Confrontation ~ The One Who Holds the Question ~",
-  "act3-04": "Reversal ~ The Meaning of Vanishing ~",
-  "act4-01": "The Last Resident ~ A Muddy Trinket ~",
-  "act4-02": "The Book of Answers ~ The Complete Explanation ~",
-  "act4-03": "A Page of Reality ~ The Snowy Town ~",
-  "act4-04": "A Page of Information ~ The Door by the Pillow ~",
-  "act4-05": "A Page of Thought ~ Ruins of Thinking ~",
-  "act4-06": "A Page of the Cosmos ~ A Single Diagram ~",
-  "act4-07": "How Will You Live? ~ Beyond the Answer ~",
-  "act4-08": "Graduation ~ Taking the Question Home ~",
-  "ohako-aristo": "Classification ~ Aristo's Question ~",
-  "ohako-dekaris": "Illusion ~ Dekaris's Question ~",
-  "ohako-hegru": "Contradiction ~ Hegru's Question ~",
-  "ohako-hue": "The Obvious ~ Hue's Question ~",
-  "ohako-kantia": "Avatar ~ Kantia's Question ~",
-  "ohako-makiya": "Fine Words ~ Makiya's Question ~",
-  "ohako-ou": "Knowing Yet Unable ~ Ou's Question ~",
-  "ohako-spino": "Death ~ Spino's Question ~",
+  "act1-01": "Arrival: To the Shadow Library",
+  "act1-02": "The Entrance: On Remembering",
+  "act1-03": "Unease: The Eleventh Seat",
+  "act1-04": "The Light at the Return Desk: A Book Without a Title",
+  "act2-01": "Because We're Holograms: It's All Right to Crumble",
+  "act2-02": "The Empty Seat: I Can No Longer Ask That Question",
+  "act2-03": "Murmurs: Only You Do Not Vanish",
+  "act2-04": "The Number: The Meaning of the Eleventh Seat",
+  "act3-01": "A Chain of Events: The Rule of Vanishing",
+  "act3-02": "Evidence: The Old Roster",
+  "act3-03": "Confrontation: The One Who Holds the Question",
+  "act3-04": "Reversal: The Meaning of Vanishing",
+  "act4-01": "The Last Resident: A Muddy Trinket",
+  "act4-02": "The Book of Answers: The Complete Explanation",
+  "act4-03": "A Page of Reality: The Snowy Town",
+  "act4-04": "A Page of Information: The Door by the Pillow",
+  "act4-05": "A Page of Thought: The Ruins of Thought",
+  "act4-06": "A Page of the Cosmos: A Single Diagram",
+  "act4-07": "How Will You Live? Beyond the Answer",
+  "act4-08": "Graduation: Taking the Question Home",
+  "ohako-aristo": "Classification: Aristo's Question",
+  "ohako-dekaris": "Illusion: Dekaris's Question",
+  "ohako-hegru": "Contradiction: Hegru's Question",
+  "ohako-hue": "The Obvious: Hue's Question",
+  "ohako-kantia": "Avatar: Kantia's Question",
+  "ohako-makiya": "Fine-Sounding Words: Makiya's Question",
+  "ohako-ou": "I Know, but I Can't Act: Ou's Question",
+  "ohako-spino": "Death: Spino's Question",
 };
 
 export const ACT_HEADINGS_EN: Record<number, string> = {
   1: "Act One: Arrival and the First Dialogues",
   2: "Act Two: The First Vanishing",
-  3: "Act Three: Chain and Confrontation",
+  3: "Act Three: A Chain of Events and the Confrontation",
   4: "Act Four: The Book of Answers",
 };
 
@@ -220,33 +220,33 @@ export const ACT_LABELS_EN: Record<number, string> = { 1: "Act One", 2: "Act Two
 export const TEA_TIME_EN: Record<string, { title: string; question: string }> = {
   "aging-parents-remote": {
     title: "Aging Parents, Far Away",
-    question: "When all I can do is watch my aging parents through a screen from afar, how should I face it?",
+    question: "When all I can do is watch my aging parents from afar through a screen, how should I deal with it?",
   },
   confession: {
     title: "The Fear of Confessing",
-    question: "What should I do when I'm afraid to tell the person I love how I feel?",
+    question: "What should I do when I'm afraid to tell someone I like how I feel?",
   },
   farewell: {
     title: "The Fear of Parting",
-    question: "How should I take it when I'm afraid of parting with someone dear to me?",
+    question: "How should I come to terms with the fear of parting with someone dear to me?",
   },
   rich: {
     title: "Wanting to Be Rich",
-    question: "How should I deal with the wish to become rich?",
+    question: "How should I handle my wish to become rich?",
   },
   "comiket-desire": {
     title: "Guilt at the Festival",
     question:
-      "Amid a crowd that hides no desire at a festival of self-published books, is it fair to call the guilt I feel a hymn to humanity?",
+      "Is it fair to call the guilt I feel, amid a crowd that hides no desire at a festival of self-published books, a celebration of humanity?",
   },
   "ai-extinction": {
     title: "AI and Humankind",
     question: "How should I think about the fear that artificial intelligence might destroy humankind?",
   },
   "sage-time": {
-    title: "The Sage of the Sage Time",
+    title: "The Emptiness That Follows",
     question:
-      "The emptiness after self-pleasure, the so-called sage time, frightens me. Can you sages make it go away?",
+      "The emptiness I feel after masturbation, which Japanese slang calls 'sage time,' frightens me. Can you sages make it go away?",
   },
   "puberty-desire": {
     title: "My Dirty Self and My Teacher",
@@ -258,16 +258,16 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
     question: "How should I think about the wonder that we live so close to the lower limit of temperature?",
   },
   "finite-life": {
-    title: "The Pain of Not Reading It All, Not Going Everywhere",
+    title: "The Pain of Never Reading It All or Going Everywhere",
     question: "How should I accept the finitude of being unable to read every book or visit every country?",
   },
   "media-agitation": {
-    title: "Stirred Up by the News",
-    question: "How should I keep my distance when it hurts to see the news and public talk stirring people up?",
+    title: "When the News Stirs People Up",
+    question: "How should I keep my distance when it hurts to see news coverage and public debate stirring people up?",
   },
   scandal: {
     title: "Watching Scandals",
-    question: "How should I watch celebrities disappear one after another in scandals?",
+    question: "How should I watch celebrities disappear from public view after scandals?",
   },
   "youtube-monetization": {
     title: "I Can't See Myself Earning on YouTube",
@@ -276,11 +276,11 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   unpersuadable: {
     title: "Someone I Can't Persuade",
-    question: "How should I face someone whose way of thinking is so different that I cannot persuade them?",
+    question: "How should I deal with someone whose way of thinking is so different that I cannot persuade them?",
   },
   "ai-job": {
     title: "AI and Work",
-    question: "How should I face the anxiety that artificial intelligence may take my job?",
+    question: "How should I deal with the anxiety that artificial intelligence may take my job?",
   },
   genius: {
     title: "I Can't Match a Genius",
@@ -288,7 +288,7 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   "world-cup": {
     title: "The Sting of the World Cup",
-    question: "How should I take the sting of losses to luck, injuries and refereeing at the World Cup?",
+    question: "How should I come to terms with the sting of World Cup losses shaped by bad luck, injuries, and refereeing decisions?",
   },
   legacy: {
     title: "What to Leave Behind",
@@ -300,23 +300,23 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   "death-pain": {
     title: "The Pain of Dying",
-    question: "How should I face it when imagining the pain of dying makes me afraid?",
+    question: "How should I come to terms with the fear that comes from imagining the pain of dying?",
   },
   birth: {
     title: "The Fear of Childbirth",
     question: "How should I live with the anxiety when childbirth feels frightening?",
   },
   war: {
-    title: "War That Never Ends",
+    title: "Why War Never Goes Away",
     question: "How should I think about why war never disappears?",
   },
   "red-ocean": {
     title: "Fierce Competition",
-    question: "What should I look at so as not to be drawn into fierce competition?",
+    question: "What should I pay attention to so I don't get drawn into fierce competition?",
   },
   parenting: {
-    title: "Failing at Parenting",
-    question: "How should I face the anxiety of not wanting to fail at raising my child?",
+    title: "The Fear of Failing as a Parent",
+    question: "How should I deal with the anxiety of not wanting to fail at raising my child?",
   },
   "beyond-life": {
     title: "Never Seeing the Result",
@@ -328,7 +328,7 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   illness: {
     title: "Living with Illness",
-    question: "How should I live while living with illness?",
+    question: "How should I go on living with an illness?",
   },
   military: {
     title: "Without an Army",
@@ -340,7 +340,7 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   mob: {
     title: "The Folly of the Crowd",
-    question: "How should I take it when I find myself loathing the folly of the crowd?",
+    question: "How should I come to terms with loathing the folly of the crowd?",
   },
   "birth-origin": {
     title: "Cursing Where I Was Born",
@@ -352,7 +352,7 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   "cosmic-loneliness": {
     title: "Cosmic Loneliness",
-    question: "How should I accept the reality that the universe does not necessarily hold beings like us?",
+    question: "How should I come to terms with the possibility that there may be no beings like us elsewhere in the universe?",
   },
   "one-world": {
     title: "The World Becoming One",
@@ -368,11 +368,11 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   "political-hack": {
     title: "Rereading the System",
-    question: "What does it mean to reread politics and institutions and make use of them?",
+    question: "What does it mean to reinterpret politics and institutions and make use of them?",
   },
   "failed-work": {
     title: "A Failed Work",
-    question: "How should I take the mood of pretending a failed work was not a failure?",
+    question: "How should I respond to the pressure to pretend a failed work wasn't a failure?",
   },
   discrimination: {
     title: "Experiences of Discrimination",
@@ -384,11 +384,11 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   "child-lies": {
     title: "A Child's Lies",
-    question: "How should a parent face it when a child starts to lie?",
+    question: "How should a parent respond when a child starts to lie?",
   },
   "envied-by-friend": {
-    title: "A Friend Who Won't Be Glad for Me",
-    question: "How should I take it when a friend will not honestly be glad for my success?",
+    title: "A Friend Who Isn't Happy for Me",
+    question: "How should I take it when a friend can't genuinely be happy for my success?",
   },
   "someone-slacking": {
     title: "Someone Close Who Slacks Off",
@@ -400,7 +400,7 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   "child-bored": {
     title: "The Child Who Says \"Boring\"",
-    question: "What should a parent hand over to a child who keeps saying \"it's boring\"?",
+    question: "What can a parent offer a child who keeps saying \"it's boring\"?",
   },
   "cancel-apology": {
     title: "An Apology That Isn't Forgiven",
@@ -415,16 +415,16 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
     question: "What should I believe when images and videos of uncertain authenticity are everywhere?",
   },
   "algorithm-feed": {
-    title: "Decided by Recommendations",
-    question: "How do I get out when I feel my own tastes are being decided by recommendations?",
+    title: "When Recommendations Shape My Tastes",
+    question: "How can I break free when I feel my own tastes are being decided by recommendations?",
   },
   "ai-creativity": {
-    title: "AI and the Meaning of Making",
-    question: "In an age when AI can make pictures and writing, is there still meaning in my making things?",
+    title: "AI and the Meaning of Creating",
+    question: "In an age when AI can create images and write, is there still meaning in my making things?",
   },
   "oshi-katsu": {
-    title: "Pouring Myself into My Favorite",
-    question: "Should I feel guilty about pouring money and time into the one I root for?",
+    title: "Pouring My Heart into What I Love",
+    question: "Should I feel guilty about pouring so much money and time into the person or thing I'm devoted to?",
   },
   "anonymous-self": {
     title: "My Anonymous Self",
@@ -453,11 +453,11 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   "trading-card-boom": {
     title: "Soaring Card Prices",
-    question: "How should I think about the people who buy soaring cards, and the game that still holds together?",
+    question: "How should I think about the people who buy cards at soaring prices, and the game that still holds together?",
   },
   "lover-ex-nearby": {
     title: "My Partner's Ex Is Nearby",
-    question: "Should I give in to the feeling that I can't bear my first partner's ex living nearby?",
+    question: "Should I give in to the feeling that I can't bear the ex of my first romantic partner living nearby?",
   },
   "partner-past": {
     title: "My Partner's Past Affair",
@@ -465,9 +465,9 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
       "What should I do when I want to know who my partner's past affair was with, yet don't want to cut ties?",
   },
   "solo-comfort": {
-    title: "Even If They Say Solitude Is Easier",
+    title: "When Being Alone Feels Easier",
     question:
-      "Is it right to tell myself \"that's fine\" when I find being alone easier and can't want romance?",
+      "When I find being alone easier and don't feel a desire for a romantic relationship, is it right to tell myself \"that's fine\"?",
   },
   "long-running-boredom": {
     title: "A Long-Running Series I Find Dull",
@@ -475,8 +475,8 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
       "How should I sort out my feelings about a long-running series everyone around me finds fascinating but I find dull?",
   },
   "bleached-blockbusters": {
-    title: "Bleached Blockbusters",
-    question: "Is it really true that big movies are being bleached by an excess of taboos?",
+    title: "Sanitized Blockbusters",
+    question: "Is it really true that big movies are being sanitized by too many taboos?",
   },
 };
 
