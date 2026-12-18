@@ -95,7 +95,7 @@ const citations = getCitationsForSlug(slug);
         citation.link ? (
           <li>
             <a class="th-shiori__link" href={citation.link} target="_blank" rel="noopener noreferrer">
-              {citationLabel(citation)}{citationLinkNote(citation)}
+              {citationLabel(citation)}{citationLinkNote(citation) && <span class="only-en">{citationLinkNote(citation)}</span>}
             </a>
           </li>
         ) : (

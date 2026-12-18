@@ -119,7 +119,7 @@ function aristotleSection(section: string): string | undefined {
   let m: RegExpMatchArray | null;
   if ((m = section.match(/^([IVX]+|[Α-Ω])$/))) return `Book ${m[1]}`;
   if ((m = section.match(/^([IVX]+)\.(\d+(?:–\d+)?)$/))) return `Book ${m[1]}, Ch. ${m[2]}`;
-  if ((m = section.match(/^([IVX]+)[・]([IVX]+)$/))) return `Books ${m[1]}, ${m[2]}`;
+  if ((m = section.match(/^([IVX]+)[・]([IVX]+)$/))) return `Books ${m[1]} and ${m[2]}`;
   return undefined;
 }
 
@@ -203,8 +203,8 @@ export function citationLabel(citation: Citation): string {
   return pair(formatCitation(citation), citationEn(citation).text);
 }
 
-/** リンク先が日本語版 Wikipedia であることを英語表示でだけ添える（ja では空）。 */
+/** リンク先が日本語版 Wikipedia であることを英語表示でだけ添える文言（呼び出し側が `.only-en` で包む）。 */
 export function citationLinkNote(citation: Citation): string {
   // 書名が日本語表記のままのときは `(Japanese)` が付くので、リンクの付記は重ねない。
-  return pair("", citationEn(citation).japaneseOnly ? "" : " (Japanese Wikipedia)");
+  return citationEn(citation).japaneseOnly ? "" : " (Japanese Wikipedia)";
 }

@@ -54,6 +54,8 @@ describe("栞の英語表記（Issue #8）", () => {
     expect(sectionEn("人間本性論", "II.i.11／III")).toBe("Book II, Part i, Section 11 / Book III");
     expect(sectionEn("形而上学", "Γ")).toBe("Book Γ");
     expect(sectionEn("ニコマコス倫理学", "I.7")).toBe("Book I, Ch. 7");
+    expect(sectionEn("ニコマコス倫理学", "I・X")).toBe("Books I and X");
+    expect(sectionEn("ニコマコス倫理学", "VIII・IX")).toBe("Books VIII and IX");
     expect(sectionEn("エチカ", "III 感情の定義17")).toBe("Part III, Definition of the Affects 17");
     expect(sectionEn("人間知性研究", "第四節／第十二節")).toBe("Sections IV and XII");
     expect(sectionEn("大学", "八条目を陽明流に貫いた大学問の一節")).toBeUndefined();
