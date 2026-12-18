@@ -18,7 +18,7 @@
 | 叡智の星海 | Starsea of Wisdom | 確定 | names.ts TERMS_EN.starsea | |
 | 影の図書館 | Shadow Library | 確定 | names.ts TERMS_EN.shadowLibrary | |
 | 住人 | residents | 確定 | Issue #8 / PR #9 | 説明文では `residents who embody different philosophies`。旧: personified philosophies（不採用） |
-| ○○の灯 | The Light of ○○ | 確定 | names.ts sourceLight（全員分確定） | 作中の地の言葉。一般名詞としての「灯」の運用は §5 参照 |
+| ○○の灯 | The Light of ○○ | 確定 | names.ts sourceLight（全員分確定） | 作中の地の言葉。一般名詞としての「灯」の運用は §7 参照 |
 | イデア／イデア界 | （台詞に出さない） | 確定 | world_design.md 公開語彙ルール | docs 内部語。脚本・UI では『灯』に寄せる。英語でも "idea" を素朴に出さない運用は要判断（§7） |
 | 自由行動 | Free Time | 確定 | session1374（kako-jun 決定。ペルソナ／ダンガンロンパ公式英訳） | |
 | 業 | （一律の訳なし） | 確定 | Issue #8 用語方針 | 旧: karma / burden（不採用）。作品全体の説明では human condition、導線では question（次行） |
@@ -134,5 +134,5 @@
 | その見えるようになった目で | with those eyes of yours, eyes that have come to see | 暫定 | act1-01 訳出 | 見るようになった変化だけを言い、原因や以前の状態を名指ししない |
 | 灯（一般名詞としての台詞内使用） | （act1-01 に出現せず・未使用） | 要判断 | PREP §6-2 | 固有名 `The Light of ○○` は §1 で確定。一般名詞形の運用は初出バッチで決める |
 | イデア（英語での台詞内運用） | （act1-01 に出現せず・未使用） | 要判断 | §1 イデア行 / PREP §6-2 | 日本語では台詞に出さない（確定）。英語でも "idea" を素朴に出さないか、別の運用にするかは未判断。初出バッチで決める |
-| どうしても、思い出せない | try as I might, I can't recall | 暫定 | act1-01 訳出（PR #11 レビューで "no matter what" から差し替え） | 「どう試しても」の含み。"no matter what" は譲歩に寄るため不採用 |
-| ボクは、まだ、ここにいる | I am still…… here. | 暫定 | act1-01 訳出（PR #11 レビューで "present" から差し替え） | 「ここに」の位置の含みを残す |
+| どうしても、思い出せない | try as I might, I can't recall | 暫定 | act1-01 訳出 | 旧: "no matter what"（PR #11 レビューで置換。譲歩に寄るため不採用）。「どう試しても」の含み |
+| ボクは、まだ、ここにいる | I am still…… here. | 暫定 | act1-01 訳出 | 旧: "present"（PR #11 レビューで置換）。「ここに」の位置の含みを残す |
