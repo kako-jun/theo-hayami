@@ -106,18 +106,60 @@ const SECTION_EXACT: Record<string, string> = {
   "（目的論的判断力の批判）": "(Critique of Teleological Judgment)",
   "（歴史論文）": "(historical essay)",
   "第六／エリザベト宛書簡": "Meditation VI; Letters to Elisabeth",
-  "III 感情の定義1": "III, Definition of the Affects 1",
-  "III 感情の定義17": "III, Definition of the Affects 17",
-  "III 感情の定義18": "III, Definition of the Affects 18",
-  "III 感情の定義26": "III, Definition of the Affects 26",
-  "IV 序文": "IV, Preface",
+  "III 感情の定義1": "Part III, Definition of the Affects 1",
+  "III 感情の定義17": "Part III, Definition of the Affects 17",
+  "III 感情の定義18": "Part III, Definition of the Affects 18",
+  "III 感情の定義26": "Part III, Definition of the Affects 26",
+  "IV 序文": "Part IV, Preface",
 };
+
+const ARISTOTLE = new Set(["分析論前書", "分析論後書", "トピカ", "形而上学", "自然学", "魂について", "ニコマコス倫理学", "弁論術", "政治学", "動物部分論"]);
+/** アリストテレス: `I.7`・`II.9–11`・`VIII・IX`・`Γ` → Book I, Ch. 7 など。 */
+function aristotleSection(section: string): string | undefined {
+  let m: RegExpMatchArray | null;
+  if ((m = section.match(/^([IVX]+|[Α-Ω])$/))) return `Book ${m[1]}`;
+  if ((m = section.match(/^([IVX]+)\.(\d+(?:–\d+)?)$/))) return `Book ${m[1]}, Ch. ${m[2]}`;
+  if ((m = section.match(/^([IVX]+)[・]([IVX]+)$/))) return `Books ${m[1]}, ${m[2]}`;
+  return undefined;
+}
+
+/** エチカ: `I def3`・`III p13s`・`II p44c2`・`III` → Part I, Definition 3 など。 */
+function spinozaSection(section: string): string | undefined {
+  let m: RegExpMatchArray | null;
+  if ((m = section.match(/^([IVX]+)$/))) return `Part ${m[1]}`;
+  if ((m = section.match(/^([IVX]+) def(\d+)$/))) return `Part ${m[1]}, Definition ${m[2]}`;
+  if ((m = section.match(/^([IVX]+) p(\d+)(?:([sc])(\d*))?$/))) {
+    const extra = m[3] ? `, ${m[3] === "s" ? "Scholium" : "Corollary"}${m[4] ? ` ${m[4]}` : ""}` : "";
+    return `Part ${m[1]}, Proposition ${m[2]}${extra}`;
+  }
+  return undefined;
+}
+
+/** ヒューム『人間本性論』: `I`・`I.i.4`・`I.iii.11–13`・`II.i.11／III` → Book I, Part i, Section 4 など。 */
+function humeSection(section: string): string | undefined {
+  const one = (t: string): string | undefined => {
+    const m = t.match(/^([IVX]+)(?:\.([ivx]+)(?:\.(\d+(?:–\d+)?))?)?$/);
+    if (!m) return undefined;
+    let out = `Book ${m[1]}`;
+    if (m[2]) out += `, Part ${m[2]}`;
+    if (m[3]) out += `, Section${m[3].includes("–") ? "s" : ""} ${m[3]}`;
+    return out;
+  };
+  const parts = section.split("／").map(one);
+  return parts.every((x) => x !== undefined) ? (parts as string[]).join(" / ") : undefined;
+}
 
 /** 章節の英語表記。機械的に訳せない（日本語が残る）ときは undefined。 */
 export function sectionEn(work: string, section: string): string | undefined {
   if (section === "") return "";
   if (SECTION_EXACT[section]) return SECTION_EXACT[section];
   let m: RegExpMatchArray | null;
+  if (ARISTOTLE.has(work)) {
+    const r = aristotleSection(section);
+    if (r !== undefined) return r;
+  }
+  if (work === "エチカ") return spinozaSection(section);
+  if (work === "人間本性論") return humeSection(section);
   // 省察: 第二・第六 / 第三 など（章＝省察の番号）
   if (work === "省察" && (m = section.match(/^第([一二三四五六])(?:[・](?:第)?([一二三四五六]))?$/))) {
     const a = kanjiToRoman(m[1]!);
@@ -162,6 +204,7 @@ export function citationLabel(citation: Citation): string {
 }
 
 /** リンク先が日本語版 Wikipedia であることを英語表示でだけ添える（ja では空）。 */
-export function citationLinkNote(): string {
-  return pair("", " (Japanese Wikipedia)");
+export function citationLinkNote(citation: Citation): string {
+  // 書名が日本語表記のままのときは `(Japanese)` が付くので、リンクの付記は重ねない。
+  return pair("", citationEn(citation).japaneseOnly ? "" : " (Japanese Wikipedia)");
 }

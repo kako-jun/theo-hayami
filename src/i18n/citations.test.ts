@@ -26,6 +26,15 @@ describe("栞の英語表記（Issue #8）", () => {
       else expect(en.text, c.id).not.toMatch(/[\u3040-\u30ff\u4e00-\u9fff]/);
     }
   });
+  it("英語の章節にラテン略記（def・p29s 等）やローマ数字だけの裸の表記が残らない", () => {
+    for (const c of used) {
+      const en = citationEn(c);
+      if (en.japaneseOnly) continue;
+      expect(en.text, c.id).not.toMatch(/\bdef\d|\bp\d+[sc]?\d*\b/);
+      expect(en.text, c.id).not.toMatch(/^[^,]+, [IVX]+$/);
+      expect(en.text, c.id).not.toMatch(/(?<!Books? )(?<!, )(?<!Part )\b[IVX]+\.[ivx\d]/);
+    }
+  });
   it("記述的な項目は日本語表記に言語明示を添える", () => {
     for (const w of DESCRIPTIVE) {
       const c = used.find((x) => x.work === w);
@@ -37,8 +46,15 @@ describe("栞の英語表記（Issue #8）", () => {
     expect(sectionEn("省察", "第二・第六")).toBe("Meditations II, VI");
     expect(sectionEn("ディスコルシ", "1巻11–15章")).toBe("Book I, Ch. 11–15");
     expect(sectionEn("君主論", "12–13章")).toBe("Ch. 12–13");
-    expect(sectionEn("エチカ", "I p29s")).toBe("I p29s");
-    expect(sectionEn("エチカ", "III 感情の定義17")).toBe("III, Definition of the Affects 17");
+    expect(sectionEn("エチカ", "I def3")).toBe("Part I, Definition 3");
+    expect(sectionEn("エチカ", "III p11s")).toBe("Part III, Proposition 11, Scholium");
+    expect(sectionEn("エチカ", "II p40s2")).toBe("Part II, Proposition 40, Scholium 2");
+    expect(sectionEn("人間本性論", "I")).toBe("Book I");
+    expect(sectionEn("人間本性論", "I.i.4")).toBe("Book I, Part i, Section 4");
+    expect(sectionEn("人間本性論", "II.i.11／III")).toBe("Book II, Part i, Section 11 / Book III");
+    expect(sectionEn("形而上学", "Γ")).toBe("Book Γ");
+    expect(sectionEn("ニコマコス倫理学", "I.7")).toBe("Book I, Ch. 7");
+    expect(sectionEn("エチカ", "III 感情の定義17")).toBe("Part III, Definition of the Affects 17");
     expect(sectionEn("人間知性研究", "第四節／第十二節")).toBe("Sections IV and XII");
     expect(sectionEn("大学", "八条目を陽明流に貫いた大学問の一節")).toBeUndefined();
   });
