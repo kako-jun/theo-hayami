@@ -3,7 +3,7 @@ import Breadcrumb from "../../components/Breadcrumb.astro";
 import ReaderFrame from "../../components/ReaderFrame.astro";
 import LibraryLayout from "../../layouts/LibraryLayout.astro";
 import { findResident } from "../../data/residents";
-import { loadMainStories, loadOhako, loadStoryButtons, mainStoryActLabel } from "../../lib/scripts";
+import { hasEnglishScript, loadMainStories, loadOhako, loadStoryButtons, mainStoryActLabel } from "../../lib/scripts";
 import { t } from "../../i18n";
 import { actLabel as localizeActLabel, localizeResident, storyTitle } from "../../i18n/names";
 
@@ -43,6 +43,9 @@ const actNumber = Number(slug.match(/^act(\d+)-/)?.[1]);
 const actLabel = !character
   ? localizeActLabel(actNumber, mainStoryActLabel(slug))
   : undefined;
+
+// 英訳済み脚本の実在判定（Issue #10）。おはこ・本筋とも main/ 配下なのでこの形で両方引ける。
+const englishAvailable = hasEnglishScript(`main/${slug}.md`);
 ---
 
 <LibraryLayout
@@ -95,7 +98,7 @@ const actLabel = !character
       data-story-ids={JSON.stringify(storyIds)}
       hidden
     >
-      <ReaderFrame slug={slug} sceneId={sceneId} title={resident ? `${title} ── ${resident.name}` : title} />
+      <ReaderFrame slug={slug} sceneId={sceneId} title={resident ? `${title} ── ${resident.name}` : title} hasEnglishScript={englishAvailable} />
     </section>
 
     <section class="th-story-locked th-glow" data-story-locked hidden>
