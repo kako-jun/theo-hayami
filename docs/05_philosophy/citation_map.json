@@ -1,5 +1,5 @@
 {
-  "_comment": "脚本ファイル（content/scripts/ からの相対パス）→ 挿入する栞の配置一覧（Issue #173 Phase A/B, Issue #176 で after_block→block に改名）。block は 1始まりの話者ブロック番号（`**話者**` 行の出現順）で、栞はそのブロックの語り始め（話者行の直前）に灯る。id は docs/05_philosophy/citations.json の id。1本あたり最大2箇所（レビューで担保）。scripts/apply-citations.mjs がこのファイルを読んで脚本MDに `[テロップ: ..., 種別=しおり]` を挿入する。",
+  "_comment": "脚本ファイル（content/scripts/ja/ からの相対パス）→ 挿入する栞の配置一覧（Issue #173 Phase A/B, Issue #176 で after_block→block に改名）。block は 1始まりの話者ブロック番号（`**話者**` 行の出現順）で、栞はそのブロックの語り始め（話者行の直前）に灯る。id は docs/05_philosophy/citations.json の id。1本あたり最大2箇所（レビューで担保）。scripts/apply-citations.mjs がこのファイルを読んで脚本MDに `[テロップ: ..., 種別=しおり]` を挿入する。",
   "current/temperature.md": [
     {
       "block": 2,

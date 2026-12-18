@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 
 // Issue #43 / #46 / #50: セオ登場を「背景 → 表示完了待機 → 登場セオ → 表示完了待機 → 話者」の順に立てる間合いを構造として固定する安全網。
-// content/scripts/**/*.md を実ファイルとして走査し、`[登場: セオ ...]` で始まる行について
+// content/scripts/ja/**/*.md を実ファイルとして走査し、`[登場: セオ ...]` で始まる行について
 //   - 直前の行が待機ディレクティブ `[待機: 表示完了]`（背景表示完了待ち・#50）
 //   - 直後の行が待機ディレクティブ `[待機: 表示完了]`（セオ登場表示完了待ち・#50）
 //   - 直前の直前（2行上）が `[背景:` で始まる（背景→待機→登場セオ の並び・#46）
@@ -22,7 +22,7 @@ import { describe, expect, it } from "vitest";
 //   `[待機: 表示完了]` に依存する。ここでは具体値ではなく、表示完了待機が前後に在ることを検証する。
 // - `[登場: セオ` 行を持たないファイル（セオ開幕セル等）は自然に検査対象外になる＝意図どおり。
 
-const SCRIPTS_DIR = fileURLToPath(new URL("../../content/scripts/", import.meta.url));
+const SCRIPTS_DIR = fileURLToPath(new URL("../../content/scripts/ja/", import.meta.url));
 
 // 待機ディレクティブ: 行頭アンカー・表示完了待機。
 // name-name のディレクティブは行頭で認識される（scripts.ts の `^\[背景:...\]` 等と同流儀）。
@@ -31,7 +31,7 @@ const BACKGROUND_PREFIX = "[背景:";
 const SEO_ENTRANCE_PREFIX = "[登場: セオ";
 
 interface SeoEntrance {
-  file: string; // content/scripts/ からの相対パス（失敗メッセージ用）
+  file: string; // content/scripts/ja/ からの相対パス（失敗メッセージ用）
   line: number; // 1-indexed の `[登場: セオ ...]` 行番号
   prev2: string | undefined; // 2行上の行（`[背景:` を期待。無ければ undefined）
   prev: string | undefined; // 直前の行（`[待機: 表示完了]` を期待。無ければ undefined）
@@ -49,7 +49,7 @@ function walkMarkdown(dir: string): string[] {
 }
 
 function toRelative(full: string): string {
-  const marker = "content/scripts/";
+  const marker = "content/scripts/ja/";
   const idx = full.indexOf(marker);
   return idx >= 0 ? full.slice(idx) : full;
 }

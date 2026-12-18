@@ -1,6 +1,6 @@
 // 住人8人のプロフィール（正本: docs/02_characters/character_bible.md）。
 // これは296本のエピソード列挙ではなく、キャラクター8人ぶんの手入力メタデータ（許容範囲）。
-// 各住人が「どのお題に答えているか」は src/lib/scripts.ts が content/scripts/free/*.md の
+// 各住人が「どのお題に答えているか」は src/lib/scripts.ts が content/scripts/ja/free/*.md の
 // ファイルスキャンから自動で導出する（ここでは持たない）。
 export interface ResidentMeta {
   /** ファイル名・立ち絵ディレクトリのスラッグ（例: "aristo"）。 */

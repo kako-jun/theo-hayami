@@ -15,7 +15,7 @@ import { describe, expect, it } from "vitest";
 import { applyCitationsToText } from "../../scripts/apply-citations.mjs";
 
 const PHILOSOPHY_DIR = path.join(process.cwd(), "docs", "05_philosophy");
-const SCRIPTS_CONTENT_DIR = path.join(process.cwd(), "content", "scripts");
+const SCRIPTS_CONTENT_DIR = path.join(process.cwd(), "content", "scripts", "ja");
 
 const citationMapRaw = JSON.parse(readFileSync(path.join(PHILOSOPHY_DIR, "citation_map.json"), "utf-8")) as Record<
   string,
@@ -78,7 +78,7 @@ describe("しおりテロップ行 と scripts.seo-wait.test.ts のセオ登場�
 });
 
 describe("しおりテロップ行 と『セオ開幕』脚本のブロック1配置（Issue #176: 語り始め＝話者行の直前）", () => {
-  it("block:1 の配置は content/scripts/current-drafts/adhd.md（セオ開幕の実脚本）でも [登場: セオ の直前・直後・2行上に来ない", () => {
+  it("block:1 の配置は content/scripts/ja/current-drafts/adhd.md（セオ開幕の実脚本）でも [登場: セオ の直前・直後・2行上に来ない", () => {
     // adhd.md はブロック1が **セオ** で、その手前に冒頭演出
     // （[背景:]→[待機: 表示完了]→[登場: セオ]→[待機: 表示完了]→空行）が続く実際の脚本。
     // block:1 の栞は「冒頭演出ブロックの後（空行の後・話者行の直前）」に挿さる仕様

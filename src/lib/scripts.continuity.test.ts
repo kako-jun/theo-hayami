@@ -2,13 +2,13 @@ import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 
-const MAIN_DIR = path.join(process.cwd(), "content", "scripts", "main");
-const FREE_DIR = path.join(process.cwd(), "content", "scripts", "free");
-const CURRENT_DIR = path.join(process.cwd(), "content", "scripts", "current");
+const MAIN_DIR = path.join(process.cwd(), "content", "scripts", "ja", "main");
+const FREE_DIR = path.join(process.cwd(), "content", "scripts", "ja", "free");
+const CURRENT_DIR = path.join(process.cwd(), "content", "scripts", "ja", "current");
 // 未公開ストックも同じ name-name 原稿形式で書かれる（content/scripts/README.md）。
 // 公開フラグの有無は機械的な構造ルール（ポーズ連続性・待機ディレクティブ等）の免除理由にならない。
-const CURRENT_DRAFTS_DIR = path.join(process.cwd(), "content", "scripts", "current-drafts");
-const SCRIPT_FILE = path.join(process.cwd(), "content", "scripts", "script.md");
+const CURRENT_DRAFTS_DIR = path.join(process.cwd(), "content", "scripts", "ja", "current-drafts");
+const SCRIPT_FILE = path.join(process.cwd(), "content", "scripts", "ja", "script.md");
 
 function mainScript(file: string): string {
   return readFileSync(path.join(MAIN_DIR, file), "utf-8");
@@ -186,9 +186,9 @@ describe("main story continuity", () => {
         activeEventImageChoiceLines(readFileSync(file, "utf-8")).map((line) => `${path.relative(process.cwd(), file)}:${line}`),
       );
     expect(bad).toEqual([
-      "content/scripts/main/act3-03.md:121",
-      "content/scripts/main/act4-07.md:110",
-      "content/scripts/main/act4-08.md:168",
+      "content/scripts/ja/main/act3-03.md:121",
+      "content/scripts/ja/main/act4-07.md:110",
+      "content/scripts/ja/main/act4-08.md:168",
     ]);
   });
 
@@ -210,7 +210,7 @@ describe("main story continuity", () => {
             const match = line.match(/^\[待機:\s*(\d+)\]\s*$/u);
             const waitMs = match?.[1];
             const relativeFile = path.relative(process.cwd(), file);
-            const isFinalePostPageTurnHold = relativeFile === "content/scripts/main/act4-08.md" && waitMs === "3000";
+            const isFinalePostPageTurnHold = relativeFile === "content/scripts/ja/main/act4-08.md" && waitMs === "3000";
             if (waitMs === undefined || allowedWaitMs.has(waitMs) || isFinalePostPageTurnHold) {
               return [];
             }

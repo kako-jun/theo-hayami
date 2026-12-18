@@ -15,7 +15,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
-const SCRIPTS_DIR = path.join(ROOT, "content", "scripts");
+const SCRIPTS_DIR = path.join(ROOT, "content", "scripts", "ja");
 const MAP_PATH = path.join(ROOT, "docs", "05_philosophy", "citation_map.json");
 const CITATIONS_PATH = path.join(ROOT, "docs", "05_philosophy", "citations.json");
 

@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { publishedTeaTimeQuestions, teaTimeQuestions } from "../data/teaTime.ts";
 import { TEA_TIME_SPEAKER_SLUGS } from "../data/teaTimeSpeakers.ts";
 
-const CURRENT_DIR = path.join(process.cwd(), "content", "scripts", "current");
+const CURRENT_DIR = path.join(process.cwd(), "content", "scripts", "ja", "current");
 const TEA_TIME_RULE_DOC = path.join(process.cwd(), "docs", "09_production", "current_questions.md");
 
 describe("publishedTeaTimeQuestions", () => {

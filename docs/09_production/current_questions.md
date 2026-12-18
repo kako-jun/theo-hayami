@@ -178,23 +178,23 @@ short_video_cut:
 本編:
 
 ```text
-content/scripts/free/<業>__<住人>.md
-content/scripts/main/*.md
+content/scripts/ja/free/<業>__<住人>.md
+content/scripts/ja/main/*.md
 ```
 
 けふのティータイム:
 
 ```text
-content/scripts/current/<topic>__<住人>.md
+content/scripts/ja/current/<topic>__<住人>.md
 ```
 
 未公開ストック:
 
 ```text
-content/scripts/current-drafts/<topic>.md
+content/scripts/ja/current-drafts/<topic>.md
 ```
 
-`current-drafts/` はマージ待ち・公開待ち原稿の置き場。`src/data/teaTime.ts` に登録しない限り、一覧にも個別URLにも出さない。公開時は対象ファイルを `content/scripts/current/` へ移し、`publishedTeaTimeQuestions` に `number` / `publishedAt` / `sceneId` / `residents` を追加する。
+`current-drafts/` はマージ待ち・公開待ち原稿の置き場。`src/data/teaTime.ts` に登録しない限り、一覧にも個別URLにも出さない。公開時は対象ファイルを `content/scripts/ja/current/` へ移し、`publishedTeaTimeQuestions` に `number` / `publishedAt` / `sceneId` / `residents` を追加する。
 
 またはサイト側だけで管理:
 
