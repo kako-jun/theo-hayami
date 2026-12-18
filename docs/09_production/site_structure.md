@@ -205,7 +205,7 @@ mypace（`repos/2025/mypace/apps/web`）方式に揃える。hanoba は `generat
 - 範囲外: 脚本本文（`content/scripts/ja/*`）は日本語のまま。main/free/tea-time の読むページは枠 UI だけ英語で、「英訳準備中」の案内を英語のときだけ出す（`.only-en`）。栞（出典）一覧は、英語 UI でも読了後（英語表示でも日本語の脚本を読み終える）に出るため、`src/i18n/citations.ts` が書名・章節を英語表記にする（書名は英語圏で通用する標準題のみ。著作名でない記述的な項目や、章節を機械的に訳せないものは日本語表記に `(Japanese)` を添える。リンク先は日本語版 Wikipedia のままなので英語表示では `(Japanese Wikipedia)` を添える）。
 - クライアントスクリプトの文言は `documentLocale()`（`<html lang>`）で辞書を引く。描画後に作る文言（既読バッジ・完読印・本編の読了題）は ja/en 両方の span で出すので、切替に追従する。既読は slug 単位で言語に依らない。投票（Nostalgic ランキング）の保存キーは言語に関わらず ja の名前のまま。
 - 英語の用語: 自由行動 = Free Time（ペルソナ・ダンガンロンパの公式英訳）。業は一律には訳さず、karma は仏教専門語で行為と果報の意が加わるため使わない（Issue #8）。使い分け: **`human condition` は作品全体の説明**（トップの説明・タグライン・About・siteDescription・OGP など、人間の生に共通する条件を指すとき）だけに使い、**業ごとの導線**（索引・住人・読後導線の `By question` / `Choose by question` / `Ask {name} another question` など）は `question` に統一する。個別の題は `I …` の一人称の悩み文。住人は実在の哲学者本人ではなく思想を人格化した存在なので `residents who embody different philosophies` と書く。
-- 英語の住人紹介文は代名詞を設定資料（`docs/07_visual/reference/IMAGE_PROMPTS.md` の成人男性・中性の指定）と合わせる。デカリスとアリスト（中性寄り）は代名詞を使わない。
+- 英語の代名詞（kako-jun 確定）: **せお（Theo）だけが中性**で、せおを指すときは `he` / `she` を使わず、代名詞を避けるか `they` を自然に使う。**それ以外の登場人物（住人8人・ヴィンチアほか）は全員男性**なので `he` / `his` / `him` に統一し、`she` / `her` を使わない。紹介文・題・相談文・UI・栞のどこでも同じ。
 - 既知の制約（許容）:
   - `/tea-time/community` の掲示板（Nostalgic BBS）の見出しは、Nostalgic 側の保存タイトルのため英語表示でも日本語のまま（このリポでは直せない。ウィジェットの `lang` 属性は言語に合わせて切り替える）。
   - サーバーが返す HTML は英語（meta description・OGP・JSON-LD、JS なしの読者）。リンクプレビューは常に英語。日本語は CSS で隠されたまま HTML にあるため、検索エンジンが隠しテキストと見なす可能性がある（許容）。

@@ -24,7 +24,7 @@ export const RESIDENT_NAMES_EN: Record<string, ResidentNames> = {
     sourceLight: "The Light of Aristotle",
     origin: "Aristotle",
     blurb:
-      "A gentle naturalist who sorts things with care and sets them side by side, returning each mixed-up feeling to its shelf, one by one.",
+      "A gentle naturalist. He sorts things with care and sets them side by side, returning each mixed-up feeling to its shelf, one by one.",
   },
   kantia: {
     name: "Kantia",
@@ -51,7 +51,7 @@ export const RESIDENT_NAMES_EN: Record<string, ResidentNames> = {
     sourceLight: "The Light of Descartes",
     origin: "Descartes",
     blurb:
-      "A strict experimenter who, with dark circles under the eyes and a sharp question, separates the premises open to doubt from the footing that needs no doubting.",
+      "A strict experimenter. With dark circles under his eyes and a sharp question, he separates the premises open to doubt from the footing that need not be doubted.",
   },
   spino: {
     name: "Spino",

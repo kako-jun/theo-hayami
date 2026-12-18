@@ -282,7 +282,7 @@ const en: UiDict = {
     "On the shelves are the questions people keep carrying across time. Which door is open right now?",
   themesToResidents: "Choose by resident",
   themeDescription:
-    "Each resident of the Starsea of Wisdom offers their own perspective on \"{title}\".",
+    "Each resident of the Starsea of Wisdom offers his own perspective on \"{title}\".",
   themeLead: "Whom will you ask about this question?",
   themeAskResident: "Ask {name}",
   residentAbility: "Wisdom: {ability} ({thought})",
@@ -306,7 +306,7 @@ const en: UiDict = {
   storyThanks: "Thank you for reading to the end. Please enjoy the rest in Free Time and Today's Tea Time.",
   mainOhakoLabel: "First Dialogue (Signature Question)",
   mainDefaultAct: "Main Story",
-  mainOhakoDescription: "{name} (Wisdom: {ability}) and the first dialogue they had with Theo.",
+  mainOhakoDescription: "{name} (Wisdom: {ability}) and the first dialogue he had with Theo.",
   mainDescription: "Theo Hayami main story, {act}: \"{title}\".",
   mainLockedTitle: "This shelf is not open yet",
   mainLockedBody:
