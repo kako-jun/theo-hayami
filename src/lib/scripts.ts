@@ -6,6 +6,7 @@ import path from "node:path";
 import { RESIDENTS } from "../data/residents";
 
 const SCRIPTS_DIR = path.join(process.cwd(), "content", "scripts", "ja");
+const EN_SCRIPTS_DIR = path.join(process.cwd(), "content", "scripts", "en");
 const FREE_DIR = path.join(SCRIPTS_DIR, "free");
 const MAIN_DIR = path.join(SCRIPTS_DIR, "main");
 const HUB_FILE = path.join(SCRIPTS_DIR, "script.md");
@@ -324,6 +325,15 @@ export function loadMainStories(): MainStoryEntry[] {
   entries.sort((a, b) => a.slug.localeCompare(b.slug));
   cachedMainStories = entries;
   return entries;
+}
+
+/**
+ * 英訳済み脚本が content/scripts/en/ の同相対パスに実在するか（Issue #10）。
+ * 読むページが「英訳準備中」案内を出すかの判定に使う。判定はファイルの実在そのもので、
+ * 訳の有無を手で列挙しない（索引の正本＝ファイル群、という本ファイルの流儀どおり）。
+ */
+export function hasEnglishScript(relativePath: string): boolean {
+  return existsSync(path.join(EN_SCRIPTS_DIR, relativePath));
 }
 
 /** 本筋スラッグから MainStoryEntry を引く（無ければ undefined）。 */

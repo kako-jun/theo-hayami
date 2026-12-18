@@ -45,6 +45,12 @@
 //   （readStore.ts / pwa-update.ts と同じ流儀）。それらを import するため、この
 //   コンポーネントの script は2本とも通常の module script にしてある。embedSrc/title は
 //   define:vars ではなく data-* 属性（ReadMarks.astro 等と同じ idiom）でDOMに載せて渡す。
+//
+// 言語受け渡し・案内抑止（Issue #10）:
+// - 言語受け渡し: iframe 生成時に `documentLocale()` の現在言語を `?lang=` で渡す。
+//   サーバ側の静的 HTML は実際の表示言語を持たないため embedSrc 自体には付けない。
+// - 案内抑止: 英訳済み脚本のあるセルでは「英訳準備中」案内を出さない。判定は
+//   呼び出し側が en/ の実在で引いて prop で渡す。
 import { getCitationsForSlug } from "../lib/citations";
 import { citationLabel, citationLinkNote } from "../i18n/citations";
 import { t, tLocale } from "../i18n";
@@ -54,8 +60,10 @@ interface Props {
   title: string;
   /** このセルの読むページ slug（`業__住人`）。完読受信時に既読として記録する（Issue #30）。 */
   slug: string;
+  /** 英訳済み脚本があるセルか（Issue #10）。true のとき「英訳準備中」案内を出さない。 */
+  hasEnglishScript?: boolean;
 }
-const { sceneId, title, slug } = Astro.props;
+const { sceneId, title, slug, hasEnglishScript = false } = Astro.props;
 
 const NAME_NAME_ORIGIN = "https://name-name.llll-ll.com";
 const embedSrc = `${NAME_NAME_ORIGIN}/play/theo-hayami?scene=${encodeURIComponent(sceneId)}`;
@@ -81,10 +89,12 @@ const citations = getCitationsForSlug(slug);
       <span class="th-reader__cta-sub">{t("readerFullscreenSub")}</span>
     </button>
   </div>
-  {/* 脚本本文は日本語のまま。「英訳準備中」は英語表示のときだけ出す（.only-en）。 */}
-  <p class="th-reader__notice only-en" role="note">
-    <strong>{tLocale("en", "scriptJaOnlyTitle")}</strong> {tLocale("en", "scriptJaOnlyBody")}
-  </p>
+  {/* 「英訳準備中」は英語表示のときだけ、かつ日本語のみのセルでのみ出す（.only-en・Issue #10）。 */}
+  {!hasEnglishScript && (
+    <p class="th-reader__notice only-en" role="note">
+      <strong>{tLocale("en", "scriptJaOnlyTitle")}</strong> {tLocale("en", "scriptJaOnlyBody")}
+    </p>
+  )}
 </div>
 
 {citations.length > 0 && (
@@ -110,8 +120,9 @@ const citations = getCitationsForSlug(slug);
   // 読む/全画面で読むボタン（Issue #61）。module script なので document.currentScript は
   // 使えない（module では常に null）。ReadMarks.astro 等と同じく data-* 属性で辿る。
   // 属性選択・判定の純粋ロジックは lib/fullscreenReader.ts（vitest で単体テスト済み）。
-  import { setBilingualAttr, tLocale } from "../i18n";
+  import { documentLocale, setBilingualAttr, tLocale } from "../i18n";
   import {
+    buildReaderEmbedSrc,
     buildReaderIframeAttrs,
     pickExitFullscreenFn,
     pickFullscreenRequestFn,
@@ -137,7 +148,8 @@ const citations = getCitationsForSlug(slug);
 
   function createIframe(): HTMLIFrameElement {
     const iframe = document.createElement("iframe");
-    iframe.src = reader?.dataset.readerEmbedSrc ?? "";
+    // 表示言語はサーバ側では決まらないため、生成時に現在の表示言語を `?lang=` で渡す（Issue #10）。
+    iframe.src = buildReaderEmbedSrc(reader?.dataset.readerEmbedSrc ?? "", documentLocale());
     iframe.title = reader?.dataset.readerTitle ?? "";
     iframe.loading = "eager";
     // fullscreen ボタンから iframe.requestFullscreen() を呼べるよう許可しておく（Issue #61）。

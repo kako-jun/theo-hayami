@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  buildReaderEmbedSrc,
   buildReaderIframeAttrs,
   pickExitFullscreenFn,
   pickFullscreenRequestFn,
@@ -163,6 +164,38 @@ describe("pickReaderToggleAction", () => {
       const action = pickReaderToggleAction(fs, wk);
       expect(dir === "expand" ? "request" : "exit").toBe(action);
     }
+  });
+});
+
+describe("buildReaderEmbedSrc", () => {
+  it("既にクエリを持つ base には & で lang を付ける", () => {
+    expect(buildReaderEmbedSrc("https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01", "en")).toBe(
+      "https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01&lang=en",
+    );
+  });
+
+  it("クエリ無し base には ? で lang を付ける", () => {
+    expect(buildReaderEmbedSrc("https://name-name.llll-ll.com/play/theo-hayami", "ja")).toBe(
+      "https://name-name.llll-ll.com/play/theo-hayami?lang=ja",
+    );
+  });
+
+  it("ja でも明示的に lang=ja を付ける", () => {
+    expect(buildReaderEmbedSrc("https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01", "ja")).toBe(
+      "https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01&lang=ja",
+    );
+  });
+
+  it("既に lang を持つ base には二重に付けない", () => {
+    expect(buildReaderEmbedSrc("https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01&lang=en", "ja")).toBe(
+      "https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01&lang=en",
+    );
+  });
+
+  it("フラグメントがある場合はその前に lang を差し込む", () => {
+    expect(buildReaderEmbedSrc("https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01#top", "en")).toBe(
+      "https://name-name.llll-ll.com/play/theo-hayami?scene=act1-01&lang=en#top",
+    );
   });
 });
 

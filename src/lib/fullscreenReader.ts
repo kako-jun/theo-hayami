@@ -110,3 +110,19 @@ export function buildReaderIframeAttrs(): ReaderIframeAttrs {
     webkitallowfullscreen: "true",
   };
 }
+
+/**
+ * 埋め込み URL に表示言語（name-name の `?lang=`）を付ける（Issue #10）。
+ * 表示言語はサーバ側では決まらない（静的 HTML の既定は英語だが、実際の表示言語は
+ * クライアントの public/lang.js が決める）ため、iframe 生成時に現在の表示言語を付ける。
+ * base が既にクエリを持つ場合は `&`、無ければ `?` でつなぐ。既に `lang=` を持つ base は
+ * そのまま返し（二重付与の回避）、フラグメント（`#`）がある場合はその前に差し込む。
+ */
+export function buildReaderEmbedSrc(baseSrc: string, locale: "ja" | "en"): string {
+  if (/[?&]lang=/.test(baseSrc)) return baseSrc;
+  const hashIndex = baseSrc.indexOf("#");
+  const base = hashIndex >= 0 ? baseSrc.slice(0, hashIndex) : baseSrc;
+  const fragment = hashIndex >= 0 ? baseSrc.slice(hashIndex) : "";
+  const separator = base.includes("?") ? "&" : "?";
+  return `${base}${separator}lang=${locale}${fragment}`;
+}
