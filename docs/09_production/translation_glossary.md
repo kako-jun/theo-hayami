@@ -355,3 +355,25 @@
 | 契機 | occasion | 暫定 | ai-extinction／unpersuadable 訳出（Issue #31） | 弁証法用語の "moment"（Moment）に寄せると術語としての解釈を断定するため、日常語として中立な occasion で統一（PR #34 レビューで採用確定） |
 | 世界線 | world line | 暫定 | temperature 訳出（Issue #31） | 確立した訳語。"another timeline" は時間分岐の含意を足すため不採用。セオの用語をカンティアがそのまま受ける反復構造を保つ（PR #34 レビューで採用確定） |
 | 主人／奴隷 | master / slave | 暫定 | confession 訳出（Issue #31） | 学術形 "lord / bondsman" は『精神現象学』自己意識章の術語引用の場合。本話は「相手の顔色の奴隷」という日常比喩への転用のため plain な形（PR #34 レビューで採用確定） |
+
+### ティータイム PR-3（Issue #31）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| フォルトゥナ／ヴィルトゥ／プルデンツァ／オッカジオーネ | fortuna / virtù / prudenza / occasione | 暫定 | wc-luck／youtube-monetization 訳出（Issue #31） | マキアヴェッリ研究の標準イタリア語術語を原語形で保持 |
+| 動物精気 | animal spirits | 暫定 | sage-time 訳出（Issue #31） | デカルト生理学（esprits animaux）の標準訳語 |
+| 原初の情念 | primitive passions | 暫定 | sage-time 訳出（Issue #31） | 『情念論』の passions primitives の標準訳 |
+| 悪無限 | the bad infinity | 暫定 | sage-time 訳出（Issue #31） | ヘーゲル schlechte Unendlichkeit の標準訳 |
+| 高邁（デカリス） | generosity | 暫定 | sage-time 訳出（Issue #31） | 『情念論』の générosité の標準訳。現代英語の「気前の良さ」の含意とずれるが術語として採用 |
+| 観想 | contemplation | 暫定 | sage-time／comiket-desire 訳出（Issue #31） | アリストテレス theoria の標準訳 |
+| 競争心（感情模倣の文脈） | emulation | 暫定 | comiket-desire 訳出（Issue #31） | 『エチカ』III の aemulatio の標準訳。imitatio affectuum まで術語化せず原文の比喩的言い回しに留める |
+| 二次創作 | derivative works | 暫定 | comiket-desire 訳出（Issue #31） | 法・慣行の文脈の中立な一般語として |
+| 欲望（クピディタス） | desire (cupiditas) | 暫定 | puberty-desire 訳出（Issue #31） | スピノザの標準ラテン語術語を保持。悲しみ（トリスティティア）= sadness (tristitia) も同形 |
+| 尊厳（ヴュルデ） | dignity (Würde) | 暫定 | puberty-desire 訳出（Issue #31） | カント術語の原語併記を保持 |
+| 自然の目的（生殖） | nature's end (procreation) | 暫定 | puberty-desire 訳出（Issue #31） | 『人倫の形而上学』徳論の文脈の標準的な言い方 |
+| 心術 | the disposition of the heart | 暫定 | puberty-desire 訳出（Issue #31） | 『宗教』の Gesinnung の含みを断定しすぎない一般形 |
+| 性向（自由の） | a propensity of freedom | 暫定 | puberty-desire 訳出（Issue #31） | カント『宗教』の Hang の標準訳 |
+| 可能態／現実態 | potentiality / actuality | 暫定 | youtube-monetization 訳出（Issue #31） | アリストテレスの標準対語 |
+| 目的因 | final cause | 暫定 | youtube-monetization 訳出（Issue #31） | 『自然学』II の四原因の標準訳 |
+| 帰納 | induction | 暫定 | youtube-monetization 訳出（Issue #31） | ヒュームの文脈の標準語 |
+| 登録者／公開再生時間／ショート | subscribers / public watch time / Shorts | 暫定 | youtube-monetization 訳出（Issue #31） | プラットフォーム公式の英語表記。YouTubeパートナープログラム = the YouTube Partner Program（略称 YPP は原文の用法どおり） |
