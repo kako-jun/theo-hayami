@@ -78,7 +78,7 @@
 
 | 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
 |---|---|---|---|---|
-| この物語で語られたことを、まず疑え | （未定） | **要判断** | non_negotiable_rules（エンディング文言・固定） | 英訳は未存在。act4-08 の前に kako-jun が確定する |
+| この物語で語られたことを、まず疑え | Question everything this story has told you, first of all. | 確定 | non_negotiable_rules（エンディング文言・固定） | 2026-12-19 kako-jun 確定。act4-08 の英訳ではこの文言を使う |
 | すっきりした（せおの定型） | Somehow, I feel clear now.（暫定使用中） | **要判断** | character_bible 感情アーク / act1-01 訳出（Issue #10） | 決め台詞級の定型。act1-01 では左記の暫定訳を使用。代替案: "Somehow, it all feels clearer now." 確定は kako-jun |
 | 題の副題区切り `〜副題〜` | `Title: Subtitle`（コロン） | 確定 | PR #9 / STORY_TITLES_EN | 本編28題は names.ts に確定訳あり（脚本 frontmatter の title もこれに一致させる） |
 | 業の題 | `I …` の一人称文 | 確定 | Issue #8 / THEME_TITLES_EN（38題確定） | ハブの選択肢テキストもこれを使う |
