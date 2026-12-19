@@ -172,3 +172,15 @@
 | 境界 | a boundary | 暫定 | act3-01 訳出（Issue #15） | カンティアの境界。「壁じゃなく縁」の縁は the rim |
 | 規則 | a rule | 暫定 | act3-01 訳出（Issue #15） | 題 "The Rule of Vanishing"（names.ts）と一致させる |
 | 有論（『大論理学』の部表記） | Doctrine of Being | 暫定 | act3-01 しおりテロップ訳出（Issue #15） | `src/i18n/citations.ts` の SECTION_EXACT「（有論）→ (Doctrine of Being)」に一致させる（学術訳の "The Doctrine of Being" ではなくサイト正本に従う）。テロップは §5 の確定ルールどおり標準英題＋部表記で手で反映した（『純粋理性批判』= "Critique of Pure Reason" も同様） |
+
+### act3-02〜act3-03（Issue #19）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 古い名簿 | the old roster | 暫定 | act3-02 訳出（Issue #19） | 題 "The Old Roster"（names.ts STORY_TITLES_EN）と一致。名簿 = the roster（act1-02〜04 節） |
+| 欄（名簿の） | a row | 暫定 | act3-02〜03 訳出（Issue #19） | act2-04 の「いちばん下の欄」= "the bottom row" と一致させる。「十一人目の欄」は "the row for the eleventh person" |
+| 札（標本箱の） | tags | 暫定 | act3-02 訳出（Issue #19） | 標本箱に残る物理的な札。棚の札 = shelf tags（act1-02〜04 節）と同系で、比喩の札 = a label とは分ける |
+| 鏡の間 | the Hall of Mirrors | 暫定 | act3-02〜03 訳出（Issue #19） | 選択肢も同語 "Go to the Hall of Mirrors"。act2-03 では固有名として出ず未使用 |
+| 犯人 | the culprit | 暫定 | act3-03 訳出（Issue #19） | act3-01 の「犯人探し」= "looking for a culprit" と同語で統一 |
+| 証拠 | evidence | 暫定 | act3-02〜03 訳出（Issue #19） | act3-03 の台詞 "I've brought evidence, all properly gathered." で使用。act3-02 の題 "Evidence" とも一致 |
+| 真相 | the truth | 暫定 | act3-03 訳出（Issue #19） | act3-03 の台詞 "it's time to hear the truth" と選択肢 "Hear the truth" で使用 |
