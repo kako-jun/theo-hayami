@@ -29,7 +29,7 @@ That's exactly it, in the end. Think about it. A promise you make with someone -
 So…… a promise isn't a rightness you're born with, it's an arrangement made afterward?
 
 **Hue** (hue/firm, 右):
-That's it. It's an arrangement. So for that arrangement to work, it needs another person. If you break a promise, the other person is disappointed, and next time they won't trust you. You won't be able to borrow from them either. That "awkwardness" and "loss" are what push your back. What makes you keep it isn't your will. It's the other person, and each other's reckoning of gain.
+That's it. It's an arrangement. So for that arrangement to work, it needs another person. If you break a promise, the other person is disappointed, and next time they won't trust you. You won't be able to repay what you owe them, either. That "awkwardness" and "loss" are what push your back. What makes you keep it isn't your will. It's the other person, and each other's reckoning of gain.
 
 **Theo** (theo/think, 左):
 ……Now that you say it. Promises with people -- I somehow keep them because breaking them would be awkward.

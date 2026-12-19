@@ -41,7 +41,7 @@ It's obvious, isn't it. You replaced only your spirit and left the framework as 
 **Theo** (theo/notice, 左):
 ……Build the outside first. I always blamed the weakness of my own heart, and thought if only my heart were stronger I could change. But what I should have changed may not have been my heart…… it may have been the framework of my life.
 
-[テロップ: "Discourses on Livy", Book III, Chapter 1, 種別=しおり]
+[テロップ: "Discourses on Livy", Book III, Ch. 1, 種別=しおり]
 **Makiya** (makiya/firm, 右):
 You're getting it. One more thing. A framework isn't finished once you've built it. If it slackens, it rots again. If it rots, it's back to the old slope. So from time to time you also need the care of pulling it back to the shape you first built. --But all of that, too, is talk of arrangements, not spirit. Not a single bit of it was about gritting your teeth, was it?
 

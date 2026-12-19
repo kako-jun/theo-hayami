@@ -29,7 +29,7 @@ Then I will break it down and separate it for you. The core of the being that is
 Then, what I had been thinking I wanted to change was… that core?
 
 **Dekaris** (dekaris/firm, 右):
-Doubt that. Is what you dislike really the core? It isn't, is it? The timid parts, the parts that give up at once, the habit of watching other people's faces -- those are not the core itself. They are appearances that the same "thinking thing" shows from time to time. I call those modes. Doubting, wishing, hesitating -- all are only a single form of thinking.
+Doubt that. Is what you dislike really the core? It isn't, is it? The timid parts, the parts that give up at once, the habit of anxiously reading other people's faces -- those are not the core itself. They are appearances that the same "thinking thing" shows from time to time. I call those modes. Doubting, wishing, hesitating -- all are only a single form of thinking.
 
 **Theo** (theo/think, 左):
 Appearances… modes. Then, what I mean by "I want to change" is not the core, but the way it appears…?

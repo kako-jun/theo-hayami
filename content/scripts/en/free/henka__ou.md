@@ -14,7 +14,7 @@ title: "I want to change but can't"
 Hello, Theo. Your shoulders are awfully tense today. You're fired up as if to be reborn, determined to change everything -- and because of that, you can't take a single step. That's the face I see. Perfect timing -- put it to the quiet man over there. He's someone who teaches only moving in the smallest way.
 
 **Theo** (theo/akarame, 左):
-……That's right. I want to change. I don't like myself as I am now. So I resolve, largely and again and again, to remake everything -- my life, my personality, all of it. But there are too many things I have to change, and I don't know where to start. In the end, today ends again with me unable to take a single step…….
+……That's right. I want to change. I don't like myself as I am now. So I make grand resolutions, again and again, to remake everything -- my life, my personality, all of it. But there are too many things I have to change, and I don't know where to start. In the end, today ends again with me unable to take a single step…….
 
 **Ou** (ou/firm, 右):
 Everything, all at once. --That stance is what's stopping your feet. The more largely you brace yourself to change, the heavier what you have to lift becomes, and the less you can move. That's how it looks to me.
@@ -36,13 +36,13 @@ That's enough. Change is the same. You don't remake your whole way of living. Ri
 A single move……. But with something that small, can I really change?
 
 **Ou** (ou/firm, 右):
-If you knew you would change, you would already be moving one more move. The reason you can't move is that you still think of "changing" as a distant, great undertaking. A single move is small. But if the direction is right, the more steps you take, the closer you come to where you want to go. Before you know it, you'll be standing in a different place from yesterday.
+If you knew you would change, you would already have taken one more move. The reason you can't move is that you still think of "changing" as a distant, great undertaking. A single move is small. But if the direction is right, the more steps you take, the closer you come to where you want to go. Before you know it, you'll be standing in a different place from yesterday.
 
 **Theo** (theo/sad, 左):
 But I always go back after three days. Even if I take one step out, after a while I'm facing the old direction again…….
 
 **Ou** (ou/soften, 右):
-If you go back, set it right again with one more move. Change is not a great undertaking accomplished once, with a firm resolve. Rather than gripping a resolve that won't crumble, each time it crumbles, you keep setting your direction right, now, with the move at hand. That's all it is.
+If you go back, set it right again with one more move. Change is not a great undertaking accomplished once, with a firm resolve. From the very place you went back to, once more, with the move at hand now, you set your direction right. Rather than gripping a resolve that won't crumble, each time it crumbles, you keep setting your direction right, now. That's all it is.
 
 **Theo** (theo/soften, 左):
 ……I always thought "changing" was a single great resolve. That's why it was heavy, I couldn't lift it, and I couldn't move. It isn't that -- in the one thing before my eyes right now, I set my direction right toward that side -- and I stack up that single move, even if I go back and go back again, right?

@@ -11,7 +11,7 @@ title: "I want to change but can't"
 [待機: 表示完了]
 
 **Vincia** (vincia/observe, 右):
-Hello, Theo. Today, your hand looks like one that has clenched into a fist again and again, only to open again. Every time you decide "I'll change," you end up coming back to the same place -- that's the face you're wearing. Come on, talk to the quiet man over there. He's the worst person in the world at scolding something and driving it away.
+Hello, Theo. Today, your hand looks like one that has clenched into a fist again and again, only to open again. Every time you decide "I'll change," you end up coming back to the same place -- that's the face you're wearing. Come on, talk to the quiet man over there. He's the worst person at scolding something and driving it away.
 
 **Theo** (theo/sad, 左):
 ……Mm. I've decided so many times. I won't get angry anymore, I won't keep brooding, I'll change. The moment I decide, it feels possible. But after a little while, I go back to the same feelings again. No matter how many times I resolve to, I can't change…….

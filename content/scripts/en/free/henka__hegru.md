@@ -42,7 +42,7 @@ Snakes and cicadas are the same, aren't they? They do not shed because they stra
 Then… the reason I can't change right now is… that what is inside has not finished growing yet?
 
 **Hegru** (hegru/explain, 右):
-Rather than not finished growing -- you are turning your eyes away from the "mismatch." That discomfort of "it is different from what I thought." When it comes, most people hurry back, fleeing to their old measuring stick. Because it hurts, you see. But that very pain is the nourishment that grows what is inside. So do not fear the mismatch. Welcome it, rather. If you find a discrepancy, you have got something. That is where the real thing begins. If you experience it through to the end without fleeing, the shell -- even if you do nothing -- will crack from within.
+Rather than not finished growing -- you are turning your eyes away from the "mismatch." That discomfort of "it is different from what I thought." When it comes, most people hurry back, fleeing to their old measuring stick. Because it hurts, you see. But that very pain is the nourishment that grows what is inside. So do not fear the mismatch. Welcome it, rather. If you find a discrepancy, you're in luck. That is where the real thing begins. If you experience it through to the end without fleeing, the shell -- even if you do nothing -- will crack from within.
 
 **Theo** (theo/soften, 左):
 …I see. All this time, I had been beating myself from outside, saying "change quickly." I had been beating a shell that would not crack from outside, and lamenting that it hurt. It was not that -- it is all right to mismatch, all right not to fit, I only have to taste it through to the very end….
