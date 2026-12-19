@@ -852,3 +852,29 @@
 | 低く見積もる | measure (it) as lower | 暫定 | gouman__ou 訳出。「同じ高さにある灯を、低く見積もっただけだ」 |
 | 知って動かねば、知らぬのと同じ | To know and not act is the same as not knowing. | 暫定 | gouman__ou 訳出。知行（能力名 Knowledge and Action）の核。「観念で終わらせるな」は既出 a mere notion（第1バッチ節）で処理 |
 | 頭を下げる | bow your head | 暫定 | gouman__ou 訳出。本話の反復モチーフ（相手に教わる・足場が一段低くなる、と対になる） |
+
+### free/ 第10バッチ・変化（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 変化（主題語） | Change（見出し） | 暫定 | free 訳出（Issue #38）。見出し Change。title は "I want to change but can't"（THEME_TITLES_EN）。全話共通の核は「外から押し込む」対「内から／仕組み／一手」の対立 |
+| 外から押し込む | push in from outside | 暫定 | henka__aristo 訳出。全話に通じる対立軸の片側。歯を食いしばる = gritting your teeth と一式 |
+| 自然（内なる原理） | nature | 暫定 | henka__aristo 訳出。「変化と静止の、内側の原理」= the inner principle of change and of rest。桶の水 = water in a bucket（押されて動く）、川 = a river that flows on its own と一式 |
+| 心術 | the disposition of the heart | 暫定 | henka__kantia 訳出。原文は「心の根の向きを心術と呼ぶ」。実文は the direction of that root of the heart と置いてから the disposition of the heart で受ける |
+| 道徳的回心 | a moral conversion | 暫定 | henka__kantia 訳出。『たんなる理性の限界内の宗教』の標準的扱い。心の根本の向きを入れ替える = replace the very direction of the root of the heart itself |
+| 根／枝（カンティア） | the root／branches | 暫定 | henka__kantia 訳出。行い = branches、心術 = the root の比喩一式。枝を整える = tidy (up) the branches |
+| ズレ | a mismatch | 暫定 | henka__hegru 訳出。食い違い = a discrepancy と文脈で分け、経験しきる = experience (it) through to the end |
+| 見立て | a take (on things) | 暫定 | henka__hegru 訳出。「こうだという見立て」。組み変わる = is remade (from inside) |
+| 脱皮／殻 | shedding／a shell | 暫定 | henka__hegru 訳出。内側が先 = what is inside comes first、殻が内側から割れる = the shell cracks from within |
+| 実体 | substance | 暫定 | henka__dekaris 訳出。デカルト標準訳。「他の何ものも要らずに存在できる核」として導入 |
+| 考えるもの | a thinking thing | 暫定 | henka__dekaris 訳出。res cogitans の標準訳 |
+| 様態 | modes | 暫定 | henka__dekaris 訳出。導入時は appearances（見え方）と併記し modes で受ける。粘土と壺・皿 = clay, a pot, a plate と一式 |
+| 重ね書き | overwriting | 暫定 | henka__spino 訳出。消す = erase、覆う = cover over と三項で分ける。消しゴム = an eraser |
+| うすい鉛筆の文字／濃い墨 | faint letters (written in faint pencil)／thick ink | 暫定 | henka__spino 訳出。本話の核比喩。紙の表 = the surface of the page |
+| 徳（スピノ） | virtue | 暫定 | henka__spino 訳出。「立派さや我慢ではなく、生き生きと動ける力そのもの」= the very power by which you can move, vividly alive。喜び・理解もその力の増大として受ける |
+| 約束（ヒュー） | a promise | 暫定 | henka__hue 訳出。人が発明した道具 = a tool people invented、後から作られた仕組み = an arrangement made afterward。守らせるものは相手と得勘定 = the other person, and each other's reckoning of gain |
+| 誓い（自分への） | a vow (to yourself) | 暫定 | henka__hue 訳出。「片側にしか署名欄のない契約」= a contract with a signature line on only one side。仕組みを足す = add an arrangement |
+| オルディーニ | ordini | 暫定 | henka__makiya 訳出。「制度、法、慣わし」= institutions, laws, customs と原文の言い換えを併記。骨組み = the framework、仕組み = an arrangement（ヒューの arrangement と同語で受ける） |
+| 為善去悪 | doing good and removing evil | 暫定 | henka__ou 訳出。原文の読み「いぜんきょあく」を (izen kyoaku) と括弧併記 |
+| 一手 | a single move | 暫定 | henka__ou 訳出。本話の核語。目の前の一事 = the one thing before your eyes |
+| 心の向きを正す | set the direction of your heart right | 暫定 | henka__ou 訳出。向きが違う = facing the wrong way、元の向き = the old direction と一式 |
