@@ -473,8 +473,9 @@ describe("hasEnglishScript: 実データの安全網（Issue #10）", () => {
     expect(hasEnglishScript("main/act1-01.md")).toBe(true);
   });
 
-  it("未訳の本筋セルは false", () => {
-    expect(hasEnglishScript("main/act4-06.md")).toBe(false);
+  it("未訳のセルは false", () => {
+    // 本編（main）は全章英訳済み（Issue #19）のため、未訳セルの実例は free から取る。
+    expect(hasEnglishScript("free/ai__aristo.md")).toBe(false);
   });
 });
 

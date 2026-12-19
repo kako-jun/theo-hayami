@@ -225,3 +225,31 @@
 | 現実の崩壊 | the collapse of reality | 暫定 | act4-02 訳出（Issue #19） | 「崩れた = collapsed / fell」（§1・暫定）の名詞形 |
 | 最初の頁を見る（選択肢） | Look at the first page | 暫定 | act4-02 訳出（Issue #19） | 選択肢文 |
 | 帰り道 | my way home | 暫定 | act4-03 訳出（Issue #19） | 本章の核語（「ボクの、帰り道になってる」） |
+
+### act4-06〜act4-08（Issue #19 PR-4）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 芯 | the core | 暫定 | act4-06 訳出（Issue #19） | 「全部が、芯に集まってる」 |
+| 宇宙の芯 | the core of the cosmos | 暫定 | act4-07 訳出（Issue #19） | |
+| 現実の街 | the town in reality | 暫定 | act4-06／act4-07 訳出（Issue #19） | act4-03 の街への言及。"the real town" とせず現実側の含みを保つ |
+| 一本の光 | a single line of light | 暫定 | act4-06 訳出（Issue #19） | 物理的な光として小文字 light |
+| 持ち帰る | taking it home | 暫定 | act4-06 訳出（Issue #19） | act4-08 題 "Taking the Question Home"（names.ts）と同系 |
+| 次に残る問い | the next question that remains | 暫定 | act4-06 訳出（Issue #19） | ヴィンチアの台詞。旧: the question that remains next（PR-4 レビューで語順を修正） |
+| 答えの外へ（選択肢） | Beyond the answer | 暫定 | act4-06 訳出（Issue #19） | act4-07 題 "How Will You Live? Beyond the Answer"（names.ts）の "Beyond the Answer" に寄せた |
+| この甘さ | this sweetness | 暫定 | act4-06 訳出（Issue #19） | 『答えの本』の甘さ。act4-01〜03 節「答えの甘さ = the sweetness of an answer」の変形 |
+| 満ちた？／満ちない | did it fill you? / it didn't fill me | 暫定 | act4-07 訳出（Issue #19） | 主語・対象が省略された原文を "it" で受ける。初出形は "……It didn't."（同行の後半節で "it didn't fill me" と受ける） |
+| 欠けている椅子 | a missing chair | 暫定 | act4-07 訳出（Issue #19） | |
+| 奥から三番目の椅子 | the third chair from the far end | 暫定 | act4-07 訳出（Issue #19） | 先行章の確立訳（act1-04／act2-04）に一致させる。旧: the third chair from the back（PR-4 レビューで差し戻し） |
+| 答えの頁 | a page of answers | 暫定 | act4-07 訳出（Issue #19） | |
+| 寂しさの形 | the shape of the loneliness | 暫定 | act4-07 訳出（Issue #19） | |
+| 本を閉じる（選択肢） | Close the book | 暫定 | act4-07 訳出（Issue #19） | 選択肢文。単に「本」であり『答えの本』の名指しではない |
+| 最古の頁 | the oldest page | 暫定 | act4-08 訳出（Issue #19） | |
+| 問い方 | the way of asking | 暫定 | act4-08 訳出（Issue #19） | |
+| どう生きるの（引用句） | How will you live? | 暫定 | act4-08 訳出（Issue #19） | act4-07 題 "How Will You Live?"（names.ts）と一致させた引用句 |
+| どう生きるの（セオ自身の問い） | How will I live? | 暫定 | act4-07 訳出（Issue #19） | 自分に向けた問いとして一人称化しつつ、題・act4-08 の引用句と will 形で揃える。旧: How should I live?（PR-4 レビューで不採用。should の規範含意が原文にない） |
+| 問いを持って進む（選択肢） | Move forward, carrying the question | 暫定 | act4-08 訳出（Issue #19） | 最終選択肢。ジャンプ先 hub は不変 |
+| 長い机 | the long table | 暫定 | act4-08 訳出（Issue #19） | |
+| 影の図書館からの卒業 | a graduation from the Shadow Library | 暫定 | act4-08 訳出（Issue #19） | |
+| 言い方 | the way you put things | 暫定 | act4-08 訳出（Issue #19） | 「〜に似てきた」の文脈 |
+| 言葉の使い方 | how to use words | 暫定 | act4-08 訳出（Issue #19） | act4-04〜05 節「使い方 = how to use what they left」と同じ "how to use …" の形で統一（本章は目的語が「言葉」） |
