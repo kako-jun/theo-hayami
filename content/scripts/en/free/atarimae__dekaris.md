@@ -38,7 +38,7 @@ Passed it by… But everyone says it's right, and it has always been that way, s
 "Everyone says so." "It has always been so." Those are not reasons you checked. They are excuses for not checking. --What did you pass by unchecked, calling it "the obvious"? Go back to the head of the line. The very first step, the one you least feel like doubting. Put your finger on it.
 
 **Theo** (theo/surprised, 左):
-The very first… The place where I had decided, from the start, "of course, this is the way to do it"… Ah. …It's true. I never checked there, not once. It wasn't even in the count.
+The very first… The place where I had decided, from the start, "this is the obvious way to do it"… Ah. …It's true. I never checked there, not once. It wasn't even in the count.
 
 [テロップ: "Rules for the Direction of the Mind", 種別=しおり]
 **Dekaris** (dekaris/explain, 右):

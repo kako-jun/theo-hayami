@@ -46,13 +46,13 @@ It can be checked…? If it can only be seen and grasped, how?
 Try it. Actually put your foot to it and try to shift it. A genuine stake -- try to deny it, and the denial collapses even as you make it.
 
 **Aristo** (aristo/firm, 右):
-The one just now was like that. --But ground you have merely grown used to treading is different. Crouch down once and peer at it, and usually another stake lies hidden beneath it. That is, it is not a starting point at all: it is only a conclusion someone proved long ago, which everyone has been treading on, forgetting it was ever proved. Or sometimes a thing that is only "because everyone says so" comes, before anyone notices, to wear the face of ground.
+The one just now was like that. --But ground you have merely grown used to treading is different. Crouch down once and peer at it, and usually another stake lies hidden beneath it. That is, it is not a starting point at all: it is only a conclusion someone proved long ago, which everyone has been treading on, forgetting it was ever a proof. Or sometimes a thing that is only "because everyone says so" comes, before anyone notices, to wear the face of ground.
 
 **Theo** (theo/notice, 左):
 …Then that "obvious" thing I couldn't swallow -- I may peer at it, too. If it's a genuine stake, I can tread on it; if it's only ground, I can dig beneath it… that's what you mean.
 
 **Aristo** (aristo/explain, 右):
-That's right. To your first question -- whether you may doubt -- let me answer this way. A stake you must not doubt, you cannot doubt through even if you try, so you will know it at once. Everything else, you may peer at. Rather, peering again and again, picking each one up and laying them out in a row -- that is the only road that brings you nearer to a genuine starting point.
+That's right. To your first question -- whether you may doubt -- let me answer this way. A stake that cannot be doubted -- try as you may, you cannot doubt it through, so you will know it at once. Everything else, you may peer at. Rather, peering again and again, picking each one up and laying them out in a row -- that is the only road that brings you nearer to a genuine starting point.
 
 **Theo** (theo/soften, 左):
 Mm… All this time I thought, "I can't question the obvious." But what cannot be doubted, and what can be doubted but I had merely grown used to treading on, were only mixed together inside me.

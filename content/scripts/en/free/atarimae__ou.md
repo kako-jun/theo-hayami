@@ -35,7 +35,7 @@ You would think so. I thought so too. So I chose the bamboo in the garden. What 
 The bamboo, all that time…? How long?
 
 **Ou** (ou/think, 右):
-Seven days. For seven days, I kept staring at the bamboo. Waiting for principle to rise up and appear. --But nothing came out. Far from principle, in the end I fell ill and collapsed.
+Seven days. For seven days, I kept staring at the bamboo. Waiting for principle to rise up and appear. --But nothing came out. No principle came -- instead, in the end, I fell ill and collapsed.
 
 **Theo** (theo/surprised, 左):
 Seven days… To face it that seriously, and nothing came out.
@@ -46,7 +46,7 @@ Then, at last, I realized. That no principle came out however long I stared at t
 I stared at the bamboo for seven days, and no principle came out. A premise you believe obvious and never doubt is exactly what you should doubt and test once, in your own person.
 
 **Theo** (theo/notice, 左):
-The premise was… All this time I thought I was the one who was wrong for doubting the obvious. But sometimes the obvious is the one that is wrong, is it not.
+The premise was… All this time I thought I was the one who was wrong for doubting the obvious. But sometimes the obvious can be the one that's wrong.
 
 **Ou** (ou/firm, 右):
 Sometimes. That does not mean I am telling you to doubt everything. Only -- choose just one premise, one you have never once doubted, thinking, "This at least is obvious." Then test it in the smallest way. Act, and you will understand.

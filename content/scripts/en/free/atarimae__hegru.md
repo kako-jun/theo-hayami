@@ -29,7 +29,7 @@ Heh, all right, I'll draw you just one auxiliary line. --Theo, try saying "now" 
 "Now"…? Um… now.
 
 **Vincia** (vincia/notice, 右):
-Mm. And where is that "now" now? By the time you finished saying it, the "now" of a moment ago had already passed, hadn't it? Nothing is left in the palm that tried to catch it. Strange, isn't it, when it was supposed to be the most certain thing. --Well, I'll leave the rest to the hot-blooded one.
+Mm. And where is that "now" now? By the time you finished even saying it, the "now" of a moment ago had already passed, hadn't it? Nothing is left in the palm that tried to catch it. Strange, isn't it, when it was supposed to be the most certain thing. --Well, I'll leave the rest to the hot-blooded one.
 
 **Hegru** (hegru/observe, 右):
 Yes, there, Theo. Watch closely. That "now, here, this" you gripped as "this is the most certain" slips through your fingers the moment you put it into words. The instant you say "now," "now" has already passed. "Here" is the same. Turn around, and it is already another "here."

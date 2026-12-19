@@ -29,7 +29,7 @@ I thought as much. --Do you know this game? One person passes a word in a small 
 …Probably something completely different. Its shape changes little by little along the way. The last person believes what reached them just as it is, without ever knowing the original word.
 
 **Spino** (spino/firm, 右):
-Yes, that is it. As it passes from person to person, the original shape spills away little by little, until at last it becomes something completely different. --And yet the person standing at the end of the line does not think it is distorted secondhand talk. They believe completely that the shape handed to them was that way from the start, that it is something certain. Much of what you call "the obvious," as I see it, is words received at the end of that line. You heard them from someone, and that someone had heard them from someone else. The person who checked the source is nowhere to be found anymore.
+Yes, that is it. As it passes from person to person, the original shape spills away little by little, until at last it becomes something completely different. --And yet the person standing at the end of the line does not think it is distorted secondhand talk. They believe completely that the shape handed to them was that way from the start, that it is something certain. Much of what you call "the obvious," as I see it, is made of words received at the end of that line. You heard them from someone, and that someone had heard them from someone else. The person who checked the source is nowhere to be found anymore.
 
 **Theo** (theo/surprised, 左):
 Then… the things I think are obvious might really just be rumors, distorted as they were passed along again and again, that I have come to believe…?

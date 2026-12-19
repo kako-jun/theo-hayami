@@ -49,7 +49,7 @@ Simple. Not everything: one is enough. The place where you stopped thinking, say
 …Ask again what it was for. If it is just one, I think I could do that. Not doubting all of the obvious, but going back to the one piece I could question least.
 
 **Makiya** (makiya/close, 右):
-That will do. --Lastly, remember just this. Corruption is not an incident. It does not come one day, suddenly, wearing an evil face. It wears the face of the obvious, melts into daily life, and advances unnoticed by anyone. So -- the "normal" you never even doubt, the place you dismiss as "the usual thing": that is where you should inspect first. The cheapest insurance against loss is to try doubting one piece of your own obvious.
+That will do. --Lastly, remember just this. Corruption is not an incident. It does not come one day, suddenly, wearing an evil face. It wears the face of the obvious, melts into daily life, and advances unnoticed by anyone. So -- the "normal" you never even doubt, the place you dismiss as "the usual thing": that is where you should inspect first. The cheapest insurance against loss is to try doubting one of your own pieces of the obvious.
 
 [選択]
 - Ask another resident the same question → atarimae-menu

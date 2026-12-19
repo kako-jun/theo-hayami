@@ -500,8 +500,8 @@
 | 思い違い | error | 暫定 | atarimae__spino 訳出 | makiya「とんだ思い違いをしている」は動詞形 has corruption all wrong |
 | 又聞き | secondhand | 暫定 | atarimae__spino 訳出 | distorted secondhand talk／it will not be secondhand の両形 |
 | 伝聞 | hearsay | 暫定 | atarimae__spino 訳出 | 「検証を忘れた伝聞」= hearsay left unchecked |
-| 物そのものに当たり直す | face the thing itself again, straight on | 暫定 | atarimae__spino 訳出 | 当たり前／当たる の語呂は英語で再現できず意味のみ保持（セオの反復も同形） |
-| 最後に一つ、きみに預けておこう | lastly, let me leave one thing with you | 暫定 | atarimae__spino／atarimae__ou 訳出 | 両話共通の定型として統一 |
+| 物そのものに当たり直す | face the thing itself again, straight on | 暫定 | atarimae__spino 訳出 | 当たり前／当たる の語呂は英語で再現できず意味のみ保持（セオの反復は face it again myself と短縮形） |
+| 最後に一つ、きみに預けておこう | lastly, let me leave one thing with you | 暫定 | atarimae__aristo／atarimae__spino／atarimae__ou 訳出 | 3話共通の定型として統一 |
 | 引っかかり | a snag / something snagging at you | 暫定 | atarimae__makiya 訳出 | 本話の核。ヴィンチアとマキヤで統一 |
 | 現実家（ヴィンチアの紹介） | realist | 暫定 | atarimae__makiya 訳出 | 能力名 Reality と同系 |
 | 腐敗／私益 | corruption / private interest | 暫定 | atarimae__makiya 訳出 | 本話の核語。汚職 = graft、裏金 = slush money と重複を避けて分ける |

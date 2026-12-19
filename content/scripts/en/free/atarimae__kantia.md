@@ -14,7 +14,7 @@ title: "I can't question the obvious"
 Hey, Theo. Trying to settle it with "that's just how it is" again, are you? You may doubt it, you know -- that thing called the obvious. The meticulous man in the back is someone who will calmly tap on a foundation no one else dares lay a finger on. Talk with him, once.
 
 **Theo** (theo/normal, 左):
-Kantia, the obvious leaves no room for doubt. For example -- my mind copies the world outside it just as it is, exactly as it is. There's no gap to doubt that in, is there? Everyone thinks so, and I have always thought so too.
+Kantia, the obvious leaves no room for doubt. For example -- my mind copies the world outside it just as it is, exactly as it is. There's no gap in it to doubt through, is there? Everyone thinks so, and I have always thought so too.
 
 **Kantia** (kantia/explain, 右):
 I see. Then let us first align what our words contain. Talk with them mismatched, and the talk twists at once. The foundation you now take to be firmest -- "my cognition follows the object outside it and copies it." Precisely, that is the premise you believe. The mind is a receptacle, and the world casts its image into it. First there is the world, and afterward the mind traces it. That is how you think, yes?
@@ -23,7 +23,7 @@ I see. Then let us first align what our words contain. Talk with them mismatched
 Yes, that. Because there are things outside, and I see them. The order is settled. The world comes first, and my mind adjusts to it afterward. The reverse is impossible.
 
 **Kantia** (kantia/observe, 右):
-Impossible, you say. Everyone says so. --But let me tell you an old story. Once, people believed the stars and the sun revolved around themselves, the observers. What did not move was themselves, they thought. And yet, on that premise, the motions of the heavens would not fit together, no matter what.
+Impossible, you say. Everyone says so. --But let me tell you an old story. Once, people believed the stars and the sun revolved around them, the observers. They themselves did not move, they thought. And yet, on that premise, the motions of the heavens would not fit together, no matter what.
 
 **Theo** (theo/notice, 左):
 …Copernicus. The sun was the one standing still.
@@ -51,7 +51,7 @@ What would not fit… begins to fit.
 That's right. So when you get stuck on the obvious, ask this. Which is the foundation you have decided does not move? Set not the sun, but the observer's side revolving. To doubt the obvious is to turn upside down the foundation you assumed did not move. Only then does it sometimes fit together.
 
 **Theo** (theo/soften, 左):
-…I see. All this time I stood on a floor called "the world first, the mind after," and thought that floor alone must not be doubted. But that was exactly where I was allowed to doubt. The side under my feet, which I assumed did not move -- I only had to turn it upside down, once.
+…I see. All this time I stood on a floor called "the world first, the mind after," and thought that floor alone must not be doubted. But that was exactly where I was allowed to doubt. The side under my feet, which I assumed did not move -- I should have tried turning it upside down, just once.
 
 [選択]
 - Ask another resident the same question → atarimae-menu
