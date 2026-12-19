@@ -377,3 +377,41 @@
 | 目的因 | final cause | 暫定 | youtube-monetization 訳出（Issue #31） | 『自然学』II の四原因の標準訳 |
 | 帰納 | induction | 暫定 | youtube-monetization 訳出（Issue #31） | ヒュームの文脈の標準語 |
 | 登録者／公開再生時間／ショート | subscribers / public watch time / Shorts | 暫定 | youtube-monetization 訳出（Issue #31） | プラットフォーム公式の英語表記。YouTubeパートナープログラム = the YouTube Partner Program（略称 YPP は原文の用法どおり） |
+
+### free/ 第1バッチ・愛（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| free 脚本の title | THEME_TITLES_EN の文面をそのまま（愛 = "It hurts to love"） | 確定 | `src/i18n/names.ts` THEME_TITLES_EN（サイト正本）/ en hub の選択肢・ai-menu 見出しと一致 | ja の title が業タイトルそのもの（好きで苦しい）なので、脚本側で別訳を作らない。ティータイムの title = TEA_TIME_EN question と同型 |
+| free 脚本の場面見出し | `{テーマ語の英訳} / Resident: {name} (Ability: {ability})`（例: `Love / Resident: Aristo (Ability: Observation)`） | 暫定 | おはこ見出しの先例（`Classification / Resident: Aristo (Ability: Observation)`）＋ names.ts RESIDENT_NAMES_EN の name/ability 正本。愛 = Love は en hub ai-menu 独白 "how they see love" と一致 | テーマ語は業タイトル文ではなく ja 見出しの短いテーマ名（愛）の訳。住人名・能力名は正本どおり |
+| 同じ問いを、別の住人に訊く（選択肢） | Ask another resident the same question | 暫定 | free 訳出（Issue #38） | free 全話共通の終端選択肢（`→ {theme}-menu`）。ui.ts freeAfterOtherResidentForTheme = `Ask another resident about "{title}"` に寄せつつ、脚本側はテーマ名を含まない ja 原文どおりの汎用形。もう一方の「別の問いを訊く」= "Ask another question" はおはこ節で既出 |
+| 糸（人と人を結ぶ） | thread | 暫定 | ai__aristo／ai__makiya 訳出 | 両話の核比喩。アリストは結ぶ糸、マキヤは端が相手側にある糸。string/cord と分ける（デカリスの足首の紐は cord） |
+| 役に立つから／心地よいから／その人だから（愛の三分類） | usefulness / pleasure / who that person is | 暫定 | ai__aristo 訳出 | 『ニコマコス倫理学』VIII・IX の友愛三分類（有用・快・善/人柄）を、術語化して解釈を断定せず原文の言い回しのまま |
+| 人柄 | character | 暫定 | ai__aristo 訳出 | 「人柄でつながった糸」= the thread tied by character |
+| もう一人の自分 | another self | 暫定 | ai__aristo 訳出 | 友はもう一人の自分、の含み |
+| 数え上げの誤り | the error of counting up | 暫定 | ai__kantia 訳出 | カンティアの命名。引用符付きで保持 |
+| 在る（性質と対比される存在） | "is" | 暫定 | ai__kantia 訳出 | 「存在は性質（実在的述語）ではない」の文脈。being there は場所・現前への狭窄と Dasein の英訳 being-there の想起を避けるため不採用（レビュー指摘）。動詞形 "is" を軸にし、術語として単独提示する場合は "is"、文中埋め込みの「（その人が）在る」は is there で受ける |
+| 設計図／図面 | a blueprint / a drawing | 暫定 | ai__kantia 訳出 | 初出の設計図は blueprint、以降の図面は drawing と原文の語で書き分け |
+| 美点 | good points | 暫定 | ai__kantia 訳出 | |
+| 明け渡す（自分を相手に） | hand oneself over (to the other person) | 暫定 | ai__hegru 訳出 | 本話の核語。「渡す」も hand over で統一し、surrender の敗北含意を避ける |
+| 人倫 | ethical life | 暫定 | ai__hegru 訳出 | 『法の哲学』Sittlichkeit の標準訳 |
+| 家族における直接的な統一の契機 | the moment of immediate unity in the family | 暫定 | ai__hegru 訳出 | ここは『法の哲学』の人倫論におけるヘーゲル的 Moment そのもののため標準訳 moment。一般語の契機 = occasion（ティータイム PR-2 節）と文脈で分ける（レビュー指摘） |
+| 灯（ろうそくの物理的な灯） | a flame | 暫定 | ai__hegru 訳出 | 直後にろうそく二本と明示される物理的な炎であり、概念としての『灯』の一般名詞使用ではない。a light はランプ・照明にも読めるため a flame とし、物理性を明確にして概念『灯』から遠ざける（レビュー判定: 要判断には当たらない）。概念『灯』は依然未出現で要判断のまま |
+| 一つの全体 | one whole | 暫定 | ai__dekaris 訳出 | 『情念論』の愛の定義の核語。引用符付き |
+| 情念 | passion | 暫定 | ai__dekaris／ai__hue 訳出 | デカルト・ヒューム双方の標準訳。『情念論』= "The Passions of the Soul"（citations.ts）と一致 |
+| 二人三脚 | a three-legged race | 暫定 | ai__dekaris 訳出 | 足首を紐で結ぶ比喩の英語の定型名 |
+| 紐（足首を結ぶ） | a cord | 暫定 | ai__dekaris 訳出 | 糸 = thread と原文の語で書き分け |
+| 火元（喜びの） | the source (of joy) | 暫定 | ai__spino 訳出 | 「火元を外に置く」= place the source outside。『エチカ』III p13s の愛の定義（外部原因の観念を伴う喜び）を術語化せず原文の比喩のまま |
+| 旗竿 | a flagpole | 暫定 | ai__spino 訳出 | 本話の核比喩。旗 = a flag と対 |
+| 悲劇 | tragedy | 暫定 | ai__hue 訳出 | 『悲劇について』= "Of Tragedy"（citations.ts）と一致 |
+| 味わう（苦しさを） | savor (the pain) | 暫定 | ai__hue 訳出 | 本話の結論語 |
+| 席を立つ | leave one's seat | 暫定 | ai__hue 訳出 | 観客の比喩の核。「席は立たなくていい」= you don't have to leave your seat |
+| 義務の絆 | a bond of obligation | 暫定 | ai__makiya 訳出 | 『君主論』17章の愛の絆。絆 = bond とし、糸 = thread と原文の語で書き分け |
+| 束縛 | tying them down | 暫定 | ai__makiya 訳出 | 恐れで縛ることへの名指し。restraint は自制・拘束の両義で弱いため動詞形（レビュー指摘） |
+| 損得勘定 | a reckoning of gain and loss | 暫定 | ai__makiya 訳出 | 会計用語（profit and loss）に寄せない。勘定ぐせ = the habit of keeping accounts（hub 節）と同系 |
+| 手のひらを開く | keep one's palm open | 暫定 | ai__makiya 訳出 | 本話の結論の動作。「掌を開いたまま見送る」も palm で統一 |
+| 情（人の情） | feelings | 暫定 | ai__ou 訳出 | 雲の比喩の対象。情念 = passion と原文の語で書き分け |
+| 著（つ）ける | fix on | 暫定 | ai__ou 訳出 | 情を一つに著けて止める、の含み |
+| 私欲 | selfish desire | 暫定 | ai__ou 訳出 | 良知 = innate knowledge（ティータイム PR-2 節で既出）と対で使う |
+| 一番小さく動け | Move in the smallest way | 暫定 | ai__ou 訳出 | オウの定型。blurb の smallest action と同系 |
+| 観念 | a mere notion | 暫定 | ai__ou 訳出 | 「観念で終わらせるな」。idea は台詞にイデアを出さない運用と紛らわしいため避ける（レビュー指摘） |
