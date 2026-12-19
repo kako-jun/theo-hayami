@@ -553,7 +553,7 @@
 | 立ち上がる（感情が） | rise up (inside you) | 暫定 | douchou__spino 訳出 | spino の核表現、反復も同形 |
 | 一拍おく | pause for one beat | 暫定 | douchou__spino 訳出 | spino 結論の動作、2回同形 |
 | つられる | be drawn in | 暫定 | douchou__spino 訳出 | あくびの catch とは文脈で分けた |
-| 黙約 | convention | 暫定 | douchou__hue 訳出 | ヒューム標準訳。「約束じゃない、黙ってる約束」= "It is not a promise; it is a promise in silence" |
+| 黙約 | convention | 暫定 | douchou__hue 訳出 | ヒューム標準訳。「約束じゃない、黙ってる約束」= "It's not a promise; it's a promise in silence" |
 | 踏んだ跡／跡を踏む／道を固める | footprints／step in the footprints／firm up the road | 暫定 | douchou__hue 訳出 | hue の核比喩一式 |
 | 孤独の反対側 | the opposite side of loneliness | 暫定 | douchou__hue 訳出 | hue 結論句 |
 | 日和見 | waiting to see which way the wind blows | 暫定 | douchou__makiya 訳出 | 後段の風向きの比喩と連動。名詞・動詞句とも同句で統一（過去の文脈では which way the wind blew と時制変形） |
