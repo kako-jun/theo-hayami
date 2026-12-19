@@ -17,7 +17,7 @@ Hey, Theo. For a while now you've been hugging your arms, keeping everyone from 
 My family once treated something important I told them lightly, and it hurt me. Since then, when someone comes close, my fingertips go cold with a chill, and I close the door of my heart. Once I decide, "that person can't be trusted," I can never open it again. I'm scared to trust people.
 
 **Hegru** (hegru/explain, 右):
-A fine subject! …Listen, Theo. You just said this: "That person can't be trusted." --Yes, I understand well. You pasted that one phrase on, snug and tight. Onto the subject "that person," the label "can't be trusted," with glue. Ordinarily, that is how we judge people. This = this, and we paste on a label and let it harden fast.
+A fine subject! …Listen, Theo. You just said this: "That person can't be trusted." --Yes, I understand well. You pasted that one phrase on, snug and tight. Onto the subject "that person," the label "can't be trusted," with glue. Ordinarily, that is how we judge people. This = such-and-such, and we paste on a label and let it harden fast.
 
 **Theo** (theo/firm, 左):
 But it's true. That person betrayed me. That's a fact that won't move anymore, isn't it? What's wrong with pasting on a label…?

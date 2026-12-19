@@ -24,7 +24,7 @@ How far…? Everything. The words of the kids in my class, the things reflected 
 
 [テロップ: "Meditations on First Philosophy", Meditation I, 種別=しおり]
 **Dekaris** (dekaris/observe, 右):
-Naive. That's not the bottom yet. Is it true? The floor your hand is touching might be a dream. The mirror that reflects you might be a lie someone rigged up. --I'll say more. If some ill-natured one were manipulating even the inside of your head, deceiving you from one to ten without pause, what then?
+Naive. That's not the bottom yet. Is it true? The floor your hand is touching might be a dream. The mirror that reflects you might be a lie someone rigged up. --I'll say more. If some ill-natured one were manipulating even the inside of your head, deceiving you in everything, without pause, what then?
 
 **Theo** (theo/sad, 左):
 …That can't be. Then where to put my feet, even that… When I think about it, it's as if the place I'm standing on keeps melting away, and I'm scared.

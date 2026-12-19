@@ -37,7 +37,7 @@ Whether they were that sort, you simply failed to see through them. Do not mista
 …My footing. I had never even thought about whom to place it on. Every hand held out to me, I was gripping with the same weight.
 
 **Makiya** (makiya/explain, 右):
-That is the crux. Remember -- there is no need to trust everyone. Hired soldiers are moved by money, and betray for money. The point is whom you entrust your state to. The one person to whom you entrust your foundation, pick that person out with your own eyes, not as something borrowed. The rest, you do not need to put on the shelf of trust or not trust. See through them as people moved by money, and deal with them at that distance, and that suffices.
+That is the crux. Remember -- there is no need to trust everyone. Hired soldiers are moved by money, and betray for money. The point is whom you entrust your state to. The one person to whom you entrust your foundation, pick that person out with your own eyes, not as something borrowed. The rest, you do not need to put on the shelf of trusting or not trusting. See through them as people moved by money, and deal with them at that distance, and that suffices.
 
 **Theo** (theo/soften, 左):
 …Pick out. Not shrinking back doubting every hand, but choosing for myself just one hand, the one to entrust my foundation to. …Somehow, in my palm, which felt gritty, I feel as if a place to set it has been decided. Just a little, it is warm.

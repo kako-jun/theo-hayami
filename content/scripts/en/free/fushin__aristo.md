@@ -30,7 +30,7 @@ It looks very much alike. That is exactly why it is troublesome. It looks like t
 …No, I don't think so. With just one, it might be chance. Unless you look at many more, you can't tell if it's really so.
 
 **Aristo** (aristo/firm, 右):
-Exactly. A field guide that writes "the whole species is like this" without enough specimens is an assumption in the shape of a field guide. With only the specimens of two or three betrayals, you closed the huge shelf called "people" into a single volume. Nine-tenths of the shelf is still blank rows you have not observed, and yet you closed the cover and locked it. --That is not observation. It is observation stopped partway.
+Exactly. A field guide that writes "the whole species is like this" without enough specimens is an assumption in the shape of a field guide. With only the specimens of two or three betrayals, you closed the huge shelf called "people" into a single volume. The rows you have not observed -- nine-tenths of the shelf -- are still blank, and yet you closed the cover and locked it. --That is not observation. It is observation stopped partway.
 
 **Theo** (theo/think, 左):
 Nine-tenths of the shelf, still blank… I thought it was all filled in. With the few people who betrayed me, I felt as if I had seen all of humanity.

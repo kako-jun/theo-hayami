@@ -737,8 +737,8 @@
 | 満ち足りた、欠けの無いもの | something truly fulfilled, with nothing lacking | 暫定 | fushin__dekaris 訳出。神と名指しせず原文の描写のまま |
 | 支点／手繰り戻す | fulcrum／haul back | 暫定 | fushin__dekaris 訳出。昔の男はアルキメデスと名指ししない |
 | 組み直す | rebuild | 暫定 | fushin__dekaris 訳出。結論句 |
-| 信じ込む | trust everything whole | 暫定 | fushin__aristo 訳出（Vincia 結び）。「丸ごと委ねる」= entrusting yourself to it whole と響きを揃えた |
-| 善意 | goodwill | 暫定 | fushin__spino 訳出。ai の mutual goodwill 既出と同系。結論語（信頼は善意ではない） |
+| 信じ込む | trust everything whole | 暫定 | fushin__dekaris 訳出（Vincia 結び）。「丸ごと委ねる」= entrusting yourself to it whole と響きを揃えた |
+| 善意 | goodwill | 暫定 | fushin__spino 訳出。ティータイム sage-time の mutual goodwill と同系。結論語（信頼は善意ではない） |
 | 賭ける／賭け | bet／a bet | 暫定 | fushin__spino／fushin__hue／fushin__ou 訳出。既出「賭けろ = place your bet」「一番損な賭け」と同系 |
 | 占い | fortune-telling | 暫定 | fushin__spino 訳出。divination と術語化しない |
 | 背中合わせ／背を預け合う | back to back／leave one's backs with each other | 暫定 | fushin__spino 訳出。核比喩一式 |
@@ -768,4 +768,5 @@
 | 一念 | a single thought | 暫定 | fushin__ou 訳出。「敵だ、という一念」。念 = thoughts（既出 aseri__ou）と同系 |
 | 芽のうちに止める | stop it while it is still a bud | 暫定 | fushin__ou 訳出 |
 | 歩み寄る／挨拶を返す | take a step toward／return the greeting | 暫定 | fushin__ou 訳出。結論動作。挨拶を返すはヴィンチア結びでも同形 |
+| 先輩 | a senior colleague | 暫定 | fushin__kantia 訳出。ai__dekaris 既出形 "a senior colleague at work" に一致させる。裸の a senior は高齢者・上級生に寄るため不採用 |
 | 同名の編著（テロップの記述的項目） | 『同名の編著（どうめいのへんちょ）』（中巻に関連書簡） (Japanese) | 暫定 | fushin__ou 訳出。著作名でない記述的項目で citations.ts WORKS_EN に無く、citationEn のフォールバック（日本語表記＋ `(Japanese)`）と §4「訳せない章節は日本語表記＋ `(Japanese)`」に従った |
