@@ -770,3 +770,44 @@
 | 歩み寄る／挨拶を返す | take a step toward／return the greeting | 暫定 | fushin__ou 訳出。結論動作。挨拶を返すはヴィンチア結びでも同形 |
 | 先輩 | a senior colleague | 暫定 | fushin__kantia 訳出。ai__dekaris 既出形 "a senior colleague at work" に一致させる。裸の a senior は高齢者・上級生に寄るため不採用 |
 | 同名の編著（テロップの記述的項目） | 『同名の編著（どうめいのへんちょ）』（中巻に関連書簡） (Japanese) | 暫定 | fushin__ou 訳出。著作名でない記述的項目で citations.ts WORKS_EN に無く、citationEn のフォールバック（日本語表記＋ `(Japanese)`）と §4「訳せない章節は日本語表記＋ `(Japanese)`」に従った |
+
+### free/ 第8バッチ・幻想（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 幻想（主題語） | Illusion（見出し） | 暫定 | free 訳出（Issue #38）。見出し Illusion。en hub gensou-menu 独白 "reality from illusion" と一致。title は "I can't tell what's real"（THEME_TITLES_EN） |
+| 想像（ファンタシア） | imagination (phantasia)（初出のみ術語併記、以降は imagination） | 暫定 | gensou__aristo 訳出。想像 = imagination（fuan__spino 既出）に、原文が術語ファンタシアを明示するため初出のみ併記 |
+| 像 | image | 暫定 | gensou__aristo 訳出。本話の核語。現れ = appearance（既出）と原文の語で書き分け |
+| 感覚 | sensation | 暫定 | gensou__aristo 訳出。アリストテレス文脈の標準語 |
+| 判断（アリスト） | judgment | 暫定 | gensou__aristo 訳出。像と対置される働き。判断力 = judgment（既出）と同語 |
+| 幻と現 | illusion and reality | 暫定 | gensou__aristo 訳出。「現」は現実の略として reality で受ける（gensou__ou の「何が現で、何が幻か」も同形） |
+| 枠（カンティア） | frame | 暫定 | gensou__kantia 訳出。本話の核比喩。形式 = form と書き分け |
+| 認識の共通の形式 | a common form of cognition | 暫定 | gensou__kantia 訳出。認識 = cognition（能力名の確定訳と同系）。recognition（承認のヘーゲル訳）と混線させない |
+| 経験的実在論 | empirical realism | 暫定 | gensou__kantia 訳出。カント標準訳 |
+| 観念論 | idealism | 暫定 | gensou__kantia 訳出。同上 |
+| 妄想 | delusion | 暫定 | gensou__kantia 訳出。現象ではないものとして否定される文脈。illusion（幻）と書き分け |
+| 公共の現実 | a public reality | 暫定 | gensou__kantia 訳出。「君一人の夢」との対置を保つため public を明示 |
+| 共通の広場 | a common square | 暫定 | gensou__kantia 訳出。結びの比喩。plaza より素朴な語感で、末尾「足元が硬くなった」の地面の語感と響き合わせた |
+| 裂け目／亀裂 | rift | 暫定 | gensou__hegru 訳出。原文が両語を同一対象に使うため統一 |
+| 媒介される | are mediated | 暫定 | gensou__hegru 訳出。ヘーゲル文脈の標準語 |
+| 契機（ヘグルの Moment） | moments | 暫定 | gensou__hegru 訳出。「知る働きと対象が同じ運動の契機」は技術的 Moment のため moment（ai__hegru 先例）。一般語の契機 = occasion（ティータイム PR-2 節）と文脈で分ける |
+| 灯り（spino の光の比喩） | light | 暫定 | gensou__spino 訳出。光が自身と闇を照らす比喩の物理的用法で、概念としての『灯』の一般名詞使用ではない（要判断には当たらない。第1バッチ ai__hegru の炎の先例と同型） |
+| うつつ | waking life | 暫定 | gensou__spino 訳出。夢との対語 |
+| 太鼓判を押す | give it their seal of approval | 暫定 | gensou__spino 訳出。証明者の連鎖の文脈。不特定の第三者は their で受ける |
+| 切れ切れの寄せ集め（の思い） | (a thought) pieced together in fragments | 暫定 | gensou__spino 訳出。第一種の認識の描写を術語化して解釈を固定しない |
+| 明るく見通す／見通された思い | see through brightly／a thought seen through brightly | 暫定 | gensou__spino 訳出。直後の光の比喩と bright の語鎖を保つため |
+| 全体は、その一部分より大きい | "The whole is greater than its part." | 暫定 | gensou__spino 訳出。『エチカ』の共通概念の標準的な英訳形 |
+| 靄（もや） | haze | 暫定 | gensou__hue 訳出。一塊 = one big lump と対にした |
+| 一塊 | one big lump | 暫定 | gensou__hue 訳出。一つの塊 = one lump（おはこ既出）と同系 |
+| 二股のフォーク／また | two-pronged fork／prong | 暫定 | gensou__hue 訳出。Hume's fork の標準形。「刺す」も stick で統一 |
+| 炎にくべろ | throw into the flames | 暫定 | gensou__hue 訳出。Hume の名文句の直引用にせず、ヒュー自身の砕けた言い換えとして |
+| 歯切れの悪い（声） | (a voice that) lacks crispness | 暫定 | gensou__makiya 訳出。ヴィンチアの評 |
+| 建前 | facade | 暫定 | gensou__makiya 訳出。きれいごと = fine-sounding words（既出）とは原文の語が違うため分けた |
+| 財布のひも／懐の勘定 | the strings of a purse／the reckoning in that person's purse | 暫定 | gensou__makiya 訳出。実利の声。勘定を会計用語として断定しない |
+| （道徳が）寝返る | change sides | 暫定 | gensou__makiya 訳出。Mandragola の話の核 |
+| 推して知るべし | you can guess the rest | 暫定 | gensou__makiya 訳出。断定を強めず含みを残す形 |
+| 玉（オウの比喩） | jewel | 暫定 | gensou__ou 訳出。ball／jade は材質や形状を足すため避け、艶・映す性質だけを運ぶ中立な語 |
+| 艶 | luster | 暫定 | gensou__ou 訳出。玉の比喩の核語 |
+| 曇り | clouding | 暫定 | gensou__ou 訳出。名詞形で統一 |
+| 覆いを取る | take away the covering | 暫定 | gensou__ou 訳出。「作るのではなく取るだけ」の対句を保つ |
+| 私欲の塵 | the dust of selfish desire | 暫定 | gensou__ou 訳出。塵 = dust（既出）と同系 |
