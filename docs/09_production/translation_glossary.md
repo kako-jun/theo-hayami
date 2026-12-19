@@ -137,3 +137,17 @@
 | イデア（英語での台詞内運用） | （act1-01 に出現せず・未使用） | 要判断 | §1 イデア行 / PREP §6-2 | 日本語では台詞に出さない（確定）。英語でも "idea" を素朴に出さないか、別の運用にするかは未判断。初出バッチで決める |
 | どうしても、思い出せない | try as I might, I can't recall | 暫定 | act1-01 訳出 | 旧: "no matter what"（PR #11 レビューで置換。譲歩に寄るため不採用）。「どう試しても」の含み |
 | ボクは、まだ、ここにいる | I am still…… here. | 暫定 | act1-01 訳出 | 旧: "present"（PR #11 レビューで置換）。「ここに」の位置の含みを残す |
+
+### act1-02〜act1-04（Issue #15）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 思い出す（アナムネーシスの主題） | remembering / remember | 暫定 | act1-02 訳出（Issue #15） | 語としての「想起」は原文に無く、用語判断を伴わない平易な動詞で。§1 の「想起」行（要判断）には触れていない |
+| 札（名前の比喩） | a label | 暫定 | act1-02 訳出（Issue #15） | 「札がずれている」は "the label sits crooked"。中身の真贋と切り分ける比喩として保つ |
+| 棚の札 | shelf tags | 暫定 | act1-03 訳出（Issue #15） | 物理的な棚札は tags、比喩の札は label と文脈で分ける |
+| 名簿 | the roster | 暫定 | act1-03 訳出（Issue #15） | act2-04 でも同語で統一 |
+| 空席 | an empty seat | 暫定 | act1-03 訳出（Issue #15） | act2-02 の題は names.ts で "The Empty Seat" 確定 |
+| 幻の十一人目 | a phantom eleventh person | 暫定 | act1-03 訳出（Issue #15） | 性別・実在が不明の存在のため、代名詞は they で受けて性別を決めない |
+| 返却口 | the return desk | 暫定 | act1-04 訳出（Issue #15） | 題は names.ts で "The Light at the Return Desk" 確定。本文も同語で統一 |
+| 名札 | a nameplate | 暫定 | act1-04 訳出（Issue #15） | act2-02 でも同語で統一 |
+| しおり（本に挟まった物理的な栞） | a bookmark | 暫定 | act1-04 訳出（Issue #15） | しおりテロップ（出典表示の仕組み）とは別に、作中の物理的な栞として |
