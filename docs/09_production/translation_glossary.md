@@ -171,4 +171,4 @@
 | 対立 | opposition | 暫定 | act3-01 訳出（Issue #15） | ヘグルの残像の台詞。弁証の標準語として |
 | 境界 | a boundary | 暫定 | act3-01 訳出（Issue #15） | カンティアの境界。「壁じゃなく縁」の縁は the rim |
 | 規則 | a rule | 暫定 | act3-01 訳出（Issue #15） | 題 "The Rule of Vanishing"（names.ts）と一致させる |
-| 有論（『大論理学』の部表記） | The Doctrine of Being | 暫定 | act3-01 しおりテロップ訳出（Issue #15） | Science of Logic 第一巻の標準英題。テロップは §5 の確定ルールどおり標準英題＋部表記で手で反映した（『純粋理性批判』= "Critique of Pure Reason" も同様） |
+| 有論（『大論理学』の部表記） | Doctrine of Being | 暫定 | act3-01 しおりテロップ訳出（Issue #15） | `src/i18n/citations.ts` の SECTION_EXACT「（有論）→ (Doctrine of Being)」に一致させる（学術訳の "The Doctrine of Being" ではなくサイト正本に従う）。テロップは §5 の確定ルールどおり標準英題＋部表記で手で反映した（『純粋理性批判』= "Critique of Pure Reason" も同様） |
