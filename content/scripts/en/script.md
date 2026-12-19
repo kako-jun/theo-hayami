@@ -5,7 +5,7 @@ aspect_ratio: "9:16"
 dialog_style: "novel"
 font_family: "Hina Mincho, serif"
 font_size: 26
-protagonist: "セオ"
+protagonist: "Theo"
 character_y_ratio: 1.10
 character_fade_ms: 700
 event_image_fade_ms: 700
@@ -21,7 +21,7 @@ telop_reserve: true
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/think, 左):
+**Theo** (theo/think, 左):
 The Shadow Library. Lined up on the shelves here are questions people keep carrying, even across time -- I'm afraid of disappearing, I envy other people, I keep acting based on what I stand to gain or lose…… Every one of them is in me, too. Which door is open now, I wonder?
 
 [選択]
@@ -69,7 +69,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "I envy other people" -- this prickling in my chest, who should I ask about it? Depending on the resident, the answer is sure to be entirely different.
 
 [選択]
@@ -87,7 +87,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/angry, 左):
+**Theo** (theo/angry, 左):
 "I'm at the mercy of my emotions" -- this fire in my chest, who should I ask about it? Depending on the resident, how they calm it, and how they face it, are entirely different.
 
 [選択]
@@ -105,7 +105,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/sad, 左):
+**Theo** (theo/sad, 左):
 "I'm afraid of disappearing" -- this unsteadiness under my feet, who should I ask about it? Depending on the resident, how they see death is entirely different.
 
 [選択]
@@ -122,7 +122,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/think, 左):
+**Theo** (theo/think, 左):
 "I keep acting based on what I stand to gain or lose" -- this habit of keeping accounts, who should I ask about it? Depending on the resident, how they tie gain and loss to what is right is entirely different.
 
 [選択]
@@ -139,7 +139,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/firm, 左):
+**Theo** (theo/firm, 左):
 "I want to win the argument" -- this desire to win, who should I ask about it? Depending on the resident, how they separate winning from being right is entirely different.
 
 [選択]
@@ -157,7 +157,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "I don't know my true self" -- this feeling of not being able to get hold of it, who should I ask about it? Depending on the resident, how they separate the real from the false is entirely different.
 
 [選択]
@@ -174,7 +174,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/think, 左):
+**Theo** (theo/think, 左):
 "I can't choose between the two" -- this feeling of being caught between two sides, who should I ask about it? Depending on the resident, how they untie a contradiction is entirely different.
 
 [選択]
@@ -191,7 +191,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/sad, 左):
+**Theo** (theo/sad, 左):
 "I know what I should do, but I can't bring myself to do it" -- this heaviness in my feet, who should I ask about it? Depending on the resident, how they bridge knowing and acting is entirely different.
 
 [選択]
@@ -208,7 +208,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "I don't want to grow old" -- this fear of changing, who should I ask about it? Depending on the resident, how they see aging is entirely different.
 
 [選択]
@@ -226,7 +226,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/firm, 左):
+**Theo** (theo/firm, 左):
 "I keep looking down on people" -- this habit of mine, of placing the other person a step below, who should I ask about it? Depending on the resident, what they see is entirely different.
 
 [選択]
@@ -244,7 +244,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/think, 左):
+**Theo** (theo/think, 左):
 "I want things my way" -- this feeling of wanting to move people and things with my own hands, who should I ask about it? Depending on the resident, how they see moving things is entirely different.
 
 [選択]
@@ -262,7 +262,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/sad, 左):
+**Theo** (theo/sad, 左):
 "I can't let go" -- this feeling of a hand, clenched around something, that I just cannot open, who should I ask about it? Depending on the resident, how they see letting go is entirely different.
 
 [選択]
@@ -280,7 +280,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "I want to quit but can't" -- this repetition, where I know better and yet my hand moves anyway, who should I ask about it? Depending on the resident, how they see cutting it off is entirely different.
 
 [選択]
@@ -298,7 +298,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/think, 左):
+**Theo** (theo/think, 左):
 "I keep putting things off" -- this feeling of knowing what I should do and yet not being able to get myself moving, who should I ask about it? Depending on the resident, how they see getting oneself moving is entirely different.
 
 [選択]
@@ -316,7 +316,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "I want others to think well of me" -- this feeling of wanting to look good in the eyes of others, who should I ask about it? Depending on the resident, what they take its true nature to be is entirely different.
 
 [選択]
@@ -334,7 +334,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/sad, 左):
+**Theo** (theo/sad, 左):
 "I'm lonely on my own" -- this unease, this feeling that I am not connected to anyone, who should I ask about it? Depending on the resident, how they see loneliness is entirely different.
 
 [選択]
@@ -352,7 +352,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "It hurts to love" -- this feeling, where I love and yet my chest aches, who should I ask about it? Depending on the resident, how they see love is entirely different.
 
 [選択]
@@ -370,7 +370,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/think, 左):
+**Theo** (theo/think, 左):
 "I can't trust people" -- this heart of mine, that pulls back for fear of being hurt if I trust, who should I ask about it? Depending on the resident, how they see trust is entirely different.
 
 [選択]
@@ -388,7 +388,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/angry, 左):
+**Theo** (theo/angry, 左):
 "I just can't forgive" -- this resentment, hardened in my chest and impossible to untie, who should I ask about it? Depending on the resident, how they see forgiveness is entirely different.
 
 [選択]
@@ -406,7 +406,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "I keep going along with others" -- this feeling, where my own voice disappears and I become the same as everyone else, who should I ask about it? Depending on the resident, how they see going along with others is entirely different.
 
 [選択]
@@ -424,7 +424,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/notice, 左):
+**Theo** (theo/notice, 左):
 "I can't help getting my hopes up" -- this heart of mine, that swells up on its own and sinks when the hope comes to nothing, who should I ask about it? Depending on the resident, how they see expectation is entirely different.
 
 [選択]
@@ -442,7 +442,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/angry, 左):
+**Theo** (theo/angry, 左):
 "I want revenge" -- this chest of mine, aching to give back to the other person what was done to me, who should I ask about it? Depending on the resident, how they see revenge is entirely different.
 
 [選択]
@@ -460,7 +460,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/sad, 左):
+**Theo** (theo/sad, 左):
 "I'm anxious about what's ahead" -- this restless chest, unsettled by things ahead that have not even come yet, who should I ask about it? Depending on the resident, how they see anxiety is entirely different.
 
 [選択]
@@ -478,7 +478,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "If only I had done it differently" -- this feeling of regretting now a choice that is already past, who should I ask about it? Depending on the resident, how they see regret is entirely different.
 
 [選択]
@@ -496,7 +496,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/think, 左):
+**Theo** (theo/think, 左):
 "Everything is boring" -- this emptiness, where whatever I look at feels faded, who should I ask about it? Depending on the resident, how they see boredom is entirely different.
 
 [選択]
@@ -514,7 +514,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/sad, 左):
+**Theo** (theo/sad, 左):
 "I can't recover from a loss" -- this pain, where the hole left by losing something precious will not close, who should I ask about it? Depending on the resident, how they see loss is entirely different.
 
 [選択]
@@ -532,7 +532,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "I blame myself" -- this habit of punishing myself every time I remember a mistake, who should I ask about it? Depending on the resident, how they see guilt is entirely different.
 
 [選択]
@@ -550,7 +550,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/sad, 左):
+**Theo** (theo/sad, 左):
 "I feel left behind" -- this impatience, where everyone around me is moving ahead and only I am falling behind, who should I ask about it? Depending on the resident, how they see impatience is entirely different.
 
 [選択]
@@ -568,7 +568,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/think, 左):
+**Theo** (theo/think, 左):
 "What am I living for?" -- this feeling, hollow in my chest because I do not know what living means, who should I ask about it? Depending on the resident, how they see meaning is entirely different.
 
 [選択]
@@ -586,7 +586,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/notice, 左):
+**Theo** (theo/notice, 左):
 "I can't tell if I'm choosing freely" -- Am I really choosing by my own will, or am I just being carried along? This unsteady feeling under my feet, who should I ask about it? Depending on the resident, how they see freedom is entirely different.
 
 [選択]
@@ -604,7 +604,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/soften, 左):
+**Theo** (theo/soften, 左):
 "What is happiness?" -- Just when I think I have grasped it, it spills through my fingers. This feeling of not knowing what happiness really is, who should I ask about it? Depending on the resident, how they see happiness is entirely different.
 
 [選択]
@@ -622,7 +622,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/sad, 左):
+**Theo** (theo/sad, 左):
 "I'm trapped in time gone by" -- The past, which should be beyond returning to, still pulls my chest back even now. This weight of time gone by, who should I ask about it? Depending on the resident, how they see time is entirely different.
 
 [選択]
@@ -640,7 +640,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "I want to change but can't" -- this standing in place, where I decide and yet I am back where I started within three days, who should I ask about it? Depending on the resident, how they see what it means to change is entirely different.
 
 [選択]
@@ -658,7 +658,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/think, 左):
+**Theo** (theo/think, 左):
 "I can't tell what's real" -- this feeling, where the boundary between dream and waking, between the real and the false, blurs, who should I ask about it? Depending on the resident, how they separate reality from illusion is entirely different.
 
 [選択]
@@ -675,7 +675,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/notice, 左):
+**Theo** (theo/notice, 左):
 "I don't know what is right" -- this feeling, where I look it up and it still differs from situation to situation, and my footing wobbles, who should I ask about it? Depending on the resident, how they see what is right is entirely different.
 
 [選択]
@@ -693,7 +693,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/think, 左):
+**Theo** (theo/think, 左):
 "I dither and can't decide" -- this standing in place, freezing in front of two choices every time I try to choose, who should I ask about it? Depending on the resident, how they untie indecision is entirely different.
 
 [選択]
@@ -711,7 +711,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/notice, 左):
+**Theo** (theo/notice, 左):
 "I can't question the obvious" -- this feeling, where I do not even know if I may doubt what everyone says is "just how things are", who should I ask about it? Depending on the resident, how they break down the obvious is entirely different.
 
 [選択]
@@ -728,7 +728,7 @@ The Shadow Library. Lined up on the shelves here are questions people keep carry
 
 [背景: shadow-library/grand-reading-room-v.webp]
 
-**セオ** (theo/akarame, 左):
+**Theo** (theo/akarame, 左):
 "I keep pigeonholing people" -- this habit of putting someone into a box as "this kind of person" at a single glance, who should I ask about it? Depending on the resident, the true nature of pigeonholing is entirely different.
 
 [選択]
