@@ -24,7 +24,7 @@ My heart is being dragged ahead… But thinking about what lies ahead in advance
 
 [テロップ: "Mencius", 種別=しおり]
 **Ou** (ou/observe, 右):
-Mencius told of a man like this. A man who had planted seedlings wanted them to grow quickly, and could not bear the waiting. However much he looked at them each day, they never seemed to grow at all. Impatient, the man pulled up every seedling in the field by hand, one by one, and made them taller. "I have stretched them quite a bit today," he said. --The next morning, he went to look, and the seedlings had all withered.
+Mencius told of a man like this. A man who had planted seedlings wanted them to grow quickly, so badly he could not stand it. However much he looked at them each day, they never seemed to grow at all. Impatient, the man pulled up every seedling in the field by hand, one by one, and made them taller. "I have stretched them quite a bit today," he said. --The next morning, he went to look, and the seedlings had all withered.
 
 **Theo** (theo/notice, 左):
 Pulled them up… and they withered. He tried to make them grow faster, and it went the opposite way. …Ah. Am I doing the same thing? What lies ahead has not grown yet, and I am dragging it out by force, now, trying to check it…
@@ -48,7 +48,7 @@ To know and not act is not to know. So do this. Today, when your heart starts to
 …Yes. When it starts to run ahead, pull it back to what is at hand, now. That is all. Somehow, the ground that had grown thin feels as if it has grown firm again, just a little. Not tomorrow -- I will try watering today's one seedling.
 
 **Vincia** (vincia/soften, 右):
-Hm. Pulling up seedlings, telling them to ripen quickly, and withering them ourselves -- we have spent a long time taking tomorrow, which does not exist yet, ahead of time, and making today grow thin. Not pulling them up; watering today's one seedling. That order of things, I rather like.
+Hm. Pulling up seedlings, telling them to ripen quickly, and withering them ourselves -- we have spent a long time taking tomorrow, which does not exist yet, ahead of time, and making today grow thin. Not pulling them up; watering today's one seedling. That order, I rather like.
 
 [選択]
 - Ask another resident the same question → fuan-menu

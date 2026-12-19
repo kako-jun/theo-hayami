@@ -30,7 +30,7 @@ A face, in the darkness… In a place where there is nothing, all on its own…
 
 [テロップ: "The Natural History of Religion", 種別=しおり]
 **Hue** (hue/firm, 右):
-That's right. And here is the main point. People long ago did exactly the same thing. Thunder rolls, nobody knows why, it is frightening. People collapse from illness -- why? Frightening. There was darkness all around them whose cause they could not see. And people drew a face in it. Some angry being, someone coming to punish them -- in other words, a god. A god, you see, is the biggest face ever drawn in the darkness.
+That's right. And here is the main point. People long ago did exactly the same thing. Thunder rolls, nobody knows why, it is frightening. People collapse from illness -- why? Frightening. There was darkness all around them whose cause they could not see. And people drew a face in it. Some angry being, someone coming to punish them -- in other words, a god. A god, you see, is the biggest face drawn in the darkness.
 
 **Theo** (theo/surprised, 左):
 A god is… a face drawn in the darkness…? Not a story made up to make it easy to understand -- the fear came first…?
@@ -42,7 +42,7 @@ In many cases, fear or ignorance comes first. Reasoning tidies up the shape afte
 …The same place. It is not that I am anxious because I am weak; it is the same habit of mind that drew gods…
 
 **Vincia** (vincia/soften, 右):
-Heh. Turning "being a worrier" into "the same working of the mind that invented gods for humankind" -- hm. Swapping Theo's guilt, before anyone notices, for a grand natural history of humankind, and making it lighter that way. Your usual brazen sleight of hand.
+Heh. Turning "being a worrier" into "the same working of the mind by which humankind invented gods" -- hm. Swapping Theo's guilt, before anyone notices, for a grand natural history of humankind, and making it lighter that way. Your usual brazen sleight of hand.
 
 **Hue** (hue/soften, 右):
 Right? So it is not that something is wrong with you. The human mind is just made that way to begin with. It cannot leave darkness as darkness, and ends up drawing a face -- that is not a defect; it is a habit of all humankind. Just remember one thing, though. That face you drew in the darkness is not the darkness itself. It is not that the future is bad; it is a single picture your mind drew ahead of time. In the end, the fact that you can see a frightening face -- isn't that proof you truly care about what lies ahead?

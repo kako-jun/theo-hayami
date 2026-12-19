@@ -17,7 +17,7 @@ You've come again, Theo. A continuation of what we talked about before, perhaps?
 Not exactly a continuation… I've been thinking about a friend things have been awkward with lately. Wondering what will become of it from here. Nothing has happened yet, and still, in my head, the worst picture is already floating there, vivid. The more I think, the colder my palms go, and the area around my chest draws in tight.
 
 **Kantia** (kantia/firm, 右):
-Wait. First, let us fix our terms. Confusion is the mother of error. --That "worst picture" you say you see. I want to ask where it is drawn. Strictly speaking, what we can experience is always what is given from "now, here." The "what's ahead" you are trying to peer into has not yet been experienced. There, reason has gone ahead and placed an anticipatory image.
+Wait. First, let us fix our terms. Confusion is the mother of error. --That "worst picture" you say you see. I want to ask where it is drawn. Strictly speaking, what we can experience is always what is given here and now. The "what's ahead" you are trying to peer into has not yet been experienced. There, reason has gone ahead and placed an anticipatory image.
 
 **Theo** (theo/think, 左):
 Beyond the horizon…? But of course we think about what's ahead. Everyone worries about tomorrow, don't they?
@@ -30,7 +30,7 @@ I am not telling you not to worry. But let us look at it as an image. --Picture 
 
 [テロップ: "Critique of Pure Reason", 種別=しおり]
 **Kantia** (kantia/observe, 右):
-That is how I see it. Because you try to force a look into where you cannot see, reason fills that blank with an image. This is not weakness on your part. Left to itself, reason always does this. It draws the unreachable ahead as if it had already been reached -- an unavoidable, natural working. So there is no point in blaming you. And -- try to erase it, and it will not disappear. Walk closer, and the mirage flees one step further ahead.
+That is how I see it. Because you try to force a look into where you cannot see, reason fills that blank with an image. This is not weakness on your part. Left to itself, reason always does this. It draws the unreachable ahead as if it had already been reached -- an unavoidable, natural operation. So there is no point in blaming you. And -- try to erase it, and it will not disappear. Walk closer, and the mirage flees one step further ahead.
 
 **Theo** (theo/sad, 左):
 …It won't disappear? Then I have no choice but to keep looking at this wavering, frightening picture, forever…?

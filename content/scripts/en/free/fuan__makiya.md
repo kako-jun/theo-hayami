@@ -30,7 +30,7 @@ The price… In exchange for being protected, I hand over something of mine?
 
 [テロップ: "Discourses on Livy", 種別=しおり]
 **Makiya** (makiya/observe, 右):
-That's right. Picture a roof that keeps off the rain. Anxious about what lies ahead, you shut yourself in under a sturdy roof. No rain touches you, no wind; safe enough, certainly. But in return, you cannot take one step outside. In exchange for safety, you have entrusted your freedom to move on your own feet, whole, to the roof.
+That's right. Picture a roof that keeps off the rain. Anxious about what lies ahead, you shut yourself in under a sturdy roof. No rain touches you, no wind; safe, certainly. But in return, you cannot take one step outside. In exchange for safety, you have entrusted your freedom to move on your own feet, whole, to the roof.
 
 **Theo** (theo/think, 左):
 Under a roof… I do not get wet, and I am not cold. But what is outside the door, I would go on not knowing, forever.
@@ -49,7 +49,7 @@ Then… there is nowhere I can feel completely at ease? That makes my feet turn 
 
 [テロップ: "The Prince", Ch. 21, 種別=しおり]
 **Makiya** (makiya/firm, 右):
-Steady. If there is no safe road, there is one thing to do. Choose which road is somewhat better, the side where the pain is lighter, and place your bet on your own feet. Do not wait for complete safety; compare the less harmful sides and go. That is the only way to avoid being kept under a roof. A life with anxiety brought down to zero is the same as a life of being kept by someone. There is no completely safe road. Then open the door prepared to get wet, and at least your feet are still free.
+Steady. If there is no safe road, there is one thing to do. Choose which road is somewhat better, the side where the pain is lighter, and place your bet on your own feet. Do not wait for complete safety; compare the less harmful sides and go. That is the only way to avoid being kept under a roof. A life with anxiety brought down to zero is the same as a life of being kept by someone. There is no completely safe road. Then open the door prepared to get wet, and your feet are still free.
 
 **Theo** (theo/soften, 左):
 Open the door prepared to get wet… Not erasing all the anxiety, but stepping out myself toward the somewhat better side. Somehow, in the soles of my feet, which felt unsteady, the firmness of the ground feels as if it has come back.

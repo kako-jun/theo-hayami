@@ -48,7 +48,7 @@ Exactly. What you can carry is always only the half before your eyes now. The re
 …Just the next step's worth. Thinking that, the shoulders I had been hunching feel a little lighter. I don't have to cross the whole endless corridor all the way through.
 
 **Vincia** (vincia/soften, 右):
-What isn't there can be set down, hm. --Nice, Theo. Just one thing from me. When you divide the next half, if you lose your way, you may call out to me. Even the lightness of one step is lighter held by two. Not the darkness ahead; let us look together at the place you are dividing now.
+What isn't there can be set down, hm. --Nice, Theo. Just one thing from me. When you divide the next half, if you get stuck, call out to me. Even the lightness of one step is lighter held by two. Not the darkness ahead; let us look together at the place you are dividing now.
 
 [選択]
 - Ask another resident the same question → fuan-menu

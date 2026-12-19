@@ -42,7 +42,7 @@ That isn't it! Listen -- not being able to see ahead in advance is not a defect 
 It isn't just me. For anyone, in the very middle of it, what's ahead is…
 
 **Hegru** (hegru/explain, 右):
-Exactly! --The owl flies at dusk. Not being able to see ahead in advance is not a defect in you. That is what knowledge is. So you do not have to blame yourself, trying to force yourself to understand what you do not understand now. You are simply still in the middle of the day. In time, when the sun tilts, the owl will fly, and meaning itself will come down to you. Swallow that down, and on to what is next! You need only walk properly through this present you cannot see through.
+Exactly! --The owl flies at dusk. Not being able to see ahead in advance is not a defect in you. That is what knowledge is. So you do not have to blame yourself, trying to force yourself to understand what you do not understand now. You are simply still in the middle of the day. In time, when the sun tilts, the owl will fly, and meaning itself will come down to you. Swallow that down, and on to what is next! You need only walk properly through this present, where you cannot see ahead.
 
 **Theo** (theo/soften, 左):
 …The owl flies at dusk. I had been carrying my inability to see ahead around as if it were a defect. But not seeing is only natural, and when dusk comes someday, it will come into view properly. …Thinking that, going on without seeing feels just a little less frightening. I only need to keep in mind: it is still daytime now, before the owl flies.

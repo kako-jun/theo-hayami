@@ -30,10 +30,10 @@ Yes, that is the heart of it. Imagination, you see, paints things ahead that hav
 The picture, now… I am painting something that has not come yet, here and now, all on my own, and being worn down by it…?
 
 **Spino** (spino/explain, 右):
-Here, take a look at one thing. When the sun is slanting in, before a thing arrives, sometimes only its shadow stretches softly out to your feet first, does it not? Anxiety is very much like that. A thing that may come, before it has reached you, gets ahead of itself and casts only its shadow at your feet. Right now, you are frozen at the coldness of that shadow.
+Here, take a look at one thing. When the sun is slanting in, before a thing arrives, sometimes only its shadow stretches softly out to your feet first, does it not? Anxiety is very much like that. A thing that may come, before it has reached you, casts only its shadow at your feet, ahead of itself. Right now, you are frozen at the coldness of that shadow.
 
 **Theo** (theo/think, 左):
-Getting ahead of itself… only the shadow. It is true: nothing has come yet, and only at my feet it is already dark.
+Ahead of itself… only the shadow. It is true: nothing has come yet, and only at my feet it is already dark.
 
 **Spino** (spino/firm, 右):
 And, you see, a shadow looks far larger and far darker than the thing casting it. When the sun slants, even a single stake casts a shadow that stretches long and crawls across the ground like a great boulder. Your anxiety is the same. Imagination projects the thing that has not come yet large, and casts ahead of it a shadow far bigger than the thing itself. Remember this: what you are afraid of is not the future. It is a single picture your imagination has painted, now.
@@ -42,10 +42,10 @@ And, you see, a shadow looks far larger and far darker than the thing casting it
 The shadow is bigger than the thing itself… Then what I am afraid of is something swollen far beyond the real thing…?
 
 **Spino** (spino/explain, 右):
-That is it. A shadow is not the thing casting it. Your imagination projects the thing that has not come yet large, and casts only the shadow ahead of it. What is crushing you is not the weight of the thing, but the size of the picture.
+That is it. A shadow is not the thing casting it. Your imagination projects the thing that has not come yet large, and casts only the shadow ahead of it. What is bearing down on you is not the weight of the thing, but the size of the picture.
 
 **Theo** (theo/think, 左):
-…But what if that picture is right? What if the thing in the shadow really does come? Then I, who was afraid, would turn out to have been right.
+…But what if that picture is right? What if the thing comes exactly as the shadow showed it? Then I, who was afraid, would turn out to have been right.
 
 **Spino** (spino/observe, 右):
 What comes, comes, and what does not come, does not come. Whether you freeze up now or not does not change one letter of that. If you stop your feet in fear of the shadow, the thing will not come any sooner, nor can you put it off. All you do is hand over to the shadow, whole, even this stretch of time before the thing arrives. That is what I find such a waste.
