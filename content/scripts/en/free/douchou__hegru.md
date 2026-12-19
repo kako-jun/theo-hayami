@@ -30,10 +30,10 @@ There! Listen, Theo. Imagine two things floating on the same river. One is drift
 …Even though they are on the same water? What is different?
 
 **Hegru** (hegru/explain, 右):
-Driftwood is carried along. If the water goes right, it goes right; if there is a whirlpool, it is swallowed. Because it leaves its destination entirely to the water. But a person swimming -- in the same current, is kicking their own feet. Riding the current, and still deciding, "I will go this way." Even borrowing the water's power. Going along is the same. But one hands itself over, and the other takes it upon itself.
+Driftwood is carried along. If the water goes right, it goes right; if there is a whirlpool, it is swallowed. Because it leaves its destination entirely to the water. But a person swimming -- in the same current, is kicking their own feet. Riding the current, and still deciding, "I will go this way." Even borrowing the water's power. Going along is the same. But one hands itself over; the other takes the swimming upon itself.
 
 **Theo** (theo/think, 左):
-Takes it upon itself… Not climbing onto the shore against the current, but kicking my feet in the same current… But in the end, that still means moving in the same direction as everyone, doesn't it? How it looks doesn't change from being carried along.
+Takes the swimming upon itself… Not climbing onto the shore against the current, but kicking my feet in the same current… But in the end, that still means moving in the same direction as everyone, doesn't it? How it looks doesn't change from being carried along.
 
 **Hegru** (hegru/firm, 右):
 How it looks doesn't change! Exactly. Seen from outside, driftwood and a person swimming are both heading downstream, the same way. But listen, Theo -- whether you feel the cold of the water on the soles of your feet, only you yourself can know. A "sounds good" you chose yourself, thinking "I will go along," and a "sounds good" that slipped out without thinking, are entirely different things, even if the words spoken are the same. When you nod, are you kicking your feet? That is what you need to ask.
@@ -45,7 +45,7 @@ How it looks doesn't change! Exactly. Seen from outside, driftwood and a person 
 That's it! That will do. There is no need to climb onto the shore. Where you live is in the current among people. Only so does your freedom have substance. --Listen, Theo. Being carried along and swimming are different, even in the same water. Swim that current with your own feet. There may be days when you move in the same direction. Only, move forward having kicked your feet. Then you are no longer driftwood.
 
 **Theo** (theo/soften, 左):
-…Swim with my own feet. Yeah. Tomorrow, when everyone says "sounds good," I will check the soles of my feet once. I will kick properly first, then decide whether to nod. Even in the same current… the feel of the water will surely be different. Before my fingertips, strength has come back into my toes.
+…Swim with my own feet. Yeah. Tomorrow, when everyone says "sounds good," I will check the soles of my feet once. I will kick properly first, then decide whether to nod. Even in the same current… the feel of the water will surely be different. Before my fingertips, it feels as if strength has come back into my toes.
 
 **Vincia** (vincia/soften, 右):
 Hm. Until just now you had a face like driftwood, and now you have quite the eyes of someone kicking their feet. Even in the same water, being carried along and swimming are different, hm. --That was fine swimming, Theo.

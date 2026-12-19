@@ -35,7 +35,7 @@ It is not. Let us form an image. --Picture a choir. Many people are singing at t
 …No. Probably not. Um… each person is listening to the sound of the same tuning fork, and matching their own voice to it, maybe.
 
 **Kantia** (kantia/explain, 右):
-That is it. There is a single tuning fork there. What everyone is listening to is not the loud voice beside them. Each person listens to that sound with their own ears, and tries whether their own voice can become a harmony that reaches others, too. --Being swallowed up by those around you and falling into line, and judging for yourself while seeking whether it can be shared, can look like the same harmony from outside. But what is inside is entirely the reverse.
+That is it. There is a single tuning fork there. What everyone is listening to is not the loud voice beside them. Each person listens to that sound with their own ears, and tests whether their own voice can become a harmony that reaches others, too. --Being swallowed up by those around you and falling into line, and judging for yourself while seeking whether it can be shared, can look like the same harmony from outside. But what is inside is entirely the reverse.
 
 **Theo** (theo/notice, 左):
 The reverse… What I was doing was not listening to the tuning fork, only moving my mouth toward the loud voice…?
@@ -48,13 +48,13 @@ Then… from now on, what should I listen for?
 
 [テロップ: "Critique of the Power of Judgment", 種別=しおり]
 **Kantia** (kantia/close, 右):
-First, try switching off the voice beside you, once. And ask with your own head: "How do I myself judge this?" Then weigh whether, even standing in everyone's place, it could still be conveyed. --Common sense is not something decided by the number of people. It comes to be where each person judges for themselves, and offers that judgment as something that can be shared. Your single vote, too, may stand not as a head count, but as that one judgment.
+First, try switching off the voice beside you, once. And ask with your own head: "How do I myself judge this?" Then weigh whether, even from everyone's standpoint, it could still be conveyed. --Common sense is not something decided by the number of people. It comes to be where each person judges for themselves, and offers that judgment as something that can be shared. Your single vote, too, may be there not as a head count, but as that one judgment.
 
 **Theo** (theo/soften, 左):
-…I myself match first. Not matching everyone, but matching the same tuning fork as everyone. …In the middle of my chest, which felt so drafty, a sound like a core has come back, just a little.
+…I myself match first. Not matching everyone, but matching the same tuning fork as everyone. …In the middle of my chest, which felt so drafty, it feels as if a sound like a core has come back, just a little.
 
 **Vincia** (vincia/soften, 右):
-Hmm. …A harmony in unison is beautiful. But a harmony where no one is listening to the tuning fork is merely loud. Now, Theo. Which tuning fork you will go and match yourself to from here -- the ear that decides that is attached to you and no one else.
+Hmm. …Voices aligned in harmony are beautiful. But a harmony where no one is listening to the tuning fork is merely loud. Now, Theo. Which tuning fork you will go and match yourself to from here -- the ear that decides that is attached to you and no one else.
 
 [選択]
 - Ask another resident the same question → douchou-menu

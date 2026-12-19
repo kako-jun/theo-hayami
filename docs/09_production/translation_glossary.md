@@ -532,12 +532,12 @@
 | 共有可能 | can be shared | 暫定 | douchou__kantia 訳出 | 共有可能性も動詞句で受け、shareability と名詞術語化しない |
 | 合唱／音叉／和音 | choir／tuning fork／harmony | 暫定 | douchou__kantia 訳出 | kantia の核比喩一式 |
 | 基準 | the standard | 暫定 | douchou__kantia 訳出 | |
-| 揃う／合っている | align／be in tune | 暫定 | douchou__kantia 訳出 | 「揃っていることは、合っていることの証明にはならない」は音楽側の in tune（正しい = right とは別に立て済み） |
+| 揃う／合っている | align／be in tune | 暫定 | douchou__kantia 訳出 | 「揃っていることは、合っていることの証明にはならない」は音楽側の in tune（正しい = right とは別に立て済み）。変形として「揃う」= falling into line も使用 |
 | すうすう寒い（胸） | cold, as if a draft were passing through／drafty | 暫定 | douchou__kantia 訳出 | セオの触覚・温度語彙として保持 |
 | 流木 | driftwood | 暫定 | douchou__hegru 訳出 | hegru の核比喩 |
 | 流れ（川・人の） | current | 暫定 | douchou__hegru 訳出 | |
 | 習わし／（自由の）中身 | customs／substance | 暫定 | douchou__hegru 訳出 | 「自由は中身をもつ」も have substance で統一 |
-| 預ける／引き受ける | hand oneself over／take it upon oneself | 暫定 | douchou__hegru 訳出 | 流木と泳ぐ人の対。再帰形で主体が自身であることを保持 |
+| 預ける／引き受ける | hand oneself over／take the swimming upon oneself | 暫定 | douchou__hegru 訳出 | 流木と泳ぐ人の対。引き受ける対象（泳ぐこと）を明示し、セオの反復も同形 |
 | 悪者にする | make … into the villain | 暫定 | douchou__hegru 訳出 | |
 | 粒／段／層／仕分け | grain／level／layer／sorting | 暫定 | douchou__dekaris 訳出 | 砂粒 = grains of sand。particle / corpuscle と術語化しない。段と層を原文どおり分ける |
 | 機械の仕業／機械的に | the work of a machine／mechanically | 暫定 | douchou__dekaris 訳出 | |
@@ -546,17 +546,17 @@
 | 違う色のこと | something of a different color | 暫定 | douchou__dekaris 訳出 | 比喩を保持 |
 | 足の裏がふわふわする | the soles of my feet feel floaty | 暫定 | douchou__dekaris 訳出 | |
 | 肩の力が抜ける | the tightness in my shoulders slips away | 暫定 | douchou__dekaris 訳出 | |
-| 流される | be swept along | 暫定 | douchou__spino 訳出 | 水の比喩（押される pushed との対）を保つため going along と書き分け |
+| 流される（spino／hue） | be swept along | 暫定 | douchou__spino／douchou__hue 訳出 | 水の比喩（押される pushed との対）を保つため going along と書き分け。aristo／hegru／dekaris の流れ・棚の比喩側は being carried along と使い分ける |
 | 自分の色／同じ色になる | one's own color／become the same color | 暫定 | douchou__spino／douchou__hue 訳出 | 両話共通の核比喩 |
 | うつる（あくび・感情） | catch | 暫定 | douchou__spino 訳出 | 写す = copy と書き分け。うつる／写る の語呂は英語で再現できず意味のみ保持 |
-| 写し取る／写されている | copy／it is being copied in you | 暫定 | douchou__spino 訳出 | セオの反復は "having it copied in me" |
+| 写されている | it is being copied in you | 暫定 | douchou__spino 訳出 | 写し取る = copy は既出（aseri__spino 節）。セオの反復は "having it copied in me" |
 | 立ち上がる（感情が） | rise up (inside you) | 暫定 | douchou__spino 訳出 | spino の核表現、反復も同形 |
 | 一拍おく | pause for one beat | 暫定 | douchou__spino 訳出 | spino 結論の動作、2回同形 |
 | つられる | be drawn in | 暫定 | douchou__spino 訳出 | あくびの catch とは文脈で分けた |
 | 黙約 | convention | 暫定 | douchou__hue 訳出 | ヒューム標準訳。「約束じゃない、黙ってる約束」= "It is not a promise; it is a promise in silence" |
 | 踏んだ跡／跡を踏む／道を固める | footprints／step in the footprints／firm up the road | 暫定 | douchou__hue 訳出 | hue の核比喩一式 |
 | 孤独の反対側 | the opposite side of loneliness | 暫定 | douchou__hue 訳出 | hue 結論句 |
-| 日和見 | waiting to see which way the wind blows | 暫定 | douchou__makiya 訳出 | 後段の風向きの比喩と連動。名詞・動詞句とも同句で統一 |
+| 日和見 | waiting to see which way the wind blows | 暫定 | douchou__makiya 訳出 | 後段の風向きの比喩と連動。名詞・動詞句とも同句で統一（過去の文脈では which way the wind blew と時制変形） |
 | 旗を立てる／伏せる | raise a flag／lay a flag flat | 暫定 | douchou__makiya 訳出 | 立てた旗 = a raised flag、伏せた旗 = a flag laid flat。旗 = a flag は既出 |
 | どっちつかず | on neither side／take neither side | 暫定 | douchou__makiya 訳出 | |
 | 腰を据える | plant oneself | 暫定 | douchou__makiya 訳出 | 「賭けろ」= place your bet と対 |

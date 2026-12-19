@@ -23,26 +23,26 @@ I always do that. When everyone is angry, I start to feel angry too, and when so
 …I have. There is no reason for it, but watching them, my own mouth starts to open too. It is strange.
 
 **Spino** (spino/explain, 右):
-It is not strange; it is your nature. People copy the state of someone like themselves before they think about it in their heads -- it just happens on its own. It is exactly the same mechanism as catching a yawn. Anger and anxiety are no different. The feelings of the person beside you are simply rising up again inside you, all on their own.
+It isn't strange; it is human nature. People copy the state of someone like themselves before they think about it in their heads -- it just happens on its own. It is exactly the same mechanism as catching a yawn. Anger and anxiety are no different. The feelings of the person beside you are simply rising up again inside you, all on their own.
 
 **Theo** (theo/think, 左):
 Rising up…? But when I feel angry, I really am feeling it. It is not that I am being swept along. I myself…
 
 **Spino** (spino/observe, 右):
-That is exactly where it is easy to mistake one thing for the other. You are not being swept along at all. To be swept along sounds as if water outside you were pushing you and moving you, does it not? That is not what happens. The feelings beside you are caught in you, and rise up there on their own. You are not being pushed; it is being copied in you. It is happening inside you.
+That is exactly where it is easy to mistake one thing for the other. You are not being swept along at all. To be swept along sounds as if water outside you were pushing you and moving you, doesn't it? That is not what happens. You catch the feelings beside you, and they rise up in you on their own. You are not being pushed; it is being copied in you. It is happening inside you.
 
 **Theo** (theo/observe, 左):
 …Not being pushed, but having it copied in me. Not something that came from outside, but something inside me, on its own… But why do I catch it? I do not feel as if I catch just anyone's feelings in the same way.
 
 **Spino** (spino/explain, 右):
-You have noticed something good. The ones you catch easily are the people you feel are like yourself. With yawns, too, you catch them more readily from someone close to you than from a stranger, do you not? The more alike you think someone is, the more directly that person's feelings are copied. So you are not weak. It is only that you feel the people near you to be that much continuous with yourself.
+You have noticed something good. The ones you catch easily are the people you feel are like yourself. With yawns, too, you catch them more readily from someone close to you than from a stranger, don't you? The more alike you think someone is, the more directly that person's feelings are copied. So you are not weak. It is only that you feel the people near you to be that much continuous with yourself.
 
 **Theo** (theo/soften, 左):
 …The more alike I think someone is, the more easily I catch their feelings. It was not that I am easily swept along; I was just feeling close to the other person. Somehow, what I always thought, "I get swept along because I am weak," feels as if it has started to come untied a little.
 
 [テロップ: "Ethics", Part III, Definition 3, 種別=しおり]
 **Spino** (spino/firm, 右):
-That will do. And here is the important part. With a yawn, if you know that you catch them, you can pause for one beat before it comes out. The moment you notice, "Ah, I just caught the one beside me," that understanding becomes a new cause. Feelings are exactly the same. While you do not know it is a mechanism, all you can do is copy. Once you know, that noticing makes room for a different response to be born.
+That will do. And here is the important part. With a yawn, if you know that you catch them, you can pause for one beat before it comes out. The moment you notice, "Ah, I just caught theirs," that understanding becomes a new cause. Feelings are exactly the same. While you do not know it is a mechanism, all you can do is copy. Once you know, that noticing makes room for a different response to be born.
 
 **Theo** (theo/notice, 左):
 Then it is not that I have no core… I just had not noticed I was catching them? If I notice, can I stop before I am drawn in?

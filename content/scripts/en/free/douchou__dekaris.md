@@ -40,7 +40,7 @@ The reverse. Grains of similar size gather at similar levels. The large with the
 That's right. The world is made of grains. For a grain, its size and motion decide the level it settles into. The circle you are in now -- in the midst of a crowd with the same clothes, the same words, the same way of nodding -- is the same. You, a grain, may have done no more than be shaken and sink to the level of grains like you. It is not weakness. It is sorting.
 
 **Theo** (theo/soften, 左):
-Then… I wasn't "going along with others"; I had only fallen to a similar level…? Somehow, the tightness in my shoulders -- as though I had been under blame -- suddenly slipped away. It is cold, and yet a little easier.
+Then… I wasn't "going along with others"; I had only fallen to a similar level…? Somehow, it feels as if the tightness in my shoulders -- as though I had been under blame -- suddenly slipped away. It is cold, and yet a little easier.
 
 [テロップ: "Meditations on First Philosophy", Meditation VI, 種別=しおり]
 **Dekaris** (dekaris/firm, 右):

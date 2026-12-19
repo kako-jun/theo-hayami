@@ -24,7 +24,7 @@ Eaten…? But if I take neither side, neither side should resent me. I make no e
 
 [テロップ: "The Prince", Ch. 21, 種別=しおり]
 **Makiya** (makiya/explain, 右):
-That is what is soft about you. I have seen any number of small countries caught between two countries at war. What do you think became of the countries that took neither side and settled into waiting to see which way the wind blew? The winning side says -- "Why should we treat well a useless lot who did not move when it mattered?" The losing side says -- "Traitors, who lent no hand when we were in trouble." A neutral flag is on nobody's side, so it gets trampled by both camps.
+That thinking is soft. I have seen any number of small countries caught between two countries at war. What do you think became of the countries that took neither side and settled into waiting to see which way the wind blew? The winning side says -- "Why should we treat well a useless lot who did not move when it mattered?" The losing side says -- "Traitors, who lent no hand when we were in trouble." A neutral flag is on nobody's side, so it gets trampled by both camps.
 
 **Theo** (theo/notice, 左):
 …Useless to the winners, traitors to the losers. Even though I took neither side, from both sides… I meant to go along with everyone, but I have become an enemy to both.

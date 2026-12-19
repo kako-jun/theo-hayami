@@ -17,10 +17,10 @@ Well, Theo. Today your voice sounds like someone standing in place at the very e
 There is something I want to do, vaguely. But when I see the road everyone has chosen, I get terribly afraid of entering in a different way, all alone. In the end, I always go along with everyone around me and line up at the same gate. It reassures me, and yet somewhere in my heart it always feels cramped.
 
 **Ou** (ou/explain, 右):
-You are convinced there is only one entrance. That is why you grow anxious when you cannot line up in that single line. --But that is not how I see it. The gates into the same garden are not only one.
+You are convinced there is only one entrance. That is why you grow anxious when you cannot line up in that single line. --But that is not how I see it. There is not only one gate into the same garden.
 
 **Theo** (theo/think, 左):
-The gate is not only one…? But I feel as if, unless I enter the same way as everyone, I will not properly arrive. If I chose a different gate, I feel I would be the only one lost, and that is frightening.
+There is not only one gate…? But I feel as if, unless I enter the same way as everyone, I will not properly arrive. If I chose a different gate, I feel I would be the only one lost, and that is frightening.
 
 **Ou** (ou/observe, 右):
 Then let me tell you an old story. My teacher had two disciples. One chose the gate of examining good and evil one by one, steadily piling up each finding as they entered. The other chose the gate of diving in one breath to the very substance of the mind. Their ways were exact opposites. The disciples argued over which was the right entrance.
@@ -36,7 +36,7 @@ The teacher did not decide. The teacher said this: people each have a dispositio
 Even that great person… did not narrow it down to one. If our dispositions differ, our entrances may differ too.
 
 **Ou** (ou/firm, 右):
-That is right. The garden is one. But the gates stand open, as many as there are dispositions. Whether you enter by the north gate or the west gate, the garden you arrive at is the same. There is no need to wait in front of the same gate as everyone for the line to shorten. --The entrance is not only one. You do not have to enter through the same gate as everyone.
+That is right. The garden is one. But the gates stand open, as many as there are dispositions. Whether you enter by the north gate or the west gate, the garden you arrive at is the same. There is no need to wait in front of the same gate as everyone for the line to shorten. --There is not only one entrance. You do not have to enter through the same gate as everyone.
 
 **Theo** (theo/notice, 左):
 I was always only thinking about lining up in the same line… I had not noticed there were different gates. But how am I supposed to know which gate is mine…?

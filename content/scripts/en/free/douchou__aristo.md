@@ -39,7 +39,7 @@ That is it. Let us observe one thing. Right now, you are wearing clothes borrowe
 Well separated. In borrowed clothes, you cannot know your own measurements. Take them off once. Take them off, and measure the length of your arms and the width of your shoulders with your own hands. --That is what it means to examine. Take off the accepted opinion for a while, and ask again: "Is that really so?" If, having asked again, you put it back on, then it is no longer borrowed clothes. It is your clothing, fitted to your measurements.
 
 **Theo** (theo/think, 左):
-Going along with others isn't the bad part… The trouble is never taking it off once, and believing, while it is still borrowed, "this is my measurement."
+Going along with others isn't the bad part… The trouble is without ever taking it off even once, and believing, while it is still borrowed, "this is my measurement."
 
 **Aristo** (aristo/soften, 右):
 Exactly. So we can say this: "everyone says so" is the starting point of inquiry. It is not the winner's announcement. In borrowed clothes, you cannot know your own measurements. --You may go along with everyone. Only, take it off once, and measure with your own hands. If you nod after measuring, that nod is already your own.
