@@ -274,3 +274,35 @@
 | ほどき方（mujun／mayoi） | how they untie … | 暫定 | hub 訳出（Issue #24） | yurushi の「ほどけない恨み」も impossible to untie で同系 |
 | 足踏み（henka／mayoi） | standing in place | 暫定 | hub 訳出（Issue #24） | 両メニューで同語に揃えた |
 | 崩し方（atarimae） | how they break down the obvious | 暫定 | hub 訳出（Issue #24） | 当たり前 = the obvious（THEME_TITLES_EN atarimae と一致） |
+
+### おはこ（Issue #26）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 別の問いを訊く（選択肢） | Ask another question | 暫定 | おはこ訳出（Issue #26） | §1 導線形 `Ask {name} another question` の名前なし形。おはこ全話共通の定型（`→ hub`）。ui.ts に同文の正本はなく、最も近い正本は freeAfterOtherTheme / freeAfterOtherThemes（レビュー確認済み・Issue #26） |
+| 一つの塊 | one lump | 暫定 | ohako-aristo 訳出 | 話の核比喩。「塊じゃなくなった」と対で統一 |
+| 悔しい（自分への） | frustration (with yourself) | 暫定 | ohako-aristo 訳出 | envy に寄せると対象が友へ移るため避けた |
+| 現象 | phenomenon | 暫定 | ohako-kantia 訳出 | カント哲学の標準訳 |
+| 物自体 | thing in itself | 暫定 | ohako-kantia 訳出 | 同上 |
+| 現れ | appearance | 暫定 | ohako-kantia 訳出 | 現象 = phenomenon と原文の語で書き分け |
+| 素顔 | bare face | 暫定 | ohako-kantia 訳出 | "real face" は本物／嘘の裁定と混線するため避けた |
+| 絵の自分 | a pictured version of yourself | 暫定 | ohako-kantia 訳出 | avatar と即座に同一視せず「絵」の含みを残す |
+| 地面（比喩） | "ground"（引用符付き） | 暫定 | ohako-dekaris 訳出 | 床 = floor と原文の語で書き分け、比喩であることを引用符で示す |
+| 義足の者 | someone with a prosthetic leg | 暫定 | ohako-dekaris 訳出 | 特定個人・性別を足さない中立な一般形 |
+| 汎神を扱う者 | one who deals in God or Nature | 暫定 | ohako-spino 訳出 | 「懐疑を扱う」= I deal in doubt と対の形。能力名は §2 確定訳を使い、thought 側の Pantheism と混同しない |
+| 全体の現れ | appearances of the same whole | 暫定 | ohako-spino 訳出 | 哲学用語化（mode 等）で解釈を断定しない |
+| 地続き | continuous (with) | 暫定 | ohako-spino 訳出 | 「境目が引けない」という話の核（連続性）を運ぶ形。地面の含みは落とす（レビューで採用可と判定・Issue #26） |
+| 考え直せる | you can think of … anew（能動形） | 暫定 | ohako-spino 訳出 | 受動態 `can be thought of anew` では主体（考えるセオ）が落ち一般論に広がるため、主体をセオに戻した能動形が最終形（レビュー指摘で修正・Issue #26） |
+| 矛盾（台詞内） | contradiction | 暫定 | ohako-hegru 訳出 | 見出しの話題語（names.ts）と一致。act3-01 の「対立 = opposition」と原文の語で使い分け |
+| 否定 | negation | 暫定 | ohako-hegru 訳出 | 弁証の標準語 |
+| 知行合一（台詞内） | the Unity of Knowledge and Action | 暫定 | ohako-ou 訳出 | §2 thought 正本 `Unity of Knowledge and Action, zhixing heyi` に寄せ、台詞内では zhixing heyi の併記を落とした |
+| 知識（「きみの知」との対比） | information | 暫定 | ohako-ou 訳出 | 知 = knowledge との対比を保つための格下げ |
+| 骨に入る | enter your bones | 暫定 | ohako-ou 訳出 | 身体感覚の比喩を原文のまま保持 |
+| 慣れ | habit | 暫定 | ohako-hue 訳出 | ヒューの結論語。「習慣の癖」も habit で統一 |
+| 因果 | cause and effect | 暫定 | ohako-hue 訳出 | 哲学用語化して解釈を固定しない |
+| きれいごと | fine-sounding words | 暫定 | ohako-makiya 訳出 | frontmatter title の確定値に合わせて話内用語も統一。act4-01 の "pretty words" は別語「きれいな言葉」の訳であり、本語とは併存（置換ではない。レビューで原文確認済み・Issue #26） |
+| 正しさ | rightness | 暫定 | ohako-makiya 訳出 | righteousness の道徳的断定を回避 |
+| お守り（比喩） | a lucky charm | 暫定 | ohako-makiya 訳出 | 「効き目から切り離して握っている」比喩として |
+| 財産（比喩） | an asset | 暫定 | ohako-makiya 訳出 | 「使って事が良くなる正しさ」の効用評価として |
+| 実利 | practical benefit | 暫定 | ohako-makiya 訳出 | 当初 practical results との使い分けだったが、レビューで対句内の統一を優先し practical benefit に統一（Issue #26） |
+| 明日の分 | tomorrow's share | 暫定 | ohako-hue 訳出 | 「まだ起きてない」未発生分を保つ |
