@@ -11,7 +11,7 @@ title: "I'm anxious about what's ahead"
 [待機: 表示完了]
 
 **Vincia** (vincia/notice, 右):
-Oh, Theo. Your steps have been awfully careful for a while now. As if you were checking the ground with every step. The man over there whose only redeeming quality is how suspicious he is. He cannot leave anything without first verifying it.
+Oh, Theo. Your steps have been awfully careful for a while now. As if you were checking the ground with every step. The man over there has just one redeeming quality: how suspicious he is. He cannot leave anything without first verifying it.
 
 **Theo** (theo/sad, 左):
 I'm not checking anything. I've been thinking about the duty I've been entrusted with lately. I can't see at all whether I'll be able to do it properly from here on. Not being able to see must mean something bad is waiting… Hey, isn't not being able to see ahead a frightening thing?
