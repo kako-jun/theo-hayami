@@ -474,8 +474,8 @@ describe("hasEnglishScript: 実データの安全網（Issue #10）", () => {
   });
 
   it("未訳のセルは false", () => {
-    // 本編（main）は全章英訳済み（Issue #19）のため、未訳セルの実例は free から取る（ai・aseri・atarimae・douchou・fuan は Issue #38 第1〜第5バッチで英訳済み）。
-    expect(hasEnglishScript("free/fukushuu__aristo.md")).toBe(false);
+    // 本編（main）は全章英訳済み（Issue #19）のため、未訳セルの実例は free から取る（ai・aseri・atarimae・douchou・fuan・fukushuu は Issue #38 第1〜第6バッチで英訳済み）。
+    expect(hasEnglishScript("free/fushin__aristo.md")).toBe(false);
   });
 });
 
