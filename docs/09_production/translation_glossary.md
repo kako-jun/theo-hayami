@@ -133,7 +133,7 @@
 | 形が、光が、ぜんぶ、目のほうに来る | forms, and light, all of it comes toward my eyes | 暫定 | act1-01 訳出 | 運動の向きはセオへ向かうまま。能動的な「見る」に変えない |
 | 見失った | lost sight of | 暫定 | act1-01 訳出 | 一時的な見失いのみ。視力の恒常的変化とは言わない |
 | その見えるようになった目で | with those eyes of yours, eyes that have come to see | 暫定 | act1-01 訳出 | 見るようになった変化だけを言い、原因や以前の状態を名指ししない |
-| 灯（一般名詞としての台詞内使用） | （act1-01 に出現せず・未使用） | 要判断 | PREP §6-2 | 固有名 `The Light of ○○` は §1 で確定。一般名詞形の運用は初出バッチで決める。なお act1-04 で物理的な「灯り／明かり」が初出したが、そちらは概念の灯とは別物として `light`（暫定、本表 act1-02〜04 節）で処理済み。概念としての一般名詞使用は依然未出現 |
+| 灯（一般名詞としての台詞内使用） | the light | 確定 | PREP §6-2／gouman__ou 訳出（Issue #38）。kako 判断 2026-12-20 | 固有名 `The Light of ○○` は §1 で確定。一般名詞形は **kako 判断（2026-12-20）により小文字 `the light` で確定**。初出は gouman__ou（オウの明徳の比喩、「相手の胸の灯」を含む5つの台詞に計7箇所）。採用理由: 物理的な灯り = light の運用と同形で、原文自身の「明かり」への言い換えに沿う。(b) the lamp（器物に寄る）、(c) 明徳側の語で受ける（核比喩「覆いの奥で灯が点っている」が消える）は不採用。物理的な「灯り／明かり」も light（暫定、本表 act1-02〜04 節）で同形 |
 | イデア（英語での台詞内運用） | （act1-01 に出現せず・未使用） | 要判断 | §1 イデア行 / PREP §6-2 | 日本語では台詞に出さない（確定）。英語でも "idea" を素朴に出さないか、別の運用にするかは未判断。初出バッチで決める |
 | どうしても、思い出せない | try as I might, I can't recall | 暫定 | act1-01 訳出 | 旧: "no matter what"（PR #11 レビューで置換。譲歩に寄るため不採用）。「どう試しても」の含み |
 | ボクは、まだ、ここにいる | I am still…… here. | 暫定 | act1-01 訳出 | 旧: "present"（PR #11 レビューで置換）。「ここに」の位置の含みを残す |
@@ -151,7 +151,7 @@
 | 返却口 | the return desk | 暫定 | act1-04 訳出（Issue #15） | 題は names.ts で "The Light at the Return Desk" 確定。本文も同語で統一 |
 | 名札 | a nameplate | 暫定 | act1-04 訳出（Issue #15） | act2-02 でも同語で統一 |
 | しおり（本に挟まった物理的な栞） | a bookmark | 暫定 | act1-04 訳出（Issue #15） | しおりテロップ（出典表示の仕組み）とは別に、作中の物理的な栞として |
-| 灯り／明かり（物理的な光） | light | 暫定 | act1-04 訳出（Issue #15） | 返却口の表示灯（「灯りがついてる」）や席に残る明かり等の物理的な光は小文字 light とし、固有名 The Light of ○○ と書き分ける。作中概念としての『灯』の一般名詞使用は未出現で、上の act1-01 節の行のとおり要判断のまま |
+| 灯り／明かり（物理的な光） | light | 暫定 | act1-04 訳出（Issue #15） | 返却口の表示灯（「灯りがついてる」）や席に残る明かり等の物理的な光は小文字 light とし、固有名 The Light of ○○ と書き分ける。作中概念としての『灯』の一般名詞使用も、kako 判断（2026-12-20）により the light で確定（上の act1-01 節の行参照） |
 | 次元 | dimension | 暫定 | act1-02 訳出（Issue #15） | 「層」= layer（§1）とは原文の語の使い分けを保つ |
 
 ### act2-01〜act2-04（Issue #15）
@@ -843,3 +843,12 @@
 | 群衆 | the multitude | 暫定 | gouman__makiya 訳出。『ディスコルシ』I.58 の論旨。広場 = the square、合議 = deliberation、烏合の衆 = a disordered mob、君主 = a prince、民 = the people と一式 |
 | 勘定に入れる | count them in | 暫定 | gouman__makiya 訳出。「見下さず、まず勘定に入れろ」。対象は見下しかけた相手（人）。判断材料 = material for judgment、削り合う = shave down each other's (mistakes) |
 | 一段下に置く | place／set one rung below | 暫定 | gouman__makiya 訳出。spino の見下しの言い回し（line people up below）とも同系 |
+| 灯（概念としての一般名詞形） | the light | 確定 | gouman__ou 訳出。kako 判断 2026-12-20（§1 act1-01 節の行と対応）。「相手の胸の灯」「その奥の灯」「灯が点っている」等、本話の核比喩 |
+| 明徳 | bright virtue | 暫定 | gouman__ou 訳出。『大学』『大学問』の核語。オウ自身の定義（生まれつき胸に点る、善悪を判ずる明かり）により the light と接続される。「明徳を明らかにし、民に親しむ」= make bright virtue shine clear, and draw close to the people |
+| 火種 | spark | 暫定 | gouman__ou 訳出。「きみの胸のものと同じ火種」。灯が点っている = the light is burning、同じ火 = the same fire、同じ根 = the same root と一式（火の比喩チェーン） |
+| 覆い | the covering | 暫定 | gouman__ou 訳出。「覆いを取る」は gensou__ou 既出。本話では「覆いの厚さ」「覆いの奥の灯」の核比喩として展開 |
+| 枝葉 | branches and leaves | 暫定 | gouman__ou 訳出。「できることの差は枝葉だ」 |
+| 足場（見下す） | the foothold (for looking down) | 暫定 | gouman__ou 訳出。「見下す足場が消える」「足場が一段、低くなる」。冒頭の「ひとつ高い場所」= one step higher up と段の比喩で一貫 |
+| 低く見積もる | measure (it) as lower | 暫定 | gouman__ou 訳出。「同じ高さにある灯を、低く見積もっただけだ」 |
+| 知って動かねば、知らぬのと同じ | To know and not act is the same as not knowing. | 暫定 | gouman__ou 訳出。知行（能力名 Knowledge and Action）の核。「観念で終わらせるな」は既出 a mere notion（第1バッチ節）で処理 |
+| 頭を下げる | bow your head | 暫定 | gouman__ou 訳出。本話の反復モチーフ（相手に教わる・足場が一段低くなる、と対になる） |
