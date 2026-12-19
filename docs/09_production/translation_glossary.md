@@ -747,7 +747,7 @@
 | 利が噛み合う／仕組み | interests mesh／an arrangement | 暫定 | fushin__spino 訳出。噛み合う = mesh は既出（aseri__hegru）を応用。mechanism は機械的、system は大げさなため arrangement |
 | 共通の地面 | common ground | 暫定 | fushin__spino 訳出。地面 = ground（既出）と同系 |
 | 聖人 | a saint | 暫定 | fushin__spino 訳出。結び |
-| 天秤／皿 | a balance／a pan | 暫定 | fushin__hue 訳出。核比喩。秤 = scale（既出 hegru）と原文の語で書き分け。皿 = pan は既出 |
+| 天秤／皿 | a balance／a pan | 暫定 | fushin__hue 訳出。核比喩。秤 = scale（既出 hegru）と原文の語で書き分け。皿 = pan は既出。例外: gouman__aristo の秤は皿・錘・目盛りを伴う器具の実態により a balance（第9バッチ節の目方行参照） |
 | 経験の山 | the pile of experience | 暫定 | fushin__hue 訳出。山の比喩を pile で保持 |
 | 針／目盛り（細かい） | the needle／finer marks | 暫定 | fushin__hue 訳出。目盛り = a mark は既出（aseri__hue）を応用 |
 | 証言 | testimony | 暫定 | fushin__hue 訳出。『人間知性研究』第十節の標準語 |
@@ -812,3 +812,34 @@
 | 曇り | clouding | 暫定 | gensou__ou 訳出。名詞形で統一 |
 | 覆いを取る | take away the covering | 暫定 | gensou__ou 訳出。「作るのではなく取るだけ」の対句を保つ |
 | 私欲の塵 | the dust of selfish desire | 暫定 | gensou__ou 訳出。塵 = dust（既出）と同系 |
+
+### free/ 第9バッチ・傲慢（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 傲慢（主題語） | Arrogance（見出し） | 暫定 | free 訳出（Issue #38）。見出し Arrogance。title は "I keep looking down on people"（THEME_TITLES_EN）。台詞内の術語としての高慢・誇りは pride（下記）で分け、見下す行為そのものは looking down on で受ける |
+| 高慢（スピノの術語） | pride | 暫定 | gouman__spino 訳出。『エチカ』III 感情の定義26 の superbia の標準訳。自分を実物より大きく描く心の癖として定義される |
+| 誇り／卑下（ヒューの対） | pride／humility | 暫定 | gouman__hue 訳出。『人間本性論』II.i の対の標準訳。卑下は「自分を対象にした苦」として説明される術語用法で、現代語の謙虚さの含意とはずれる点は原文の術語性として保持 |
+| 自画像 | a self-portrait | 暫定 | gouman__spino 訳出。本話の核比喩。寸法 = measurements、寸法どおりに = true to its measurements、等身大 = life-size／one's true size、盛る = pad out、膨らんだ（絵） = swollen、虚像 = an image (one's eyes drew on their own)、背丈 = stature と一式 |
+| 完全な一本の糸 | a single complete thread | 暫定 | gouman__spino 訳出。糸 = thread（第1バッチ既出）の応用 |
+| 物差し（スピノ） | a ruler | 暫定 | gouman__spino 訳出。高さを測ったかと問う文脈。目盛り系の語とは文脈で分ける |
+| 情念 | passion | 暫定 | gouman__hue 訳出。既出（第1バッチ）と同語 |
+| 観念（ヒューの術語） | ideas | 暫定 | gouman__hue 訳出。観念がつながる = ideas connect、二段の連合 = a twofold association（実文は連合を分解して表現し、"association of ideas" の語句自体は使っていない）。ヒューム経験論の術語であり、プラトン的イデア（§1 の要判断）ではない。小文字 ideas で統一し大文字化しない |
+| 照り返し | reflection | 暫定 | gouman__hue 訳出。本話の核比喩（光の照り返し）。取り分 = one's share、鏡 = mirror、一人芝居 = a one-person show、生の絵の具 = raw pigments と一式 |
+| 目方 | weight | 暫定 | gouman__aristo 訳出。本話の核。秤 = a balance（fushin__hue の天秤 = a balance と同系。本話は目盛り・錘の文脈のため scale とせず balance）、目盛り・刻み = marks／graduations、錘 = weights、台（秤の） = the pan（皿 = pan 既出と同系） |
+| 配分的正義 | distributive justice | 暫定 | gouman__aristo 訳出。原文が術語として名指すため『ニコマコス倫理学』V の標準訳を使う。分け前 = a share、正しい分け前 = a right share。「等しい者には等しく、等しくない者には等しくなく」= To equals equally, to unequals unequally |
+| 値踏み（の対象） | appraise／an object to be appraised | 暫定 | gouman__kantia 訳出。makiya の値踏みする = price (someone) in one's head と話で書き分け |
+| 手段として扱う／目的それ自体 | treat as a means／an end in itself | 暫定 | gouman__kantia 訳出。カント標準訳。原文が定式として名指す |
+| 礎石／荷重を負う | foundation stones／bear the load | 暫定 | gouman__kantia 訳出。本話の核比喩（橋のアーチ） |
+| 目的の王国 | the kingdom of ends | 暫定 | gouman__kantia 訳出。カント標準訳 |
+| 万人の従う法則 | a law everyone follows | 暫定 | gouman__kantia 訳出。第6バッチ既出形と一致 |
+| 卑屈になる | turn servile | 暫定 | gouman__kantia 訳出。段差を恐れて卑屈になる文脈 |
+| 盤／対局者／踏み台 | the board／players across the board／a stepping stone | 暫定 | gouman__kantia 訳出。競うことの比喩一式 |
+| 石くれ | a lump of stone | 暫定 | gouman__kantia 訳出。「人は石くれになる」 |
+| 空っぽの普遍 | the empty universal | 暫定 | gouman__hegru 訳出。本話の核語 |
+| 幹／枝 | trunk／branches | 暫定 | gouman__hegru 訳出。枝を払った棒 = a stick with all its branches lopped off、貫く = run through、具体的な高さ = concrete height と一式 |
+| 良識 | good sense | 暫定 | gouman__dekaris 訳出。『方法序説』冒頭の標準訳（bon sens）。持ち分 = a share、方法 = method と一式 |
+| 段取りが悪い／先を読む | bad at planning ahead／read further ahead | 暫定 | gouman__dekaris 訳出。曲がった道／真っ直ぐな道 = a crooked road／a straight road と対 |
+| 群衆 | the multitude | 暫定 | gouman__makiya 訳出。『ディスコルシ』I.58 の論旨。広場 = the square、合議 = deliberation、烏合の衆 = a disordered mob、君主 = a prince、民 = the people と一式 |
+| 勘定に入れる | count them in | 暫定 | gouman__makiya 訳出。「見下さず、まず勘定に入れろ」。対象は見下しかけた相手（人）。判断材料 = material for judgment、削り合う = shave down each other's (mistakes) |
+| 一段下に置く | place／set one rung below | 暫定 | gouman__makiya 訳出。spino の見下しの言い回し（line people up below）とも同系 |
