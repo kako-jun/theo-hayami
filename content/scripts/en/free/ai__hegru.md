@@ -52,7 +52,7 @@ Family… I see. Liking someone and hurting is proof that my flame already wants
 Exactly! Now, Theo, step forward, frightened self and all! No more hiding while clutching your little flame. If you are frightened, offer that very fear toward the other person. Do not fear losing yourself -- beyond that loss, you should be burning far larger than when you were alone.
 
 **Vincia** (vincia/soften, 右):
-Hm. Until just now you were frightened that you were flowing away, and now you have the face of someone warming yourself at a warm fire. Handing yourself over is burning. --Now, carrying that warmth with you, go and see your friend.
+Hm. Until just now you were frightened that you were flowing away, and now you have the face of someone warming themselves at a warm fire. Handing yourself over is burning. --Now, carrying that warmth with you, go and see your friend.
 
 [選択]
 - Ask another resident the same question → ai-menu

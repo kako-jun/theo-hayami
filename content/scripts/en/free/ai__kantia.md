@@ -11,7 +11,7 @@ title: "It hurts to love"
 [待機: 表示完了]
 
 **Vincia** (vincia/notice, 右):
-Oh, Theo. That paper bag in your hand -- you've been opening and closing it for a while now. You were choosing a gift for someone, and the more you chose, the more your chest somehow began to hurt, didn't it? Kantia, this is your cue. Take this tangled heart apart with your usual cold precision.
+Oh, Theo. That paper bag in your hand -- you've been opening and closing it for a while now. You were choosing a gift for someone, and the more you chose, the more your chest somehow began to hurt, didn't it? Kantia, this is your cue. Dissect this tangled heart more coldly than anyone could.
 
 **Theo** (theo/akarame, 左):
 …Yes. I came to choose a present for that person. The kind parts, the clever parts, the way they laugh -- I can count them all. I fold my fingers down one by one and confirm how wonderful they are. And yet, the more I confirm it, the more my chest hurts. I know I really do like them. Why, then?

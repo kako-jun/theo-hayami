@@ -52,7 +52,7 @@ Counting two bodies as one… That's why when that person sinks, my chest is pul
 Got it? --But don't get the wrong idea. That cord is not merely a chain fate wrapped around you. The bond forms as a passion. The work of the will is how you handle that bond. It hurts not because something is broken. It is proof that you truly feel yourself as one whole with someone. How you handle the cord -- you decide that.
 
 **Theo** (theo/soften, 左):
-…I thought liking someone and hurting meant my heart was weak. But this is the feel of having tied my own ankle. For all this pain, I really have become one with that person… Somehow, I no longer mind the pain of the cord biting in.
+…I thought liking someone and hurting meant my heart was weak. But this is the feel of having tied my own ankle. To the very extent of this pain, I really have become one with that person… Somehow, I no longer mind the pain of the cord biting in.
 
 **Vincia** (vincia/soften, 右):
 Heh. Two people with their legs tied together -- if one falls, the other falls too. That is not weakness; it is proof the two have become one. Theo, even that tightening, the hurt of liking someone, is the feel of being truly bound to someone.

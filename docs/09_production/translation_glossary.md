@@ -414,4 +414,4 @@
 | 著（つ）ける | fix on | 暫定 | ai__ou 訳出 | 情を一つに著けて止める、の含み |
 | 私欲 | selfish desire | 暫定 | ai__ou 訳出 | 良知 = innate knowledge（ティータイム PR-2 節で既出）と対で使う |
 | 一番小さく動け | Move in the smallest way | 暫定 | ai__ou 訳出 | オウの定型。blurb の smallest action と同系 |
-| 観念 | a mere notion | 暫定 | ai__ou 訳出 | 「観念で終わらせるな」。idea は台詞にイデアを出さない運用と紛らわしいため避ける（レビュー指摘） |
+| 観念 | a mere notion | 暫定 | ai__ou 訳出 | 「観念で終わらせるな」。idea は台詞にイデアを出さない運用と紛らわしいため避ける（レビュー指摘）。ただし don't get the wrong idea のような日常慣用句は対象外で、イデア概念の判断ではない（PR #39 レビューで記録） |
