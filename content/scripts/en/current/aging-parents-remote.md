@@ -11,7 +11,7 @@ title: "When all I can do is watch my aging parents from afar through a screen, 
 [待機: 表示完了]
 
 **Ou** (ou/firm, 右):
-"Watching over them" -- I do not yet trust that phrase. This is a consultation from someone who laments that all they can do is watch their aging parents, far away, through a screen. Every time you look at your parents on the screen, you are probably counting what you cannot do. But that way of counting is already wrong.
+"Watching over them" -- I do not yet trust that phrase. This is a consultation from someone who laments that all they can do is watch their aging parents, far away, through a screen. Every time you look at your parents on the screen, you are probably counting the self who can do nothing. But that way of counting is already wrong.
 
 **Aristo** (aristo/observe, 右):
 Let's separate what appears on the screen from what does not. The word "aging" is lumped together far more than people think.

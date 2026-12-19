@@ -65,7 +65,7 @@ I do say, don't be soft. But a life that owes nothing to anyone is not necessari
 So I would define it this way. The wish to become rich is a desire that should be taken apart and handled piece by piece. Safety, freedom, recognition, power, pleasure. Which of these you want changes what you should do.
 
 **Makiya** (makiya/close, 右):
-What you do tomorrow is simple. Look at your own spending. Next, think about whether to add one more way of earning, or to raise the rate of the one you have. If you are going to dream, open your ledger. A dream that never opens a ledger usually ends up as someone else's feed.
+What you do tomorrow is simple. Look at your own spending. Next, think about whether to add one more way of earning, or to raise the rate of the one you have. If you are going to dream, open your ledger. A dream that never opens a ledger usually ends up as someone else's prey.
 
 **Spino** (spino/soften, 右):
 And write down, just once, the shape of "enough." A desire that does not know enough will carry you on and on. But it will never let you arrive anywhere. Wealth can become a tool. But you must not make the tool itself your destination.

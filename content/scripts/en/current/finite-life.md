@@ -28,7 +28,7 @@ What you are suffering over is not the size of the world itself. It is that the 
 Speaking as an empiricist, possibilities are mostly inflated. A country you haven't been to has no rain, no stomachaches, no getting lost. A book you haven't read has no boring chapters and no sleepy nights. What you haven't experienced is always beautified, just a little.
 
 **Ou** (ou/notice, 右):
-Do not blame what you have not experienced. Do not make light of today's single line.
+Do not blame what you have not experienced. Do not treat today's single line carelessly.
 
 **Kantia** (kantia/firm, 右):
 Good. To read is not to own a number of volumes. To travel is not to cross place names off a list. Experience is not a count; it is what gives form to your judgment. What you choose, and what you do not choose. Your reason lies where you draw that line.
@@ -49,7 +49,7 @@ That part is actually pretty frightening. A world where you can do everything so
 Do not call the freedom of never having to choose, freedom.
 
 **Hue** (hue/observe, 右):
-And besides, experience isn't only addition. There are things a person notices by spending ten years in a single town that someone who has been to ten countries does not. There are books whose meaning changes, in a different place in your life, when you reread the one volume, beyond what someone who has read a hundred gets. Experience, more often than the count, is about how it takes effect later.
+And besides, experience isn't only addition. There are things a person notices by spending ten years in a single town that someone who has been to ten countries does not. And there are books that, reread, change their meaning at a different place in your life -- more than a hundred books read once can ever give you. Experience, more often than the count, is about how it takes effect later.
 
 [テロップ: "Instructions for Practical Living", 種別=しおり]
 **Ou** (ou/normal, 右):
