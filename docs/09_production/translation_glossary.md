@@ -79,7 +79,7 @@
 | 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
 |---|---|---|---|---|
 | この物語で語られたことを、まず疑え | Question everything this story has told you, first of all. | 確定 | non_negotiable_rules（エンディング文言・固定） | 2026-12-19 kako-jun 確定。act4-08 の英訳ではこの文言を使う |
-| すっきりした（せおの定型） | Somehow, I feel clear now.（暫定使用中） | **要判断** | character_bible 感情アーク / act1-01 訳出（Issue #10） | 決め台詞級の定型。act1-01 では左記の暫定訳を使用。代替案: "Somehow, it all feels clearer now." 確定は kako-jun |
+| すっきりした（せおの定型） | Somehow, I feel clear now. | 確定 | character_bible 感情アーク / act1-01 訳出（Issue #10） | 決め台詞級の定型。2026-12-19 kako-jun 確定（暫定訳をそのまま格上げ）。変形は主語（セオ自身）と体の感覚を保つ: 感嘆形は "I feel clear!"、否定形は "I don't feel clear."。不採用: "Somehow, it all feels clearer now."（clearer が視覚比喩寄り）/ "That clears things up."（体の軽さが消える） |
 | 題の副題区切り `〜副題〜` | `Title: Subtitle`（コロン） | 確定 | PR #9 / STORY_TITLES_EN | 本編28題は names.ts に確定訳あり（脚本 frontmatter の title もこれに一致させる） |
 | 業の題 | `I …` の一人称文 | 確定 | Issue #8 / THEME_TITLES_EN（38題確定） | ハブの選択肢テキストもこれを使う |
 | ティータイムの題・相談文 | TEA_TIME_EN の各行 | 確定 | names.ts（公開17題＋待機分） | 新規公開時はここへ先に訳を足す運用 |
@@ -123,7 +123,7 @@
 
 | 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
 |---|---|---|---|---|
-| なんだか、すっきりした | Somehow, I feel clear now. | 要判断 | §4 の定型行と同一項目 | 定型としての確定は kako-jun。本話では暫定使用 |
+| なんだか、すっきりした | Somehow, I feel clear now. | 確定 | §4 の定型行と同一項目 | 2026-12-19 kako-jun 確定（§4 の定型と同時）。本話の訳出は確定文言と一致（無変更） |
 | 先達 | guides | 暫定 | act1-01 訳出 | 大げさな "masters" / "sages" を避け、ヴィンチアの軽さを保つ |
 | 連中 | A crowd | 暫定 | act1-01 訳出 | ヴィンチアの砕けた集合名詞。蔑称に寄せない |
 | いい飲み込みだ | You take things in well. | 暫定 | act1-01 訳出 | 素早い理解への褒め。従順さや頭の良さ一般の褒めに広げない |
