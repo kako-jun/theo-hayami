@@ -513,3 +513,63 @@
 | 身をもって試す／身ひとつで | test in your own person / with nothing but his own body | 暫定 | atarimae__ou 訳出 | 本話の核。後者はヴィンチアの紹介 |
 | いちばん小さく試す | test it in the smallest way | 暫定 | atarimae__ou 訳出 | 既出「一番小さく動け = Move in the smallest way」（第1バッチ節）と同系。「動けば、わかる」は ai__ou 既出形 Act, and you will understand に一致 |
 | きみの竹 | your bamboo | 暫定 | atarimae__ou 訳出 | 本話の結論句 |
+
+### free/ 第4バッチ・同調（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 同調（主題語） | Conformity（見出し）／going along with others（台詞内） | 暫定 | free 訳出（Issue #38） | 見出し Conformity。hub douchou-menu 独白 "how they see going along with others"・THEME_TITLES_EN "I keep going along with others" と役割分担。aristo ヴィンチア結びの「同調じゃない」も conformity |
+| （周りに）合わせる | go along with others／match | 暫定 | douchou 全話訳出 | 人には go along、音叉・声には match（kantia）と文脈で分ける。「周りに合わせる」= go along with everyone around one |
+| 通念 | an "accepted opinion" | 暫定 | douchou__aristo 訳出 | 『トピカ』の endoxa を術語化せず、原文の定義（広く受け入れられた見解）のまま平易に |
+| 勝ち名乗り | the winner's announcement | 暫定 | douchou__aristo 訳出 | 比喩を直訳保持。セオの「結論ってこと？」が受け皿 |
+| 借り着 | borrowed clothes | 暫定 | douchou__aristo 訳出 | 「一着ずつ」は one garment at a time |
+| 寸法 | measurements | 暫定 | douchou__aristo 訳出 | サイズ = size と原文の語で書き分け |
+| 吟味 | examine（what it means to examine） | 暫定 | douchou__aristo 訳出 | |
+| 観察家（ヴィンチアの紹介） | the observer | 暫定 | douchou__aristo 訳出 | 能力 Observation と同系 |
+| 理屈屋（ヴィンチアの紹介） | the man of logic | 暫定 | douchou__kantia 訳出 | |
+| 共通感覚 | "common sense" | 暫定 | douchou__kantia 訳出 | カント sensus communis の標準訳。多数決との対比が話の核 |
+| 多数派／多数決／頭を数える／頭数 | majority／majority vote／count heads／a head count | 暫定 | douchou__kantia 訳出 | |
+| 共有可能 | can be shared | 暫定 | douchou__kantia 訳出 | 共有可能性も動詞句で受け、shareability と名詞術語化しない |
+| 合唱／音叉／和音 | choir／tuning fork／harmony | 暫定 | douchou__kantia 訳出 | kantia の核比喩一式 |
+| 基準 | the standard | 暫定 | douchou__kantia 訳出 | |
+| 揃う／合っている | align／be in tune | 暫定 | douchou__kantia 訳出 | 「揃っていることは、合っていることの証明にはならない」は音楽側の in tune（正しい = right とは別に立て済み） |
+| すうすう寒い（胸） | cold, as if a draft were passing through／drafty | 暫定 | douchou__kantia 訳出 | セオの触覚・温度語彙として保持 |
+| 流木 | driftwood | 暫定 | douchou__hegru 訳出 | hegru の核比喩 |
+| 流れ（川・人の） | current | 暫定 | douchou__hegru 訳出 | |
+| 習わし／（自由の）中身 | customs／substance | 暫定 | douchou__hegru 訳出 | 「自由は中身をもつ」も have substance で統一 |
+| 預ける／引き受ける | hand oneself over／take it upon oneself | 暫定 | douchou__hegru 訳出 | 流木と泳ぐ人の対。再帰形で主体が自身であることを保持 |
+| 悪者にする | make … into the villain | 暫定 | douchou__hegru 訳出 | |
+| 粒／段／層／仕分け | grain／level／layer／sorting | 暫定 | douchou__dekaris 訳出 | 砂粒 = grains of sand。particle / corpuscle と術語化しない。段と層を原文どおり分ける |
+| 機械の仕業／機械的に | the work of a machine／mechanically | 暫定 | douchou__dekaris 訳出 | |
+| 居場所 | where I belong | 暫定 | douchou__dekaris 訳出 | 「ここが自分の居場所だ」の引用内 |
+| 薄ら寒くなる | grow chilly inside | 暫定 | douchou__dekaris 訳出 | |
+| 違う色のこと | something of a different color | 暫定 | douchou__dekaris 訳出 | 比喩を保持 |
+| 足の裏がふわふわする | the soles of my feet feel floaty | 暫定 | douchou__dekaris 訳出 | |
+| 肩の力が抜ける | the tightness in my shoulders slips away | 暫定 | douchou__dekaris 訳出 | |
+| 流される | be swept along | 暫定 | douchou__spino 訳出 | 水の比喩（押される pushed との対）を保つため going along と書き分け |
+| 自分の色／同じ色になる | one's own color／become the same color | 暫定 | douchou__spino／douchou__hue 訳出 | 両話共通の核比喩 |
+| うつる（あくび・感情） | catch | 暫定 | douchou__spino 訳出 | 写す = copy と書き分け。うつる／写る の語呂は英語で再現できず意味のみ保持 |
+| 写し取る／写されている | copy／it is being copied in you | 暫定 | douchou__spino 訳出 | セオの反復は "having it copied in me" |
+| 立ち上がる（感情が） | rise up (inside you) | 暫定 | douchou__spino 訳出 | spino の核表現、反復も同形 |
+| 一拍おく | pause for one beat | 暫定 | douchou__spino 訳出 | spino 結論の動作、2回同形 |
+| つられる | be drawn in | 暫定 | douchou__spino 訳出 | あくびの catch とは文脈で分けた |
+| 黙約 | convention | 暫定 | douchou__hue 訳出 | ヒューム標準訳。「約束じゃない、黙ってる約束」= "It is not a promise; it is a promise in silence" |
+| 踏んだ跡／跡を踏む／道を固める | footprints／step in the footprints／firm up the road | 暫定 | douchou__hue 訳出 | hue の核比喩一式 |
+| 孤独の反対側 | the opposite side of loneliness | 暫定 | douchou__hue 訳出 | hue 結論句 |
+| 日和見 | waiting to see which way the wind blows | 暫定 | douchou__makiya 訳出 | 後段の風向きの比喩と連動。名詞・動詞句とも同句で統一 |
+| 旗を立てる／伏せる | raise a flag／lay a flag flat | 暫定 | douchou__makiya 訳出 | 立てた旗 = a raised flag、伏せた旗 = a flag laid flat。旗 = a flag は既出 |
+| どっちつかず | on neither side／take neither side | 暫定 | douchou__makiya 訳出 | |
+| 腰を据える | plant oneself | 暫定 | douchou__makiya 訳出 | 「賭けろ」= place your bet と対 |
+| 中立の旗／陣営／踏む足 | a neutral flag／camps／trampling feet | 暫定 | douchou__makiya 訳出 | |
+| 一番損な賭け | the most losing bet | 暫定 | douchou__makiya 訳出 | 損得 = gain and loss（既出）と同系 |
+| 立場を持つ | having a position | 暫定 | douchou__makiya 訳出 | 目方 = weight と対 |
+| 値踏みする | weigh (the place) up | 暫定 | douchou__makiya 訳出 | |
+| 見限られる | be written off | 暫定 | douchou__makiya 訳出 | |
+| 知行家（ヴィンチアの紹介） | the man of Knowledge and Action | 暫定 | douchou__ou 訳出 | 汎神家 = the man of God or Nature 型。能力名の確定訳を使用 |
+| 門／庭／入り口／列 | gate／garden／entrance／line | 暫定 | douchou__ou 訳出 | ou の核比喩一式。列に並ぶ = line up、列が縮む = the line shortens |
+| 性質（生まれ持った） | a disposition one was born with（複数 dispositions） | 暫定 | douchou__ou 訳出 | 本性 = nature（既出）・性向 = disposition（既出）と原文語の違いを保つため disposition に寄せた |
+| 根機 | innate capacity | 暫定 | douchou__ou 訳出 | 原語併記はせず説明文と併置 |
+| 心の本体 | the very substance of the mind | 暫定 | douchou__ou 訳出 | 本体 = the original（写し身との対、既出）とは別用法として分けた |
+| 師／弟子 | teacher／disciples | 暫定 | douchou__ou 訳出 | 性別不明の第三者のため they／名詞反復で受ける |
+| 半歩 | half a step | 暫定 | douchou__ou 訳出 | 一番小さく動け（既出）と連動 |
+| 窮屈（心の） | cramped | 暫定 | douchou__ou 訳出 | |
