@@ -161,3 +161,14 @@
 | すべてに答えてくれる本 | a book that answers everything | 暫定 | act2-01 訳出（Issue #15） | 原文どおり名指しではなく描写のまま訳す。『答えの本／完全なる答えの本』の呼称判断（§1・要判断）には触れていない |
 | 岸 | the shore | 暫定 | act2-02 訳出（Issue #15） | スピノの残像の台詞「岸へ来る」。スピノの海の比喩の核として統一 |
 | 名札（比喩用法） | labels | 暫定 | act2-02 訳出（Issue #15） | 「どの名札も、今のきみには強すぎる」は言葉のレッテルとしての比喩用法。物理的な名札は nameplate（act1 節）で使い分ける |
+
+### act3-01（Issue #15）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 標本箱 | a specimen box | 暫定 | act3-01 訳出（Issue #15） | アリストの標本箱 |
+| 測量線 | measuring lines | 暫定 | act3-01 訳出（Issue #15） | カンティアの線。act2-03 の「細い線」= a thin line とは原文の語で使い分ける |
+| 対立 | opposition | 暫定 | act3-01 訳出（Issue #15） | ヘグルの残像の台詞。弁証の標準語として |
+| 境界 | a boundary | 暫定 | act3-01 訳出（Issue #15） | カンティアの境界。「壁じゃなく縁」の縁は the rim |
+| 規則 | a rule | 暫定 | act3-01 訳出（Issue #15） | 題 "The Rule of Vanishing"（names.ts）と一致させる |
+| 有論（『大論理学』の部表記） | The Doctrine of Being | 暫定 | act3-01 しおりテロップ訳出（Issue #15） | Science of Logic 第一巻の標準英題。テロップは §5 の確定ルールどおり標準英題＋部表記で手で反映した（『純粋理性批判』= "Critique of Pure Reason" も同様） |
