@@ -332,3 +332,23 @@
 | 友愛 | friendship | 暫定 | farewell 訳出（Issue #31） | 『ニコマコス倫理学』VIII・IX の philia の標準訳 |
 | 性向 | disposition | 暫定 | farewell 訳出（Issue #31） | 友愛・恐れの育ち方を指すアリストテレス用語の標準訳 |
 | 承認（ヘグル） | recognition | 暫定 | farewell 訳出（Issue #31） | 『精神現象学』の Anerkennung の標準訳 |
+
+### ティータイム PR-2（Issue #31）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 良知 | innate knowledge | 暫定 | ai-job／confession 訳出（Issue #31） | 陽明学の標準英訳 liangzhi の一般形。オウの核語 |
+| 事上磨錬 | polishing yourself on actual affairs | 暫定 | ai-job 訳出（Issue #31） | 『伝習録』の実践語。直訳寄りに保持 |
+| 自前の武器／借り物の武器 | your own arms / borrowed arms | 暫定 | ai-job 訳出（Issue #31） | 『君主論』の自軍／傭兵・援軍の arms の語彙に寄せた |
+| 人格は価格を持たない | A person has no price | 暫定 | ai-job 訳出（Issue #31） | カントの尊厳／価格の対比の標準形 |
+| 十分に知る | to know adequately | 暫定 | media-agitation 訳出（Issue #31） | スピノザの adequate な認識の標準語 |
+| あおり（本文中の名詞） | agitation | 暫定 | media-agitation 訳出（Issue #31） | 題・見出しは TEA_TIME_EN 正本（stirring people up）に従い、本文の名詞は agitation で統一 |
+| 一次情報／伝聞 | firsthand information / hearsay | 暫定 | media-agitation 訳出（Issue #31） | デカリスの手順の対語 |
+| 床（温度の下限の比喩） | the floor | 暫定 | temperature 訳出（Issue #31） | 本話の核比喩。壁 = wall と原文どおり使い分け。ohako-dekaris の比喩の「地面」= "ground"（引用符付き）とは原文の語が異なる |
+| 思慮 | practical wisdom | 暫定 | confession 訳出（Issue #31） | 『ニコマコス倫理学』VI の phronesis の標準訳 |
+| 徳の友愛 | friendship of virtue | 暫定 | confession 訳出（Issue #31） | philia の標準的区分名。友愛 = friendship（PR-1 節）の複合形 |
+| 精神（ヘグルの用語） | spirit | 暫定 | ai-extinction 訳出（Issue #31） | 『精神現象学』の Geist の標準訳 |
+| 他律 | heteronomy | 暫定 | ai-extinction 訳出（Issue #31） | カントの標準用語。autonomy の対語 |
+| 人格 | personhood | 暫定 | ai-extinction 訳出（Issue #31） | カント文脈の標準語 |
+| 場の違い | a difference of setting | 暫定 | unpersuadable 訳出（Issue #31） | 三分類の第三項。場所でなく会話の枠組みの違いとして |
+| 受動／能動（スピノ） | passive / active | 暫定 | unpersuadable 訳出（Issue #31） | 『エチカ』の感情論の標準対語 |
