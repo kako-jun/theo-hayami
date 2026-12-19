@@ -11,7 +11,7 @@ title: "I want revenge"
 [待機: 表示完了]
 
 **Vincia** (vincia/observe, 右):
-Oh, Theo. Today you wear the face of someone with a fist clenched, not knowing where to bring it down. What someone did to you, you want to give back whole. Deep in your chest, it stays hot and hard. Try letting the man of Knowledge and Action over there hear it. He is a man who does not mistake where the enemy is.
+Oh, Theo. Today you wear the face of someone with a fist clenched, not knowing where to bring it down. What someone did to you, you want to give back whole -- Deep in your chest, it stays hot and hard. Try letting the man of Knowledge and Action over there hear it. He is a man who does not mistake where the enemy is.
 
 **Theo** (theo/angry, 左):
 …Yes. At night, alone in my room, I keep remembering only what that person did to me. The center of my chest goes tight, cold and hard. I cannot forgive them. By the same amount -- no, more than that -- I want to pay them back. When I think that, my fingertips tingle, and I can sleep even less.
@@ -24,7 +24,7 @@ Not so hard…? But what do I do with this feeling that cannot forgive? If I do 
 
 [テロップ: "Instructions for Practical Living", 種別=しおり]
 **Ou** (ou/firm, 右):
-There. Listen well. To break the bandits in the mountains is easy. What is hard is to break the bandit in the heart, the one whispering in your chest, "Pay it back, pay it back," without end. The enemy you are truly struggling with is not in the mountains outside. It is that voice in your chest, the one that will not let you sleep, night after night.
+There. Listen well. To break the bandits in the mountains is easy. What is hard is to break the bandit in the heart, the one that keeps whispering in your chest, "Pay it back, pay it back". The enemy you are truly struggling with is not in the mountains outside. It is that voice in your chest, the one that will not let you sleep, night after night.
 
 **Theo** (theo/notice, 左):
 The bandit… in the heart. The voice whispering in my chest… All this time, I thought that person outside was the only enemy. But what tingles, and hardens, and torments me is…
@@ -36,7 +36,7 @@ The desire for revenge inside you yourself. A bandit in the mountains, struck, v
 …Then where I point the sword is not at that person outside, but…
 
 **Ou** (ou/firm, 右):
-At that bandit inside your chest. Turn the tip of the sword back, not toward the mountains outside, but toward your own chest. I know it is hard. Far more formidable than cutting down an enemy outside. But only one who breaks through there truly melts the lump, and can sleep again.
+At that bandit inside your chest. Turn the tip of the sword back, not toward the mountains outside, but toward your own chest. I know it is hard. Far more formidable than cutting down an enemy outside. But only one who breaks that bandit truly melts the lump, and can sleep again.
 
 **Theo** (theo/think, 左):
 But… how do I turn it back? A feeling does not stop just because I mean to stop it.

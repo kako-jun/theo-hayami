@@ -18,13 +18,13 @@ In a deal, that person deliberately saddled me with something shoddy. Every time
 
 [テロップ: "The Prince", Ch. 8, 種別=しおり]
 **Makiya** (makiya/firm, 右):
-Hmph. Slowly and steadily, is it. --Listen, I will teach you one thing. If you are serious about paying them back, do it once and be done. Revenge that drags on is the worst move there is. It does not work, and every time you repeat it, the noose around your own neck tightens.
+Hmph. Slowly and steadily, is it. --Listen, I will teach you one thing. If you are serious about paying them back, do it once and be done. Revenge that drags on is the worst move there is. It does not work, and every time you repeat it, it tightens around your own neck.
 
 **Theo** (theo/think, 左):
 Once…? But once will not settle it for me. For all the times it was done to me, if I do not pay it back again and again, it will not balance, will it?
 
 **Makiya** (makiya/explain, 右):
-Balance, is it. I have watched struggles for power for a long time. A short blow that cuts it off in one stroke silences the other side. But petty, drawn-out retaliation does the opposite. With every blow, it kindles the resentment in the other person anew. The side that was struck has no time even to forget. Next it is our turn, they think, and they keep sharpening the blade.
+Balance, is it. I have watched struggles for power for a long time. A short blow that cuts it off in one stroke silences the other side. But piecemeal, drawn-out retaliation does the opposite. With every blow, it kindles the resentment in the other person anew. The side that was done to has no time even to forget. Next it is their turn, they think, and they keep sharpening the blade.
 
 **Theo** (theo/surprised, 左):
 Resentment… anew? Every time I pay them back, something in the other person catches fire again?
@@ -54,7 +54,7 @@ That will do. --But do not mishear me.
 Huh…?
 
 **Makiya** (makiya/explain, 右):
-"End it in one stroke" does not mean you must do it. The cheapest settlement is to light no fire at all. Do not pay them back; turn that strength toward your own road ahead instead. Live watching from afar while the other person stamps their feet -- if that works, that is the finest revenge. Whether to lay a hand on them at all, measure that by gain and loss too. The strength to unclench a hardened fist is fine virtù, too.
+"End it in one stroke" does not mean you must do it. The cheapest settlement is to light no fire at all. Do not pay them back; turn that strength toward what lies ahead for you instead. Live watching from afar while the other person stamps their feet in frustration -- if that works, that is the finest revenge. Whether to lay a hand on them at all, measure that by gain and loss too. The strength to unclench a hardened fist is fine virtù, too.
 
 [選択]
 - Ask another resident the same question → fukushuu-menu

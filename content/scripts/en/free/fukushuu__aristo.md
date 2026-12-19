@@ -11,7 +11,7 @@ title: "I want revenge"
 [待機: 表示完了]
 
 **Vincia** (vincia/observe, 右):
-Well, Theo. Today you have the look of someone biting down on your back teeth. As much as was done to you, you want to do back to the other person -- that is the face. The observer beside us has a habit of putting things back onto shelves in order. Have him sort out for you what it is you really want.
+Well, Theo. Today you have the look of someone biting down on your back teeth. As much as was done to you, you want to do back to the other person -- that is the face. The observer beside us has a habit of putting things back onto shelves in order. Have him separate out for you what it is you really want.
 
 **Theo** (theo/angry, 左):
 The job I was in charge of -- I finished it, and that person presented it as their own achievement. It was so frustrating, and I just can't forgive them. I keep thinking I want to make them hurt just as much -- no, more. That way, surely, I would feel clear.
@@ -45,7 +45,7 @@ Exactly. It only tilts the other way. And do not mix this up. Cutting their side
 That is how I see it. Cutting the other person down is a hand that deepens the tilt. Returning the balance is another hand -- a hand that fills your side back up. Take back what can be taken back, and what will not return, fill in yourself. That way takes far more effort. But that alone is the only way to straighten a tilted ledger.
 
 **Theo** (theo/soften, 左):
-…Not cutting down, but returning. Not their pan, but looking at my pan. Somehow, the strength in my back teeth has slipped away. What I wanted to do was return to straight.
+…Not cutting down, but returning. Not their pan, but looking at my pan. Somehow, it feels as if the strength in my back teeth has quietly slipped away. What I wanted to do was return to straight.
 
 **Vincia** (vincia/soften, 右):
 Returning the balance, hm. --Nice, Theo. Just one thing from me. When you don't know how to return it, you don't have to shoulder it alone. To straighten a tilt, surprisingly, you can borrow the hands around you too. Before hurrying to cut, first look at who can return the pan.

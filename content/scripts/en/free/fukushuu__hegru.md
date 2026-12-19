@@ -11,7 +11,7 @@ title: "I want revenge"
 [待機: 表示完了]
 
 **Vincia** (vincia/observe, 右):
-Well, Theo. That fist of yours keeps opening and closing. You want to return exactly the amount that was done to you -- that is the gesture. Just right: throw it at the dialectician over there. For telling apart the hand that ends things from the hand that keeps them from ending, this man is the hottest of all.
+Well, Theo. That fist of yours keeps opening and closing. You want to return exactly the amount that was done to you -- that is the gesture. Just right: throw it at the dialectician over there. For telling apart the hand that ends things from the hand that keeps them from ending, no one burns hotter over it than this man.
 
 **Theo** (theo/angry, 左):
 A kid in my class made a laughingstock of me in front of everyone. So I want to return the same amount. An eye for an eye, right? I thought that way it would balance, and end. And yet the more I think about it, the heavier my chest gets. Would it really end with this?
@@ -26,7 +26,7 @@ A chain…? Not ending it, but connecting it onward?
 That's it! You pay back. Then the other person feels, "I was done to," and now wants to pay back in turn. Another link. Your revenge calls forth the other person's revenge. Each time you strike, an eye for an eye, the chain, far from balancing -- grows longer, one link at a time.
 
 **Theo** (theo/surprised, 左):
-Ah…. That's true, that kid surely doesn't think they were in the wrong. If I return it, now that kid will… come for me. It doesn't end. The links just keep coming.
+Ah…. That's true, that kid surely doesn't think they were in the wrong. If I return it, now that kid will… me. It doesn't end. The links just keep coming.
 
 [テロップ: "Elements of the Philosophy of Right", 種別=しおり]
 **Hegru** (hegru/explain, 右):
@@ -36,7 +36,7 @@ You noticed! Words I read long ago say this: "Private revenge itself becomes a n
 How…. I mustn't strike back, but I hate leaving it as it is, too.
 
 **Hegru** (hegru/firm, 右):
-Then I shall say it. What stops the chain is not a stronger blow. Transfer it over. Move the "paying back" in your hand, gently, onto a single scale that holds for everyone, not yours alone. From retaliation for me, to judgment for everyone. The same weight, but the place it rests changes. On the scale, it no longer becomes a new violation.
+Then I shall say it. What stops the chain is not a stronger blow. Transfer it over. Move the "paying back" in your hand, gently, onto a single scale that holds for everyone, not yours alone. From retaliation for oneself, to judgment for everyone. The same weight, but the place it rests changes. On the scale, it no longer becomes a new violation.
 
 **Theo** (theo/notice, 左):
 A scale…. In my hand, the links increase. But put it on everyone's scale…?

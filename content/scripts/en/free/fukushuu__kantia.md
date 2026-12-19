@@ -17,13 +17,13 @@ Oh, Theo. That fist of yours shows no sign of opening. "I was done to, so I do b
 In front of my family, my sibling put the blame on me and was the only one who got away without being scolded. So I want to return the same amount. If you are done to, you do back -- I think that's only natural. Being left having taken it is unfair. Inside me, something is hot, and hard, and won't move at all.
 
 **Kantia** (kantia/firm, 右):
-Wait. First, let us make the contents of that word clear. Proceed with things mixed up, and the talk twists. --You have just spoken one rule. "If done to, do back." I call that a maxim. The decision deep inside by which you determine your own actions. And whether that maxim is right can be tested with one question. Even if it became a law everyone follows, would it still hold -- ask only that.
+Wait. First, let us make the contents of that word clear. Proceed with things mixed up, and the talk twists. --You have just spoken one rule. "If done to, do back." I call that a maxim. The inner rule by which you determine your own actions. And whether that maxim is right can be tested with one question. Even if it became a law everyone follows, would it still hold -- ask only that.
 
 **Theo** (theo/think, 左):
 Everyone's…? If my rule became everyone's rule…? But I just want to pay back that person who treated me terribly.
 
 **Kantia** (kantia/explain, 右):
-Let us see that in an image. --Picture two mirrors set facing each other. Light a flame on one side, and that light is reflected in the facing mirror. The reflected light reflects back into the original mirror. So the images continue endlessly, deeper and deeper. No one can erase them. --Your "do back" is this. Your one blow is reflected in the other person, and their return is reflected in you. Where does that back-and-forth stop?
+Let us see that in an image. --Picture two mirrors set facing each other. Light a flame before one of them, and that light is reflected in the facing mirror. The reflected light reflects back into the original mirror. So the images continue endlessly, deeper and deeper. No one can erase them. --Your "do back" is this. Your one blow is reflected in the other person, and their return is reflected in you. Where does that back-and-forth stop?
 
 **Theo** (theo/sad, 左):
 …It doesn't stop. Return once, and the other person returns it, and then again I…. The depths of the mirrors just continue. Like a cold corridor stretching on forever.

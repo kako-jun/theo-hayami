@@ -659,7 +659,7 @@
 | 日本語 | English | 状態 | 根拠・備考 |
 |---|---|---|---|
 | 復讐（主題語） | Revenge（見出し）／revenge（台詞内） | 暫定 | free 訳出（Issue #38）。見出し Revenge。en hub fukushuu-menu 独白 "how they see revenge"・title "I want revenge"（THEME_TITLES_EN）と役割分担 |
-| 仕返し／やり返す | paying back／pay back・do back（動詞）／revenge（主題名詞として提示する箇所） | 暫定 | fukushuu 全話訳出。行為としての反復核語は paying back（dekaris・hegru）、「やられたら、やり返す」= "If done to, do back" で kantia/hegru の反復を統一。spino・hue・makiya で主題名詞として提示する箇所は revenge（ja title「仕返ししたい」= "I want revenge" のサイト正本とも一致）。復讐心 = the desire for revenge（spino・ou。術語化せず原文の定義のまま） |
+| 仕返し／やり返す | paying back／pay back・do back（動詞）／revenge（主題名詞として提示する箇所） | 暫定 | fukushuu 全話訳出。行為としての反復核語は paying back（dekaris・hegru の結論部）、「やられたら、やり返す」= "If done to, do back" は kantia の定型（hue は Done to, you pay it back）。主題名詞として提示する箇所（spino・hue・makiya、および hegru の引用・結論部と dekaris 冒頭）は revenge（ja title「仕返ししたい」= "I want revenge" のサイト正本とも一致）。復讐心 = the desire for revenge（spino・ou。術語化せず原文の定義のまま） |
 | 報復 | retaliation | 暫定 | fukushuu__kantia／fukushuu__hegru／fukushuu__makiya 訳出。復讐・仕返しと原文の語で書き分け。「報復は連鎖する」= Retaliation chains on |
 | 恨み | resentment | 暫定 | fukushuu__hegru／fukushuu__makiya 訳出。両話で統一。「ボクの恨み」= "my resentment"、「恨みを新しく焚きつける」= kindle the resentment anew |
 | 奥歯を噛む／奥歯の力 | biting down on one's back teeth／the strength in my back teeth | 暫定 | fukushuu__aristo 訳出。冒頭と結びの身体感覚を対で統一。makiya の「奥歯を噛みしめる」= grind one's back teeth |
@@ -668,7 +668,7 @@
 | 傾く／傾き | tilt | 暫定 | fukushuu__aristo 訳出。本話の核 |
 | 帳尻／釣り合い | balance | 暫定 | fukushuu__aristo／fukushuu__spino／fukushuu__makiya 訳出。帳簿 = ledger（既出）・皿 = pan と一式。「帳尻を合わせる」= settling the accounts、「釣り合わせたい」= make it balance |
 | 均衡 | equilibrium | 暫定 | fukushuu__aristo 訳出。釣り合い = balance と原文の語で書き分け |
-| 削る（相手の側を） | cut (the other side) down | 暫定 | fukushuu__aristo 訳出。反復核語を同一形で統一。spino の力・静けさを削るは whittle down と対象で分ける |
+| 削る（相手の側を） | cut (the other side) down | 暫定 | fukushuu__aristo 訳出。反復核語は cut down（皿を削る1箇所のみ shave the lower pan）。spino の力・静けさを削るは whittle down と対象で分ける |
 | 骨が折れる | takes far more effort | 暫定 | fukushuu__aristo 訳出 |
 | 格率 | maxim | 暫定 | fukushuu__kantia 訳出。カント標準訳 |
 | 万人の従う法／万人の法 | a law everyone follows／a law for everyone | 暫定 | fukushuu__kantia 訳出。universal law と術語化せず原文の言い換えのまま |
@@ -676,23 +676,23 @@
 | 不正には、正しく報いる | Answer injustice with what is right | 暫定 | fukushuu__kantia 訳出。格率の例として引用符付き |
 | 目には目を | an eye for an eye | 暫定 | fukushuu__hegru 訳出。反復3回とも同形 |
 | 鎖／輪 | chain／link | 暫定 | fukushuu__hegru 訳出。輪 = link は atarimae__dekaris 既出と同系 |
-| 私的な仕返し／私的な報復 | private striking back／private retaliation | 暫定 | fukushuu__hegru 訳出。結論部は原文どおり private retaliation |
+| 私的な仕返し／私的な報復／私的な殴り返し | private revenge／private retaliation／private striking back | 暫定 | fukushuu__hegru 訳出。引用部は private revenge、結論部は原文どおり private retaliation、「私的な殴り返し」は private striking back |
 | 侵害 | violation | 暫定 | fukushuu__hegru 訳出。「新しい侵害」= a new violation |
-| 載せ替える | transfer over | 暫定 | fukushuu__hegru 訳出。本話の結論動作、反復も同形 |
+| 載せ替える | transfer over | 暫定 | fukushuu__hegru 訳出。本話の結論動作（transfer it over／transferred onto 等、構文で変形） |
 | 秤／裁き | scale／judgment | 暫定 | fukushuu__hegru 訳出。「皆の秤」= everyone's scale、「皆のための裁き」= judgment for everyone |
 | 尺度（皆の） | everyone's measure | 暫定 | fukushuu__hegru 訳出。秤 = scale と原文の語で書き分けるため measure（aseri__dekaris の尺度 = scale とは文脈で分ける） |
 | 六つの大本の情念 | the six root passions | 暫定 | fukushuu__dekaris 訳出。原初の情念 = primitive passions（ティータイム PR-3 既出）と原文の語で書き分け |
 | 引き剥がす | tear away | 暫定 | fukushuu__dekaris 訳出。本話の核動作、反復も同形 |
 | 合図（離れろの） | signal ("get away") | 暫定 | fukushuu__dekaris 訳出。結論語 |
-| 秘密をばらされる | my secret was exposed | 暫定 | fukushuu__dekaris 訳出。行為者は they で受け性別を決めない |
+| 秘密をばらされる | my secret was exposed | 暫定 | fukushuu__dekaris 訳出。行為者は友達を指す they で受け性別を決めない |
 | 削る／削られる（力・静けさ） | whittle down／be whittled down | 暫定 | fukushuu__spino 訳出。本話の核動詞。引き算は足し算にならない = Subtraction does not become addition |
 | 静けさ | quiet | 暫定 | fukushuu__spino 訳出。結論語「きみの静けさ」= your quiet |
-| 弓／弦／引き絞る／反動 | bow／string／draw tight／recoil | 暫定 | fukushuu__spino 訳出。核比喩一式。ひと張りずつ = one span at a time |
-| 取り立て役 | an enforcer | 暫定 | fukushuu__hue 訳出。取り立てる = collect は既出（fuan__makiya）。「取り立て役に預ける」= leave it with the enforcer |
+| 弓／弦／引き絞る／反動 | bow／string／draw tight／recoil | 暫定 | fukushuu__spino 訳出。核比喩一式。ひと張りずつ = one notch of tension at a time |
+| 取り立て役 | an enforcer | 暫定 | fukushuu__hue 訳出。取り立てる = collect は既出（fuan__makiya）。「取り立て役に預ける」= leave the collecting to the enforcer |
 | 人為的な徳 | an artificial virtue | 暫定 | fukushuu__hue 訳出。ヒューム『人間本性論』III.ii の標準訳 |
 | 生の熱／生のままの自分 | raw heat／one's raw self | 暫定 | fukushuu__hue 訳出。結論部で対にして統一 |
-| 一度で終えろ | end it in one stroke | 暫定 | fukushuu__makiya 訳出。本話の核の命令形、反復も同形 |
+| 一度で終えろ | end it in one stroke | 暫定 | fukushuu__makiya 訳出。本話の核の命令形（初出は do it once and be done、反復は end it in one stroke / End it, once と変形） |
 | 薪をくべる | throw on wood／feed with wood | 暫定 | fukushuu__makiya 訳出。火の核比喩。「薪はもうくべるな」= throw on no more wood |
-| 山の賊／心の賊 | a bandit in the mountains／the bandit in the heart | 暫定 | fukushuu__ou 訳出。本話の核の対。『伝習録』の「山中の賊」「心中の賊」を術語化せず原文のまま |
+| 山の賊／心の賊 | bandits in the mountains／the bandit in the heart | 暫定 | fukushuu__ou 訳出。本話の核の対。『伝習録』の「山中の賊」「心中の賊」を術語化せず原文のまま |
 | 切先を向け直す | turn the tip of the sword back | 暫定 | fukushuu__ou 訳出。結論の動作、反復も同形 |
 | 固まり（胸の） | a lump（cold lump） | 暫定 | fukushuu__ou 訳出。塊 = lump（既出）の応用。「固まりを溶かす」= melt the lump |
