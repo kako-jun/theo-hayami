@@ -95,9 +95,9 @@
 | 訳さないもの | シーンID、ジャンプ先、ディレクティブのキー・資産 slug・表情キー、`[待機: 表示完了]` 等の構文、frontmatter キー | 確定 | 同上 |
 | 訳すもの | セリフ本文、場面見出しの表示部、title、選択肢テキスト、テロップ表示文（話者行の太字名は下のキャラ名の専用行が例外で、訳さない） | 確定 | 同上 |
 | 冒頭演出ブロック | `[背景:]`→`[待機: 表示完了]`→`[登場: セオ]`→`[待機: 表示完了]` の順を変えない | 確定 | scripts.seo-wait.test.ts（不変条件） |
-| 脚本内のキャラ名（`[登場:]` の表示名・話者行の太字名） | **言語間で同一のキーのまま据え置く**（セオ／ヴィンチア等を訳さない）。台詞本文の中で名前で呼びかける箇所（例: ヴィンチアの "Theo, this place has guides…"）は通常の本文として訳す | 暫定 | Issue #10 で実測して確定した運用。根拠は次の2点: (1) script-parity の skeleton は Enter の `character` を構造として比較する（Dialog の話者名は対象外だが Enter は対象）ため、訳すと parity が落ちる。(2) ランタイムはキャラを名前文字列でキー管理し、Enter 名と話者名が食い違うと立ち絵と話者が別キャラになる。さらに novel 形式ではエントリの `protagonist` と名前で照合して役割配置を決めるため、en エントリが無い現状（ja hub の `protagonist: "セオ"` が効く）では名前だけ訳すと配置も壊れる。表示名の英訳は、name-name #1254（parity の Enter character 除外）が解決し、en エントリで `protagonist` を訳名にするバッチと同時に、全 en 脚本で一斉に行う |
+| 脚本内のキャラ名（`[登場:]` の表示名・話者行の太字名） | **言語間で同一のキーのまま据え置く**（セオ／ヴィンチア等を訳さない）。台詞本文の中で名前で呼びかける箇所（例: ヴィンチアの "Theo, this place has guides…"）は通常の本文として訳す | 暫定 | Issue #10 で実測して確定した運用。根拠は次の2点: (1) script-parity の skeleton は Enter の `character` を構造として比較する（Dialog の話者名は対象外だが Enter は対象）ため、訳すと parity が落ちる。(2) ランタイムはキャラを名前文字列でキー管理し、Enter 名と話者名が食い違うと立ち絵と話者が別キャラになる。さらに novel 形式ではエントリの `protagonist` と名前で照合して役割配置を決めるため、en エントリが無い現状（ja hub の `protagonist: "セオ"` が効く）では名前だけ訳すと配置も壊れる。表示名の英訳は、name-name #1254（parity の Enter character 除外）が解決し、en エントリで `protagonist` を訳名にするバッチと同時に、全 en 脚本で一斉に行う。備考: en hub を Issue #24 で作成し、同運用で脚本内のキャラ名は日本語のまま据え置いた（#1254 マージ待ち） |
 | `[登場:]`・話者行の位置語 `左`/`右` | 日本語のまま据え置く（act1-01 で採用。エンジン構文の一部として無訳。parity の skeleton でも position として比較される） | 暫定 | Issue #10（act1-01） |
-| hub の `protagonist` 値 | en エントリを作るバッチで `"Theo"` にするのが本筋（キャラ名の英訳と同時でなければならない。上行参照）。それまでは ja hub の `"セオ"` が en 再生にも効く前提で、キャラ名キーを日本語に揃える | **要判断** | hub 未訳のため保留（Issue #10／name-name #1254） |
+| hub の `protagonist` 値 | en エントリを作るバッチで `"Theo"` にするのが本筋（キャラ名の英訳と同時でなければならない。上行参照）。それまでは ja hub の `"セオ"` が en 再生にも効く前提で、キャラ名キーを日本語に揃える | **要判断** | en hub は Issue #24 で作成済み。ただし protagonist を `"Theo"` にする判断はキャラ名の英訳と同時でなければならず、name-name #1254 のマージ待ちのため保留中。そのため en hub の protagonist・表示名は日本語のまま据え置いている |
 | parity | en/ は ja/ と構成一致（ファイル単位）。en に無いファイルは ja fallback で可、en だけの孤立ファイルは不可 | 確定 | name-name #1249 script-parity |
 | 読むページの言語受け渡し | ReaderFrame が iframe 生成時に現在の表示言語（`documentLocale()`）を `?lang=` で name-name に渡す。英訳済み脚本のあるページでは「英訳準備中」案内を出さない（`hasEnglishScript` 判定は `content/scripts/en/` の同相対パスの実在） | 確定 | Issue #10 |
 | しおりテロップ（`[テロップ: 『著作名（よみがな）』章節, 種別=しおり]`） | 英語脚本では著作名を**サイト既存の標準英語題名**（`src/i18n/citations.ts` の対応）で書き、よみがなは付けない。章節表記は §4 の英語標準形（`Part I` / `Book I, Ch. 7` 式）に合わせる。テロップ行は `scripts/apply-citations.mjs` が日本語脚本（`content/scripts/ja`）にだけ自動挿入する仕組みで英語脚本は対象外のため、英訳バッチでは対応する日本語脚本のテロップの位置と内容を確認し、英語脚本側へ手で反映する（act1-01 にはテロップ無し。本編では act3 から出現）。今後の全バッチ、特に act3 以降に適用する | 確定 | kako-jun 判断 2026-12-19 / apply-citations.mjs（ja のみ対象） |
@@ -253,3 +253,24 @@
 | 影の図書館からの卒業 | a graduation from the Shadow Library | 暫定 | act4-08 訳出（Issue #19） | |
 | 言い方 | the way you put things | 暫定 | act4-08 訳出（Issue #19） | 「〜に似てきた」の文脈 |
 | 言葉の使い方 | how to use words | 暫定 | act4-08 訳出（Issue #19） | act4-04〜05 節「使い方 = how to use what they left」と同じ "how to use …" の形で統一（本章は目的語が「言葉」） |
+
+### hub（Issue #24）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| お題を選ぶ（hub 場面見出し） | Choose a question | 暫定 | hub 訳出（Issue #24） | 業（導線）= question（§1・確定）に寄せた見出し形 |
+| 各 *-menu 場面見出し | `{THEME_TITLES_EN の文面}: Who will you ask?` | 暫定 | hub 訳出（Issue #24） | 題部は names.ts THEME_TITLES_EN の文面をそのまま使う |
+| 業の選択肢（38件） | THEME_TITLES_EN の文面を一字一句そのまま | 確定 | `src/i18n/names.ts` THEME_TITLES_EN（サイト正本） | ja の選択順どおりに並べる。脚本側で別訳を作らない |
+| ○○に訊く（選択肢） | Ask {name}（例: Ask Aristo） | 確定 | `src/i18n/ui.ts` themeAskResident の en 正本 `"Ask {name}"`。住人名は names.ts RESIDENT_NAMES_EN | |
+| hub 冒頭独白の3業名 | I'm afraid of disappearing / I envy other people / I keep acting based on what I stand to gain or lose | 確定 | names.ts THEME_TITLES_EN（shi / netami / moke）の文面に寄せた | 独白の文中では文の流れに合わせて並べるが、文面自体は正本どおり |
+| *-menu 独白の定型 | `"{title}" -- this …, who should I ask about it? Depending on the resident, … is/are entirely different.` | 暫定 | hub 訳出（Issue #24） | 38件すべてで構文を揃え、感情・状態と主題の名詞句だけを原文どおりに訳し分ける。原文に無い情報を足さない。be 動詞は主語に合わせる（単数主語は is、複合主語の ikari-menu は are） |
+| 胸のちりちり（netami） | the prickling in my chest | 暫定 | hub 訳出（Issue #24） | 触覚の語彙で受ける。視覚比喩に寄せない |
+| 勘定ぐせ（moke） | the habit of keeping accounts | 暫定 | hub 訳出（Issue #24） | 損得の計算癖。会計用語として断定しない |
+| 板挟み（mujun） | being caught between two sides | 暫定 | hub 訳出（Issue #24） | |
+| 掴めなさ（uso） | the feeling of not being able to get hold of it | 暫定 | hub 訳出（Issue #24） | 本物／偽りの対象を限定しない |
+| 足元のおぼつかなさ（shi） | the unsteadiness under my feet | 暫定 | hub 訳出（Issue #24） | jiyuu の「足元がふわふわする感じ」も the unsteady feeling under my feet で同系に揃えた |
+| 見立て（izon／namake／mie） | how they see … | 暫定 | hub 訳出（Issue #24） | 「捉え方」と同系の "how they see …" で定型内に統一 |
+| 正体（mie／wakeru） | what they take its true nature to be / the true nature of … | 暫定 | hub 訳出（Issue #24） | 断定を強めず、住人ごとの見立ての差として置く |
+| ほどき方（mujun／mayoi） | how they untie … | 暫定 | hub 訳出（Issue #24） | yurushi の「ほどけない恨み」も impossible to untie で同系 |
+| 足踏み（henka／mayoi） | standing in place | 暫定 | hub 訳出（Issue #24） | 両メニューで同語に揃えた |
+| 崩し方（atarimae） | how they break down the obvious | 暫定 | hub 訳出（Issue #24） | 当たり前 = the obvious（THEME_TITLES_EN atarimae と一致） |
