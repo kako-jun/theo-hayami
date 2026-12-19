@@ -466,3 +466,50 @@
 | 汎神家 | the man of God or Nature | 暫定 | aseri__spino 訳出 | ヴィンチアの紹介。能力名の確定訳を使い thought 側 Pantheism と混同しない（第1バッチ判断メモの「能力名を地として置く」と同系） |
 | 心の仕組み | the workings of the mind | 暫定 | aseri__hue 訳出 | ヴィンチアの紹介 |
 | 力の使い方 | how to use power | 暫定 | aseri__makiya 訳出 | ヴィンチアの紹介。「一番冷たく勘定する」= reckons it most coldly |
+
+### free/ 第3バッチ・当たり前（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 当たり前（主題語） | the obvious | 暫定 | free 訳出（Issue #38） | 見出し The Obvious。hub 節「崩し方 = how they break down the obvious」・THEME_TITLES_EN "I can't question the obvious" と一致。可算の個別は a piece of the obvious、述語形は obvious、普通は normal で分ける |
+| 論証 | demonstration | 暫定 | atarimae__aristo 訳出 | アリストテレス標準訳。証す = prove、鎖 = chain of demonstration |
+| 第一原理 | a first principle（複数形 first principles） | 暫定 | atarimae__aristo 訳出 | 本文は単数提示のため a first principle |
+| 知性 | intellect | 暫定 | atarimae__aristo 訳出 | 標準訳 |
+| 見て取る | see and grasp／直に見て取る = grasp directly, at sight | 暫定 | atarimae__aristo 訳出 | apprehend の術語化を避け、セオの反復（"See and grasp…"）まで通る形 |
+| 杭 | stake | 暫定 | atarimae__aristo 訳出 | 本話の核比喩。本物の杭 = a genuine stake、踏み慣れた地面 = ground you have grown used to treading、踏み跡 = footprint と一式 |
+| 整理好き（ヴィンチアの紹介） | the one who loves to sort things out | 暫定 | atarimae__aristo 訳出 | アリストの「分けて並べる」声に寄せた |
+| 対象／前提／土台 | object／premise／foundation | 暫定 | atarimae__kantia 訳出 | 「認識が対象に従う」= cognition follows the object と対で固定。床 = floor は原文の語で書き分け |
+| 受け皿 | a receptacle | 暫定 | atarimae__kantia 訳出 | 心の比喩。像 = image、なぞる = trace |
+| 辻褄が合う | fit together | 暫定 | atarimae__kantia 訳出 | 本話の反復核語を全て fit 系で統一 |
+| コペルニクス的転回 | the Copernican turn | 暫定 | atarimae__kantia 訳出 | 標準訳。観測者 = observer、回す = set … revolving |
+| 心の枠 | the frame of the mind | 暫定 | atarimae__kantia 訳出 | frame of mind（気分）の慣用句と紛らわしいため of the mind と開いた |
+| 几帳面な男（ヴィンチアの紹介） | the meticulous man | 暫定 | atarimae__kantia 訳出 | |
+| いま・ここ・これ | "now, here, this" | 暫定 | atarimae__hegru 訳出 | 語順は原文どおり。器の列挙「これ」「いま」「ここ」も原文順のまま "this," "now," "here" |
+| 意識 | consciousness | 暫定 | atarimae__hegru 訳出 | 標準訳。素朴な確信 = plain certainty、具体的 = concrete |
+| 器 | a vessel | 暫定 | atarimae__hegru 訳出 | 「ただの器だけになる」の核比喩 |
+| 補助線 | an auxiliary line | 暫定 | atarimae__hegru 訳出 | ヴィンチアの幾何比喩をそのまま保持 |
+| 熱い男／熱いほう（ヴィンチアの紹介） | the hot-blooded man／the hot-blooded one | 暫定 | atarimae__hegru 訳出 | 三度の飯より好き = loves … more than his three meals a day と直訳保持 |
+| 枚挙 | enumeration | 暫定 | atarimae__dekaris 訳出 | 標準訳 |
+| 推論／筋道 | inference／reasoning（steps of that reasoning） | 暫定 | atarimae__dekaris 訳出 | 輪 = link、鎖 = chain、段 = step、項目 = item と一式 |
+| 数えるまでもない | not worth counting | 暫定 | atarimae__dekaris 訳出 | 本話の反復核語を同一形で統一。変形「こんなの数えるまでもない」は原文の変形どおり "this doesn't need counting" |
+| 当然のもの／当然なところ | something to be taken for granted／the taken-for-granted places | 暫定 | atarimae__dekaris 訳出 | 当たり前 = the obvious と原文の語で書き分け |
+| 懐疑家（ヴィンチアの紹介） | the doubter | 暫定 | atarimae__dekaris 訳出 | 能力名 Doubt と同系 |
+| 漏れはないか | Is nothing missing? | 暫定 | atarimae__dekaris 訳出 | デカリスの定型詰問として2回とも同形 |
+| 居心地の悪さ | unease | 暫定 | atarimae__spino 訳出 | |
+| 認識（伝え聞いただけの） | knowledge that is only heard from others | 暫定 | atarimae__spino 訳出 | カンティア能力 Cognition と分け、スピノザ第一種認識寄りに knowledge。術語化はしない |
+| 思い違い | error | 暫定 | atarimae__spino 訳出 | makiya「とんだ思い違いをしている」は動詞形 has corruption all wrong |
+| 又聞き | secondhand | 暫定 | atarimae__spino 訳出 | distorted secondhand talk／it will not be secondhand の両形 |
+| 伝聞 | hearsay | 暫定 | atarimae__spino 訳出 | 「検証を忘れた伝聞」= hearsay left unchecked |
+| 物そのものに当たり直す | face the thing itself again, straight on | 暫定 | atarimae__spino 訳出 | 当たり前／当たる の語呂は英語で再現できず意味のみ保持（セオの反復は face it again myself と短縮形） |
+| 最後に一つ、きみに預けておこう | lastly, let me leave one thing with you | 暫定 | atarimae__aristo／atarimae__spino／atarimae__ou 訳出 | 3話共通の定型として統一 |
+| 引っかかり | a snag / something snagging at you | 暫定 | atarimae__makiya 訳出 | 本話の核。ヴィンチアとマキヤで統一 |
+| 現実家（ヴィンチアの紹介） | realist | 暫定 | atarimae__makiya 訳出 | 能力名 Reality と同系 |
+| 腐敗／私益 | corruption / private interest | 暫定 | atarimae__makiya 訳出 | 本話の核語。汚職 = graft、裏金 = slush money と重複を避けて分ける |
+| 御題目 | fine-sounding maxims | 暫定 | atarimae__makiya 訳出 | きれいごと = fine-sounding words（おはこ節）と同系で語を分けた |
+| 点検して効く／点検する | pays to inspect / inspect | 暫定 | atarimae__makiya 訳出 | マキヤの効用で測る声。「いちばん先に点検すべきところ」も inspect で統一 |
+| 気概（自由を使う） | the spirit to use it | 暫定 | atarimae__makiya 訳出 | 「それを使う気概が抜けた者」= those who have lost the spirit to use it |
+| 回っている（仕組みが） | working | 暫定 | atarimae__makiya 訳出 | 「ちゃんと回ってる」= it is working as it should、「回っている、ように見えるだけ」= It only looks as if it is working |
+| 理／窮める | principle / fathom … to the end | 暫定 | atarimae__ou 訳出 | 陽明学 li の含みは断定しない。「理は、外の事物に宿る」= Principle dwells in things outside us |
+| 身をもって試す／身ひとつで | test in your own person / with nothing but his own body | 暫定 | atarimae__ou 訳出 | 本話の核。後者はヴィンチアの紹介 |
+| いちばん小さく試す | test it in the smallest way | 暫定 | atarimae__ou 訳出 | 既出「一番小さく動け = Move in the smallest way」（第1バッチ節）と同系。「動けば、わかる」は ai__ou 既出形 Act, and you will understand に一致 |
+| きみの竹 | your bamboo | 暫定 | atarimae__ou 訳出 | 本話の結論句 |
