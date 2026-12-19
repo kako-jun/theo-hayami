@@ -306,3 +306,29 @@
 | 財産（比喩） | an asset | 暫定 | ohako-makiya 訳出 | 「使って事が良くなる正しさ」の効用評価として |
 | 実利 | practical benefit | 暫定 | ohako-makiya 訳出 | 当初 practical results との使い分けだったが、レビューで対句内の統一を優先し practical benefit に統一（Issue #26） |
 | 明日の分 | tomorrow's share | 暫定 | ohako-hue 訳出 | 「まだ起きてない」未発生分を保つ |
+
+### ティータイム PR-1（Issue #31）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 別の話題を聞く（選択肢） | Hear another topic | 暫定 | ティータイム訳出（Issue #31） | ティータイム全話共通の終端選択肢（`→ hub`）。おはこの「別の問いを訊く」= "Ask another question"（本表おはこ節）に対し、話題は「訊く」でなく「聞く」ため Hear。ui.ts に正本なし |
+| 有限さ／有限であること | finitude / being finite | 暫定 | finite-life 訳出（Issue #31） | テーマ語。TEA_TIME_EN の question 自体が "finitude" を使用しており正本に一致 |
+| 判断力 | judgment | 暫定 | finite-life 訳出（Issue #31） | カントの文脈の能力名として。『判断力批判』の題は citations.ts 正本 "Critique of the Power of Judgment"（長い形）で、本文の能力名とは使い分ける |
+| 経験家（ヒュー自称） | empiricist | 暫定 | finite-life 訳出（Issue #31） | ヒューの thought = Empiricism（§2）と対応する標準語 |
+| 借金帳 | a ledger of debts | 暫定 | finite-life 訳出（Issue #31） | 未読リストの比喩。会計用語として断定しすぎない範囲で帳簿イメージを保持 |
+| 後から効く（経験） | takes effect later | 暫定 | finite-life 訳出（Issue #31） | 経験論の核表現 |
+| 炎上 | firestorm | 暫定 | scandal 訳出（Issue #31） | ネットスラングの比喩を英語の同系比喩で保持し、話全体の火の比喩と連動させる |
+| 私刑 | private punishment | 暫定 | scandal 訳出（Issue #31） | "lynching" は物理的含意が強すぎるため中立形 |
+| 人を手段として扱う | treat (a person) as a means | 暫定 | scandal 訳出（Issue #31） | カント定式の標準英訳 |
+| 浄化儀式 | purification ritual | 暫定 | scandal 訳出（Issue #31） | デカリスの断罪批判の比喩 |
+| 天才（カント定義） | the natural talent that gives the rule to art | 暫定 | genius 訳出（Issue #31） | 『判断力批判』の genius 定義の標準英訳。一般名詞の天才への言及は性別を決めず they/them で受ける（act1-02〜04 節「幻の十一人目」と同型） |
+| 趣味の繊細さ | delicacy of taste | 暫定 | genius 訳出（Issue #31） | ヒューム『趣味の標準について』の中心概念の原語 |
+| 見守る | watching over | 暫定 | aging-parents-remote 訳出（Issue #31） | 本話の核語。監視含意の monitoring を避ける |
+| 徳の義務 | duties of virtue | 暫定 | aging-parents-remote 訳出（Issue #31） | カント標準訳。法の義務 = duties of right と対 |
+| 行（知行の行） | action | 暫定 | aging-parents-remote 訳出（Issue #31） | オウの短い断定「それが、行だ」の名詞形 |
+| 信用（rich） | trust | 暫定 | rich 訳出（Issue #31） | 金融含意の credit でなく「返す者だと見られること」の実利語として |
+| 帳面 | ledger | 暫定 | rich 訳出（Issue #31） | マキヤの実利の声。「夢を見るなら帳面を開け」= "open your ledger" |
+| 十分（の形） | "enough"（the shape of "enough"） | 暫定 | rich 訳出（Issue #31） | スピノの結論語。sufficiency の哲学用語化を避ける |
+| 友愛 | friendship | 暫定 | farewell 訳出（Issue #31） | 『ニコマコス倫理学』VIII・IX の philia の標準訳 |
+| 性向 | disposition | 暫定 | farewell 訳出（Issue #31） | 友愛・恐れの育ち方を指すアリストテレス用語の標準訳 |
+| 承認（ヘグル） | recognition | 暫定 | farewell 訳出（Issue #31） | 『精神現象学』の Anerkennung の標準訳 |
