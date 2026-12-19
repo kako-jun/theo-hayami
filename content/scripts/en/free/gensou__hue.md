@@ -14,7 +14,7 @@ title: "I can't tell what's real"
 Hey, Theo. Today you have a face that looks very unsteady on its feet. Whatever you look at seems made up, and you can't tell which is real -- those are the eyes of someone lost. Just the thing: try putting it to the empiricist over there. Sticking every question on a two-pronged fork and sorting it out in a flash is this man's pastime, you see. Try asking him, is it real?
 
 **Theo** (theo/think, 左):
-…All right. A little while ago, I was looking at the products lined up on the shelves in a shop, and somehow they all started to look faintly fake. Is this real, or am I just imagining that it is? I have stopped being able to tell what is real, myself… The more I think, the more I feel as if the ground under my feet is falling away.
+…All right. A little while ago, I was looking at the products lined up on the shelves in a shop, and somehow they all started to look faintly fake. Is this real, or am I just assuming that it is? I have stopped being able to tell what is real, myself… The more I think, the more I feel as if the ground under my feet is falling away.
 
 **Hue** (hue/explain, 右):
 Ah, that feeling of "it all seems fake" -- I don't dislike it, actually. I think it's rather honest. --But, you know, aren't you bundling that worry of yours together into a single haze? "I can't tell if anything is real" -- it's heavy because you are carrying it as one big lump. Let me lend you a tool. My fork -- do you know it?
@@ -37,7 +37,7 @@ Yes… somehow, it feels as if the questions that were all tangled up are droppi
 
 [テロップ: "An Enquiry concerning Human Understanding", Sections IV and XII, 種別=しおり]
 **Hue** (hue/observe, 右):
-Good question. There are, and that's what makes them troublesome. Deny them and there's no contradiction, and yet they can't ever be checked by experience either -- the kind that slips right through, catching on neither prong. They usually wear very grand words. Like "the true essence of the world" or "the reality behind appearances." But not resting on the fork means there is no means anywhere of checking the content. Honestly, I think things like that should be -- thrown into the flames. Having your footing pulled away by an illusion there is no way to check -- isn't that foolish?
+Good question. There are, and that's what makes them troublesome. Deny them and there's no contradiction, and yet they can't ever be checked by experience either -- the kind that slips right through, catching on neither prong. They usually wear very grand words. Like "the true essence of the world" or "the reality behind phenomena." But not resting on the fork means there is no means anywhere of checking the content. Honestly, I think things like that should be -- thrown into the flames. Having your footing pulled away by an illusion there is no way to check -- isn't that foolish?
 
 **Theo** (theo/think, 左):
 Into the flames… Then, my "I can't tell what is real" -- which prong does it rest on, I wonder.
@@ -49,7 +49,7 @@ That's the point, in the end. You just have to stick them on the fork one by one
 …Stick them on, one by one. A desk can be checked by knocking on it. A calculation falls apart if you deny it. Sorting them out that way, it wasn't that everything had come to look fake all at once. Somehow, I feel as if the floor has come back under the soles of my feet, Hue.
 
 **Hue** (hue/soften, 右):
-Then I'm glad. In the end, let me hand you just one thing I left unstuck. That worry of yours itself, "I can't tell if anything is real" -- I want you to put that on the fork. Can it be denied without a contradiction? Or can it be checked by experience? If it rests on neither prong -- that's probably an illusion. So, that "I can't tell what is real" of yours -- which prong does it rest on?
+Then I'm glad. In the end, let me hand you just one thing I haven't stuck on the fork yet. That worry of yours itself, "I can't tell if anything is real" -- I want you to put that on the fork. Can it be denied without a contradiction? Or can it be checked by experience? If it rests on neither prong -- that's probably an illusion. So, that "I can't tell what is real" of yours -- which prong does it rest on?
 
 [選択]
 - Ask another resident the same question → gensou-menu

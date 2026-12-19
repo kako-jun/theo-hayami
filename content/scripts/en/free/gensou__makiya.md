@@ -37,16 +37,16 @@ There are. I won't deny it. But you want to tell them apart, don't you? Then let
 A person who preaches morality… attaches reasoning, for money, to the exact opposite thing?
 
 **Makiya** (makiya/explain, 右):
-That's right. And what's more, he himself has no sense at all that he is doing something wrong. The fine words never peel away, not one layer, to the very end. What peeled away was his conduct. --That's why it becomes a comedy. Morality as a facade, you see, changes sides just this readily when faced with practical benefit. If even a clergyman is like this. Let alone a partner who does nothing but line up kind lines for you -- you can guess the rest, can't you?
+That's right. And what's more, he himself has no sense at all that he is doing something wrong. The fine words never peel away, not one layer, to the very end. What peeled away was his conduct. --That's why it becomes a comedy. Morality as a facade, you see, changes sides just this readily when faced with practical benefit. If even a clergyman is like this. Let alone someone who does nothing but line up kind lines for you -- you can guess the rest, can't you?
 
 **Theo** (theo/sad, 左):
-…Then are fine words all lies? Somehow, that is lonely.
+…Then are fine words all lies? Somehow, that makes me sad.
 
 **Makiya** (makiya/firm, 右):
 Nobody said they are lies. Lines are lines, and they can be real, too. What I am saying is this: when lines and conduct don't match up, do not hesitate over which one is that person's reality. At times like that, do not believe the finer words. Look at which way that person's purse, that person's gain and loss, moved. Reality always shows itself there, not in the mouth.
 
 **Theo** (theo/notice, 左):
-When words and what he is doing don't match up… If I look not at the fine words, but at how that person actually moved, maybe I, too, will be able to see what is true.
+When words and what that person is doing don't match up… If I look not at the fine words, but at how that person actually moved, maybe I, too, will be able to see what is true.
 
 **Makiya** (makiya/close, 右):
 That will do. Remember this. It is not uncommon for desire and calculation to be at work behind a fine facade. Reality, you see, shows itself not only in the lines spoken with the mouth, but in conduct and in the movement of interests, too. --So, can you use that? You can. When you are about to be intoxicated by someone's words, look at which way what is in the other person's purse moves, too. With just that, you will never have your feet caught by an illusion again.

@@ -780,6 +780,7 @@
 | 像 | image | 暫定 | gensou__aristo 訳出。本話の核語。現れ = appearance（既出）と原文の語で書き分け |
 | 感覚 | sensation | 暫定 | gensou__aristo 訳出。アリストテレス文脈の標準語 |
 | 判断（アリスト） | judgment | 暫定 | gensou__aristo 訳出。像と対置される働き。判断力 = judgment（既出）と同語 |
+| 棚を分け直す | sort (them) back onto separate shelves | 暫定 | gensou__aristo 訳出。アリストの棚の比喩を保持（douchou__aristo／fushin__aristo の先例と一貫。第8バッチ PR レビューで一般動詞化を差し戻し） |
 | 幻と現 | illusion and reality | 暫定 | gensou__aristo 訳出。「現」は現実の略として reality で受ける（gensou__ou の「何が現で、何が幻か」も同形） |
 | 枠（カンティア） | frame | 暫定 | gensou__kantia 訳出。本話の核比喩。形式 = form と書き分け |
 | 認識の共通の形式 | a common form of cognition | 暫定 | gensou__kantia 訳出。認識 = cognition（能力名の確定訳と同系）。recognition（承認のヘーゲル訳）と混線させない |

@@ -14,7 +14,7 @@ title: "I can't tell what's real"
 Hey, Theo. --You look as if you have wandered into the same maze again, a continuation of the other day, perhaps. What is a dream, and what is waking life. The more you try to grasp which one is real -- the more it slips through your fingers. Spino, can I ask you? Spino looks at everything as a manifestation of a single great nature, so he will not leave an illusion just as it is.
 
 **Theo** (theo/think, 左):
-Spino, actually, I can't get an article I saw online a little while ago out of my head. I wonder if even being here like this now is really happening. The scenery I saw a little while ago, and the things I was thinking, too -- maybe it was all a dream, or just something I imagined. What is real, and what is an illusion. Even when I try to check, the very footing I would check from feels unsteady…
+Spino, actually, I can't get an article I saw online a little while ago out of my head. I wonder if even being here like this now is really happening. The scenery I saw a little while ago, and the things I was thinking, too -- maybe it was all a dream, or just an assumption of mine. What is real, and what is an illusion. Even when I try to check, the very footing I would check from feels unsteady…
 
 **Spino** (spino/explain, 右):
 …Ah, I can see that uneasiness in you well enough. There is no need to hurry. By what are you trying to tell, right now, whether something is real or not? If someone told you, "That is real," would that put you at ease? Or are you looking somewhere outside for a more certain measure to check by?
@@ -38,7 +38,7 @@ The other is a thought seen through brightly, traced all the way to why it is so
 
 [テロップ: "Ethics", Part II, Definition 3, 種別=しおり]
 **Spino** (spino/firm, 右):
-There it is. A real thought, you see, carries within itself, from the start, all of the mark that it is real. So -- whether something is real is not something to have proven by someone outside. A real thought shows, by itself, that it is real. Like light, which illuminates itself and the darkness at the same time.
+There it is. A real thought, you see, carries within itself, from the start, every mark that it is real. So -- whether something is real is not something to have proven by someone outside. A real thought shows, by itself, that it is real. Like light, which illuminates itself and the darkness at the same time.
 
 **Spino** (spino/explain, 右):
 Light does not borrow another light in order to illuminate itself, does it? Where there is light, you can already tell that there is light. And that same light points out the darkness around it, clearly, as darkness, too. A real thought is the same. When you have seen what is real, right behind it, what was an illusion comes into view on its own as well.
@@ -53,7 +53,7 @@ That is fine. You were afraid that everything might be a dream because you had l
 …Not everything has cleared up, not yet. But instead of searching around outside, I should check whether there is something inside me that I can see through brightly. Somehow, around my chest, I feel as if it has grown a little brighter, Spino.
 
 **Spino** (spino/close, 右):
-That is enough. Then, in the end, let me leave just one thing with you. --If the light of what is real is something that illuminates itself and the darkness around it at the same time. Then the fact that you are lost like this now, not knowing what is real -- that being lost itself, what is illuminating it, and -- from where is it shining, I wonder.
+That is enough. Then, in the end, let me leave just one thing with you. --If the light of what is real is something that illuminates itself and the darkness around it at the same time. Then that being lost of yours, even now, as you stand there not knowing what is real -- the thing that is shining on it -- where is it shining from, I wonder.
 
 [選択]
 - Ask another resident the same question → gensou-menu

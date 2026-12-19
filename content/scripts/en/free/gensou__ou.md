@@ -11,7 +11,7 @@ title: "I can't tell what's real"
 [待機: 表示完了]
 
 **Vincia** (vincia/notice, 右):
-Hey, Theo. --You have been walking in circles around the same place for a while now. Have you lost track of what is real and what is an illusion? Ou, just the thing. An odd one who bundles knowing and moving into one. Someone like him stopped being lost long ago over what is real.
+Hey, Theo. --You have been walking in circles around the same place for a while now. Have you lost track of what is real and what is an illusion? Ou, just the thing. An odd one who bundles knowing and moving into one. He stopped being lost long ago over what is real.
 
 **Theo** (theo/think, 左):
 Ou, will you listen…? Lately, even the sensations of my body don't feel as if they are my own. I have stopped being able to tell what is true. Is this reality, or is it an illusion I am seeing? The more I try to grasp something certain, the more unsteady the ground under my feet becomes…

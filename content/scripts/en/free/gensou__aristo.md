@@ -42,13 +42,13 @@ Yes. An image that came from sensation and an image that imagination raised -- i
 So the reason I lose track of what's real is that the images get mixed up…… Then, if I'm only looking at images, won't I just go on never knowing which one is real?
 
 **Aristo** (aristo/firm, 右):
-A good way of pressing it. --But listen, the image itself isn't saying it's real or fake. It's only showing an appearance. Imagination raises an object's image in the mind even after the object has gone. But what separates illusion from reality isn't the image. It's your judgment.
+A good way of pressing it. --But listen, the image itself isn't saying it's real or fake. It's only showing an image. Imagination raises an object's image in the mind even after the object has gone. But what separates illusion from reality isn't the image. It's your judgment.
 
 **Theo** (theo/notice, 左):
 My judgment…… You mean it's not that the images tell me on their own -- it's that I'm the one distinguishing, this is reality, this is a dream?
 
 **Aristo** (aristo/explain, 右):
-That's right. Even if they come to mind in the same way, this one can be touched and checked, that one disappears when you wake -- you examine them like that and sort them apart again. That isn't the work of the image; it's the work of the one who sees. Imagination raises the image, and judgment sorts it. The two are different workings.
+That's right. Even if they come to mind in the same way, this one can be touched and checked, that one disappears when you wake -- you examine them like that and sort them back onto separate shelves. That isn't the work of the image; it's the work of the one who sees. Imagination raises the image, and judgment sorts it. The two are different workings.
 
 **Theo** (theo/soften, 左):
 ……Somehow, I feel a little calmer. Even if a dream is vivid, that doesn't mean it comes spilling straight into reality, does it? The images that rise up, and I myself, who sorts them -- those are separate.
