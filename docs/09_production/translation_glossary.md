@@ -696,3 +696,77 @@
 | 山の賊／心の賊 | bandits in the mountains／the bandit in the heart | 暫定 | fukushuu__ou 訳出。本話の核の対。『伝習録』の「山中の賊」「心中の賊」を術語化せず原文のまま |
 | 切先を向け直す | turn the tip of the sword back | 暫定 | fukushuu__ou 訳出。結論の動作、反復も同形 |
 | 固まり（胸の） | a lump（cold lump） | 暫定 | fukushuu__ou 訳出。塊 = lump（既出）の応用。「固まりを溶かす」= melt the lump |
+
+### free/ 第7バッチ・不信（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 不信（主題語） | Distrust（見出し）／can't trust・cannot trust people（台詞内） | 暫定 | free 訳出（Issue #38）。見出し Distrust。en hub fushin-menu 独白 "how they see trust"・title "I can't trust people"（THEME_TITLES_EN）と役割分担 |
+| 裏切る／裏切り／裏切られる | betray／betrayal／be betrayed | 暫定 | fushin 全話訳出 |
+| 信頼／信じる | trust／trusting・trust | 暫定 | 信用 = trust（rich・既出）と同語に統一。こちらは対人信頼の核語で、返す者と見られること（信用）とは文脈で区別する |
+| 図鑑／標本 | a field guide／specimen(s) | 暫定 | fushin__aristo 訳出。本話の核比喩。一匹（人・手への転用）も specimen で受け、Vincia 結びの「一匹ずつ」は one at a time |
+| 形（共通する／皆に通じる） | the form common to them／the form that runs through them all | 暫定 | fushin__aristo 訳出。帰納の語は原文に無いため induction と術語化せず原文の言い回しのまま |
+| 思い込み | an assumption | 暫定 | fushin__aristo 訳出。思い違い = error（既出）と原文の語で書き分け |
+| 刺さる／刺さらない | pierce／not pierce | 暫定 | fushin__aristo 訳出。反復核語 |
+| 白紙の信頼 | blank-page trust | 暫定 | fushin__aristo 訳出。unconditional は原文に無い含意を足すため不採用 |
+| 観つづける根気 | the patience to keep observing | 暫定 | fushin__aristo 訳出。結論句、Theo 反復も同形 |
+| 腑分けする | take apart | 暫定 | fushin__aristo／fushin__kantia 訳出。kantia 紹介の「冷たく腑分け」も同形 |
+| 自然状態 | the state of nature | 暫定 | fushin__kantia 訳出。カント標準訳 |
+| 設立する／設立すべき課題 | establish／a task that people must establish | 暫定 | fushin__kantia 訳出。『永遠平和のために』の「平和は設立されねばならない」に対応。Theo の反復も establish |
+| 身構える／警戒し合う | brace against each other・brace oneself／keep watch on each other | 暫定 | fushin__kantia／fushin__spino／fushin__hue 訳出。身体反応として。hue の身構えた顔は guarded |
+| 岸／両岸／向こう岸 | bank／the two banks／the far bank | 暫定 | fushin__kantia 訳出。spino の岸 = shore（既出）とは川の文脈で書き分け |
+| 板 | plank | 暫定 | fushin__kantia 訳出。一枚／一本の数え方の揺れは one plank at a time に統一 |
+| 架かる／架ける | span／build across | 暫定 | fushin__kantia 訳出。橋の核動詞。築く = build と併用 |
+| 欠けている | lacking | 暫定 | fushin__kantia 訳出。欠陥 = a defect（既出）と原文の語で書き分け |
+| 主語／述語／判断 | subject／predicate／judgment | 暫定 | fushin__hegru 訳出。判断力 = judgment（既出）と同語 |
+| 札を貼る／剥がす／貼り直す | paste on a label／peel off／paste on again | 暫定 | fushin__hegru 訳出。札 = a label（既出）。原文のラベルも label に統一。糊 = glue |
+| 流れ返る／流し返す | flow back／let … flow back | 暫定 | fushin__hegru 訳出。核表現、引用部と結論部で同形 |
+| 当人 | the person themselves／the person under the label | 暫定 | fushin__hegru 訳出。性別不明のため they で受ける |
+| 裏切り者 | traitor | 暫定 | fushin__hegru 訳出 |
+| 固い（札） | hard（"What is hard is the label"） | 暫定 | fushin__hegru 訳出。反復3回同形。dekaris の固いもの = something solid と文脈で書き分け |
+| 問い直す | ask again | 暫定 | fushin__hegru 訳出。反復核語 |
+| 戸／戸口 | door／doorway | 暫定 | fushin__hegru 訳出。心の戸 = the door of my heart |
+| 鵜呑みにする | swallow things whole | 暫定 | fushin__dekaris 訳出 |
+| 真理 | truth | 暫定 | fushin__dekaris 訳出。真相 = the truth（既出）と原文の語で書き分け |
+| 性質の悪い奴 | some ill-natured one | 暫定 | fushin__dekaris 訳出。悪霊（evil demon）と術語化して解釈を断定しない |
+| 疑いの海／漂う | a sea of doubt／drift | 暫定 | fushin__dekaris 訳出。核比喩。結び「漂うのをやめろ」= stop drifting |
+| 錨を下ろす | drop anchor | 暫定 | fushin__dekaris 訳出。Theo・Vincia でも同形 |
+| 不動の一点／動かぬ一点 | an immovable point／one unmoving point | 暫定 | fushin__dekaris 訳出。原文の言い換えどおり2形 |
+| 欺く／欺かない | deceive／does not deceive | 暫定 | fushin__dekaris 訳出。反復核語 |
+| 据える | set in place | 暫定 | fushin__dekaris 訳出 |
+| 満ち足りた、欠けの無いもの | something truly fulfilled, with nothing lacking | 暫定 | fushin__dekaris 訳出。神と名指しせず原文の描写のまま |
+| 支点／手繰り戻す | fulcrum／haul back | 暫定 | fushin__dekaris 訳出。昔の男はアルキメデスと名指ししない |
+| 組み直す | rebuild | 暫定 | fushin__dekaris 訳出。結論句 |
+| 信じ込む | trust everything whole | 暫定 | fushin__dekaris 訳出（Vincia 結び）。「丸ごと委ねる」= entrusting yourself to it whole と響きを揃えた |
+| 善意 | goodwill | 暫定 | fushin__spino 訳出。ティータイム sage-time の mutual goodwill と同系。結論語（信頼は善意ではない） |
+| 賭ける／賭け | bet／a bet | 暫定 | fushin__spino／fushin__hue／fushin__ou 訳出。既出「賭けろ = place your bet」「一番損な賭け」と同系 |
+| 占い | fortune-telling | 暫定 | fushin__spino 訳出。divination と術語化しない |
+| 背中合わせ／背を預け合う | back to back／leave one's backs with each other | 暫定 | fushin__spino 訳出。核比喩一式 |
+| 体重を預ける | leave one's weight with (someone) | 暫定 | fushin__spino 訳出。entrust より身体感覚を保持 |
+| 形（支え合える形） | shape | 暫定 | fushin__spino 訳出。結論語。form は哲学的含意が強いため shape。寂しさの形 = shape（既出）と同系 |
+| 利が噛み合う／仕組み | interests mesh／an arrangement | 暫定 | fushin__spino 訳出。噛み合う = mesh は既出（aseri__hegru）を応用。mechanism は機械的、system は大げさなため arrangement |
+| 共通の地面 | common ground | 暫定 | fushin__spino 訳出。地面 = ground（既出）と同系 |
+| 聖人 | a saint | 暫定 | fushin__spino 訳出。結び |
+| 天秤／皿 | a balance／a pan | 暫定 | fushin__hue 訳出。核比喩。秤 = scale（既出 hegru）と原文の語で書き分け。皿 = pan は既出 |
+| 経験の山 | the pile of experience | 暫定 | fushin__hue 訳出。山の比喩を pile で保持 |
+| 針／目盛り（細かい） | the needle／finer marks | 暫定 | fushin__hue 訳出。目盛り = a mark は既出（aseri__hue）を応用 |
+| 証言 | testimony | 暫定 | fushin__hue 訳出。『人間知性研究』第十節の標準語 |
+| 理にかなう | makes sense | 暫定 | fushin__hue 訳出。「どっちに賭けるのが理にかなうか」 |
+| 量る | weigh | 暫定 | fushin__hue 訳出。ヴィンチアの紹介「量り方」も how to weigh |
+| 信義 | good faith | 暫定 | fushin__makiya 訳出。ヴィンチア紹介。信頼 = trust と原文の語で書き分け |
+| 雇い兵／傭兵 | hired soldiers／mercenaries | 暫定 | fushin__makiya 訳出。原文の語の違いを保持 |
+| 援軍 | auxiliaries | 暫定 | fushin__makiya 訳出。『君主論』の標準訳語。既出「借り物の武器 = borrowed arms」と同系 |
+| 足場 | footing | 暫定 | fushin__makiya 訳出。土台 = foundation は既出（atarimae__kantia）を応用 |
+| 借り物の力 | borrowed strength | 暫定 | fushin__makiya 訳出 |
+| 選び抜く | pick out | 暫定 | fushin__makiya 訳出。結論動作、反復も同形 |
+| 丸投げする | hand everything over (to someone) | 暫定 | fushin__makiya 訳出。明け渡す = hand over（既出）と同系 |
+| 従属する／並んで立つ | be subordinate to／stand alongside | 暫定 | fushin__makiya 訳出。結び |
+| 朱子／大儒 | Zhu Xi／a great Confucian scholar | 暫定 | fushin__ou 訳出。標準表記。説 = teaching とし doctrine と断定しない |
+| 本意 | true intent | 暫定 | fushin__ou 訳出。「相手の本意は、きみと一つだ」 |
+| 和す／和す道 | make peace／the way to make peace | 暫定 | fushin__ou 訳出。核語。reconcile は和解の成立含意が強いため make peace |
+| 根（一つに帰る） | the root (had returned to one) | 暫定 | fushin__ou 訳出 |
+| 一念 | a single thought | 暫定 | fushin__ou 訳出。「敵だ、という一念」。念 = thoughts（既出 aseri__ou）と同系 |
+| 芽のうちに止める | stop it while it is still a bud | 暫定 | fushin__ou 訳出 |
+| 歩み寄る／挨拶を返す | take a step toward／return the greeting | 暫定 | fushin__ou 訳出。結論動作。挨拶を返すはヴィンチア結びでも同形 |
+| 先輩 | a senior colleague | 暫定 | fushin__kantia 訳出。ai__dekaris 既出形 "a senior colleague at work" に一致させる。裸の a senior は高齢者・上級生に寄るため不採用 |
+| 同名の編著（テロップの記述的項目） | 『同名の編著（どうめいのへんちょ）』（中巻に関連書簡） (Japanese) | 暫定 | fushin__ou 訳出。著作名でない記述的項目で citations.ts WORKS_EN に無く、citationEn のフォールバック（日本語表記＋ `(Japanese)`）と §4「訳せない章節は日本語表記＋ `(Japanese)`」に従った |
