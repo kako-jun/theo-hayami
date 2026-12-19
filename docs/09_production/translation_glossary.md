@@ -415,3 +415,54 @@
 | 私欲 | selfish desire | 暫定 | ai__ou 訳出 | 良知 = innate knowledge（ティータイム PR-2 節で既出）と対で使う |
 | 一番小さく動け | Move in the smallest way | 暫定 | ai__ou 訳出 | オウの定型。blurb の smallest action と同系 |
 | 観念 | a mere notion | 暫定 | ai__ou 訳出 | 「観念で終わらせるな」。idea は台詞にイデアを出さない運用と紛らわしいため避ける（レビュー指摘）。ただし don't get the wrong idea のような日常慣用句は対象外で、イデア概念の判断ではない（PR #39 レビューで記録） |
+
+### free/ 第2バッチ・焦り（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 焦り（主題語） | impatience | 暫定 | free 訳出（Issue #38） | 見出し Impatience（en hub aseri-menu 独白 "how they see impatience" と一致）に寄せ名詞は全話 impatience で統一。動詞・感覚の描写は hurry / be hurried along 等と文脈で分け、「置いていかれる不安」の含意を補う |
+| 自然な場所 | "natural place" | 暫定 | aseri__aristo 訳出 | アリストテレス自然学の標準語。引用符付きで術語提示 |
+| 本性 | nature | 暫定 | aseri__aristo／aseri__spino 訳出 | 「本性に従って」「違う本性からは、違う歩幅が生まれる」。能力名 God or Nature とは別用法 |
+| 行き先 | destination | 暫定 | aseri__aristo 訳出 | 火／石・セオ／後輩で統一 |
+| 定規（アリスト） | measuring stick | 暫定 | aseri__aristo 訳出 | デカリスの物差し = ruler と原文の語で書き分け |
+| 最高善 | the highest good | 暫定 | aseri__kantia 訳出 | カント標準訳。徳 = virtue、幸福 = happiness、実践理性 = practical reason も標準訳 |
+| 理念 | an idea | 暫定 | aseri__kantia 訳出 | カント術語（Idee）の標準訳。イデア／観念とは別語であり、概念『灯』・イデアの要判断には当たらないと判断。代替の an ideal は直後の理想状態 = an ideal state と混線するため不採用。なお idea の一般使用は第1バッチ節「観念」行の慣用句記録と同系で、イデア概念の判断ではない |
+| 無限に続く前進 | an endless progress | 暫定 | aseri__kantia 訳出 | カントの endless progress |
+| 着くべき地点 | a "point that must be reached" | 暫定 | aseri__kantia 訳出 | カンティアの命名として引用符付き |
+| ひと目盛り | a single tick mark | 暫定 | aseri__kantia 訳出 | 坂の比喩内の目盛り。デカリスの目盛り = marks、ヒューの目盛り = a mark と文脈で分ける |
+| ちゃんとした大人 | proper adults | 暫定 | aseri__kantia 訳出 | セオの言い方 |
+| 幕／出番／袖 | act / one's turn / the wings | 暫定 | aseri__hegru 訳出 | 舞台の比喩一式。第一幕 = the first act、終幕 = the final act。出番は cue（出の合図）でなく「出番の来る幕」「一回ぽっきり」まで通る turn |
+| 英雄 | heroes | 暫定 | aseri__hegru 訳出 | world-historical individuals と術語化して解釈を断定しない |
+| 私的な情熱 | private passion | 暫定 | aseri__hegru 訳出 | 情念 = passion（第1バッチ節）と同系 |
+| 客観的な条件／状況 | objective conditions | 暫定 | aseri__hegru 訳出 | 状況・条件とも conditions で統一 |
+| 媒介される | be mediated (with) | 暫定 | aseri__hegru 訳出 | ヘーゲル標準語 |
+| 噛み合う | mesh (together) | 暫定 | aseri__hegru 訳出 | 情熱と条件が噛み合う、の核表現 |
+| 弁証家 | dialectician | 暫定 | aseri__hegru 訳出 | ヴィンチアの呼び方 |
+| 物差し | ruler | 暫定 | aseri__dekaris 訳出 | 本話の核比喩。尺度 = scale、目盛り = marks（a row of marks）と原文の語で書き分け |
+| 崩す（物差しを） | break down | 暫定 | aseri__dekaris 訳出 | 「そこを崩すぞ」も同形で統一 |
+| 歩幅 | stride | 暫定 | aseri__spino 訳出 | 本話の核比喩。「きみ本来の歩幅」= a stride that is properly your own |
+| 写し取る／なぞる | copy / trace | 暫定 | aseri__spino 訳出 | 競争心の定義部。競争心自体は既出の emulation（ティータイム PR-3 節）を適用 |
+| 遅れ／追い越し | being behind / overtaking | 暫定 | aseri__spino 訳出 | 「遅れも、追い越しも、消える」 |
+| 影（速い・遅いの比喩） | shadow(s) | 暫定 | aseri__spino 訳出 | 本話の結論比喩 |
+| 目盛り（ヒュー） | a mark (on a scale) | 暫定 | aseri__hue 訳出 | 本話の核。線 = a line と書き分け、「遅れてるっていう目盛り」も that mark で統一 |
+| 貼る（感じを景色に）／映す | stick (onto) / project (onto) | 暫定 | aseri__hue 訳出 | ヒューの「貼ってる」とセオの「映してた」を原文の語で書き分け |
+| 錯覚する | get the illusion (that …) | 暫定 | aseri__hue 訳出 | 術語化しない一般形 |
+| 貧乏ゆすり | (one's) leg jiggling | 暫定 | aseri__hue 訳出 | poverty の含意を出さない動作描写 |
+| 馬車／景色 | carriage / scenery | 暫定 | aseri__hue 訳出 | ヒュームの馬車の比喩。電車 = train と対 |
+| 独裁官 | dictator | 暫定 | aseri__makiya 訳出 | ローマ史の標準訳。任期 = term、任期切れ = the term expires |
+| 畳む（焦り・権力を）／立てる | fold away / raise up | 暫定 | aseri__makiya 訳出 | 本話の核の対。「畳む期日」= the date to fold it away |
+| 砂時計 | hourglass | 暫定 | aseri__makiya 訳出 | 「砂が落ちきるまで」= until the sand has run out |
+| 手綱 | reins | 暫定 | aseri__makiya 訳出 | 「立てることと畳むことを両方できる手綱」 |
+| こじ開ける（局面を） | force open / force one's way through | 暫定 | aseri__makiya 訳出 | 局面 = the situation |
+| 味方（焦りが味方になる） | ally | 暫定 | aseri__makiya 訳出 | 本話の結論語 |
+| 念（小さな念） | small thoughts | 暫定 | aseri__ou 訳出 | 本話の核。観念（a mere notion・第1バッチ節）とは別語として thoughts に寄せた |
+| 省察克治 | self-examination and self-overcoming | 暫定 | aseri__ou 訳出 | 陽明学の術語。原語併記はせず、直後の説明文と併置して解釈の断定を避けた |
+| 漫然と（見る／眺める） | vaguely | 暫定 | aseri__ou 訳出 | 「漫然と見ている」「漫然と眺めるな」両方で統一 |
+| 鼠穴／鼠／猫／前足 | mouse hole / mouse / cat / forepaw | 暫定 | aseri__ou 訳出 | 本話の核比喩一式 |
+| 取り押さえる／鎮める | pin down / settle | 暫定 | aseri__ou 訳出 | 押さえる動作と鎮める結果を原文どおり書き分け |
+| 名指す／名を呼ばれる | name / be called by name | 暫定 | aseri__ou 訳出 | 本話の結論の動作。「名前で呼んで」も call by name で統一 |
+| 渦／群れ | whirlpool / swarm | 暫定 | aseri__ou 訳出 | 「群れになれば、あの渦だ」。塊は既出 one lump を応用（one great lump） |
+| SNS／近況 | social media / updates | 暫定 | aseri__hue／aseri__ou 訳出 | 両話で統一 |
+| 汎神家 | the man of God or Nature | 暫定 | aseri__spino 訳出 | ヴィンチアの紹介。能力名の確定訳を使い thought 側 Pantheism と混同しない（第1バッチ判断メモの「能力名を地として置く」と同系） |
+| 心の仕組み | the workings of the mind | 暫定 | aseri__hue 訳出 | ヴィンチアの紹介 |
+| 力の使い方 | how to use power | 暫定 | aseri__makiya 訳出 | ヴィンチアの紹介。「一番冷たく勘定する」= reckons it most coldly |
