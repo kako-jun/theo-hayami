@@ -11,7 +11,7 @@ title: "The emptiness I feel after masturbation, which Japanese slang calls 'sag
 [待機: 表示完了]
 
 **Aristo** (aristo/normal, 右):
-Lately, nothing but letters about sex arrive -- surely there is nowhere else to set down what one truly feels. The letter that has come says that, after masturbation, in that "sage time," the writer grows empty at the sight of themselves cleaning up afterward. Humankind has evolved this far, so why does this emptiness alone not disappear? In the act as it was meant to be, after the end there should be a time of holding a partner and stroking them, and perhaps it is because that time is absent -- the letter has even formed its own hypothesis. And still, the writer cannot stop masturbating. Could the sages not do away with sage time itself? That is what the letter asks.
+Lately, nothing but letters about sex arrive -- surely there is nowhere else to set down what one truly feels. The letter that has come says that, after masturbation, in that "sage time," the writer themselves, cleaning up afterward, grows empty. Humankind has evolved this far, so why does this emptiness alone not disappear? In the act as it was meant to be, after the end there should be a time of holding a partner and stroking them, and perhaps it is because that time is absent -- the letter has even formed its own hypothesis. And still, the writer cannot stop masturbating. Could the sages not do away with sage time itself? That is what the letter asks.
 
 [テロップ: "Treatise on Man", 種別=しおり]
 **Dekaris** (dekaris/firm, 右):
@@ -36,7 +36,7 @@ That was catching at me, too. So what is inside the emptiness?
 
 [テロップ: "Nicomachean Ethics", Books VIII and IX, 種別=しおり]
 **Aristo** (aristo/observe, 右):
-The writer of the letter has formed one hypothesis of their own. In the act as it was meant to be, after the end there should be a time of holding a partner and stroking them, and perhaps it is because that time is absent that they feel empty. That is not a bad view. A relationship bound by mutual goodwill is called friendship. A friend is an other called "another self." If there is mutual goodwill, the time of holding each other after the end can be a time that returns the act from mere pleasure to a relationship of living together. In an act done alone, that partner is not there.
+The writer of the letter has formed one hypothesis of their own. In the act as it was meant to be, after the end there should be a time of holding a partner and stroking them, and perhaps it is because that time is absent that they feel empty. That is not a bad view. A relationship bound by mutual goodwill is called friendship. A friend is someone who may be called "another self." If there is mutual goodwill, the time of holding each other after the end can be a time that returns the act from mere pleasure to a relationship of living together. In an act done alone, that partner is not there.
 
 **Hegru** (hegru/notice, 右):
 "Afterward, every animal is sad" -- that saying, or something like it. Weren't you the one who said that?

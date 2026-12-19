@@ -27,7 +27,7 @@ In other words, even the same "being watched" comes in different kinds. Long-for
 And that "I can't see myself doing it" you feel is fairly close to reality. Taking 10 million Shorts views in 90 days is no playful number. The 4,000 hours, too, is 24,000 views even if a ten-minute video is watched all the way through. In practice there's drop-off, so you'll need more.
 
 **Hue** (hue/observe, 右):
-Exactly. If the average view duration is two minutes, it's about 120,000 views. Click-through rate, retention, the first thirty seconds, thumbnails, titles, search traffic, the browse feature, the Shorts feed. It's as fiddly as laying out tea things. My sleeves may be old, but I do look at analytics.
+Exactly. If the average view duration is two minutes, it's about 120,000 views. Click-through rate, retention, the first thirty seconds, thumbnails, titles, search traffic, the browse feature, the Shorts feed. It's as fiddly as laying out the tea utensils. My sleeves may be old, but I do look at analytics.
 
 **Aristo** (aristo/firm, 右):
 But here, you must not confuse "it is hard, so it is impossible" with "it is hard, so it needs a design." Even within the same monetization, whether you want to express something, or make it a support for your life, or gain a name, changes what the same numbers mean.

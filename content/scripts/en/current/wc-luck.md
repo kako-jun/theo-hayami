@@ -63,7 +63,7 @@ Three names for it will do. What is to be done is one thing.
 -- Do not turn the sting into shame. If you ask me, it is the cheapest capital you can use next time. Think of yourself as already preparing for the occasione that comes wearing the face of adversity.
 
 **Spino** (spino/explain, 右):
-If you can change it from a sadness for resenting into a sadness for understanding, you have not remained swallowed by complete passivity. That alone is facing forward, enough.
+If you can change it from sadness spent on resentment into sadness turned toward understanding, you have not remained swallowed by complete passivity. That alone is facing forward, enough.
 
 **Ou** (ou/close, 右):
 If today you felt the sting, that is fine. Tomorrow, move in the smallest way. If you move --
@@ -75,10 +75,10 @@ Sorry to interrupt just as you were wrapping up, but wait. Let me add one more t
 ……A good question, Makiya. Within what I call the chain of causes, that is the bitterest single point. But the answer does not change. The cause of the wrongdoing lies on the other side. What we can do is see that cause through correctly, and pile up preparations so as not to be caught by the same trick next time -- that, too, becomes a cause on our side.
 
 **Ou** (ou/firm, 右):
-One thing from me as well. Seeing through wrongdoing and raising your voice, leaving a record, changing the way reviews are done -- those are also part of "moving." Crouching down is not the only opposite of action. Sitting still with your anger left outside you is also the opposite of action.
+One thing from me as well. Seeing through wrongdoing and raising your voice, leaving a record, changing the refereeing system -- those are also part of "moving." Crouching down is not the only opposite of action. Sitting still with your anger left outside you is also the opposite of action.
 
 **Makiya** (makiya/notice, 右):
-……I see. A bought referee cannot be forgiven, but I do know the story of the players' association that noticed the buying and got the review rules changed for the next tournament. That was virtù, too, then.
+……I see. A bought referee cannot be forgiven, but I do know the story of the players' association that noticed the buying and got the refereeing rules for the next tournament changed. That was virtù, too, then.
 
 **Spino** (spino/close, 右):
 There was wrongdoing, and still it is not the end. Room to set the next cause in place still remains.

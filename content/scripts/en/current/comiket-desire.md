@@ -35,7 +35,7 @@ There is one more thing I would like you to notice. When those around them wear 
 Both sides are committing the same error. The side that justifies and the side that blames each cut out the other's most foolish part and make it the name of the whole. It is like holding up a severed hand and calling it "a human being." A hand is a hand precisely because it works within the body; severed, it is a thing in name only.
 
 **Makiya** (makiya/explain, 右):
-One more correction. "If they dislike it, the creator need only say derivative works are forbidden" -- that has its front and back reversed. Under the law as it stands on the surface, using another person's characters requires permission first. That it now looks silently permitted is not because the law changed. It is mere custom. Nothing more than a loose arrangement that no one raises their voice against. Whether that is the right shape for it is another matter.
+One more correction. "If they dislike it, the creator need only say derivative works are forbidden" -- that has its front and back reversed. Under the law in its formal, official form, using another person's characters requires permission first. That it now looks silently permitted is not because the law changed. It is mere custom. Nothing more than a loose arrangement that no one raises their voice against. Whether that is the right shape for it is another matter.
 
 [テロップ: "Ethics", Part III, Proposition 55, Scholium, 種別=しおり]
 **Spino** (spino/soften, 右):
@@ -69,7 +69,7 @@ There is one more important thing. The pleasure of reading is an activity chosen
 There is no sin in desire itself. Only, even if you let guilt settle in and stay, your power will not increase. Sadness is no evidence. What you truly should look at is just this: your own desire, and the habit of wanting to decorate it conveniently -- telling these two apart honestly.
 
 **Makiya** (makiya/soften, 右):
-One last thing. Stop hunting for the most foolish examples, whether to judge someone or to protect someone; do not do the same thing for either. Instead, keep counting the worth of the person who drew the original, without forgetting it. With just that, your guilt will take a somewhat more decent shape.
+One last thing. Stop hunting for the most foolish examples, whether to judge someone or to protect someone; do not do the same thing for either. Instead, keep the worth of the person who drew the original in your reckoning, without forgetting it. With just that, your guilt will take a somewhat more decent shape.
 
 [選択]
 - Hear another topic → hub

@@ -40,7 +40,7 @@ At that agreement, I feel pain, rather. The moment it is named "dirty," joy turn
 
 [テロップ: "A Treatise of Human Nature", Book II, Part i, Section 11 / Book III, 種別=しおり]
 **Hue** (hue/explain, 右):
-The teacher business, too -- let me stick a pin in it here. The one who wrote this doesn't have an impression of having seen it. From a self that resembles, they are filling in with imagination that it must be the same. What is inside another person can only be inferred from signs that appear on the outside -- an association of resemblance is no guarantee of certainty.
+The teacher business, too -- let me stick a pin in it here. The one who wrote this doesn't have an impression of having seen it. They're just filling in the gaps with imagination -- because the teacher resembles them, they assume the teacher must be the same inside. What is inside another person can only be inferred from signs that appear on the outside -- an association of resemblance is no guarantee of certainty.
 
 **Kantia** (kantia/firm, 右):
 That point is correct. But I also do not want what I wrote to be softened without my leave. I will not retract it -- that I called this act a violation of duty.
@@ -62,7 +62,7 @@ Then the teacher business can be seen by the same reasoning, can't it. Imaginati
 
 [テロップ: "Religion within the Bounds of Bare Reason", 種別=しおり]
 **Kantia** (kantia/explain, 右):
-Exactly. And this is not an evil fixed by birth. A person can incline toward evil as a propensity of freedom, but by that same freedom, can also change the disposition of the heart. That desire shows itself at this age is a natural fact, and no reason for shame. You wrote that we are animals, held back only by reason. Being an animal is a fact. But that we are nothing but animals -- that is an error.
+Exactly. And this is not an evil fixed by birth. A person can incline toward evil as a propensity of freedom, but by that same freedom, can also change the disposition of the heart. That desire shows itself at this age is a natural fact, and no reason for shame. The letter said we are animals, held back only by reason. Being an animal is a fact. But that we are nothing but animals -- that is an error.
 
 **Spino** (spino/normal, 右):
 So, you. Set that single word "dirty" aside for now, I ask you. It is not the name of a fact; it is the name of your sadness. That you were born of that dirtiness, and that people have gone on through it, is a fact, and not one worth denying.
