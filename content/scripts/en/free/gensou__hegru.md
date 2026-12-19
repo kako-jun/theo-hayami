@@ -41,7 +41,7 @@ The same, single movement…… Then, does that mean coming to understand everyt
 
 [テロップ: "Phenomenology of Spirit" (Final Chapter), 種別=しおり]
 **Hegru** (hegru/observe, 右):
-Ha ha, no. That's the part easiest to get wrong. It isn't about knowing everything through and through. Memorizing everything in the world and holding all the answers -- it's not about that. What I'm talking about is a way of knowing that has become aware that the working that tries to know and the partner that is known are not two torn-apart things, but one and the same movement. It isn't the amount of content you're holding. The very direction of the movement of knowing changes.
+Ha ha, no. That's the part easiest to get wrong. It isn't about knowing everything through and through. Memorizing everything in the world and holding all the answers -- it's not about that. What I'm talking about is a way of knowing that has become aware that the working that tries to know and the object that is known are not two torn-apart things, but one and the same movement. It isn't the amount of content you're holding. The very direction of the movement of knowing changes.
 
 **Theo** (theo/notice, 左):
 The direction changes…… I had set up me looking and the world being looked at separately, and torn them apart asking "which one is real?" But -- really, there was just one movement happening, me looking at the world.
