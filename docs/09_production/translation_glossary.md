@@ -573,3 +573,83 @@
 | 師／弟子 | teacher／disciples | 暫定 | douchou__ou 訳出 | 性別不明の第三者のため they／名詞反復で受ける |
 | 半歩 | half a step | 暫定 | douchou__ou 訳出 | 一番小さく動け（既出）と連動 |
 | 窮屈（心の） | cramped | 暫定 | douchou__ou 訳出 | |
+
+### free/ 第5バッチ・不安（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 不安（主題語） | Anxiety（見出し）／anxiety・anxious（台詞内） | 暫定 | free 訳出（Issue #38）。見出し Anxiety。en hub fuan-menu 独白 "how they see anxiety"・THEME_TITLES_EN "I'm anxious about what's ahead" と役割分担 |
+| この先 | what's ahead／what lies ahead | 暫定 | fuan 全話訳出。title の文面に寄せ、文中は構文で使い分け。見えない先 = the unseen ahead、未来 = the future と原文の語で書き分け |
+| 当たり前（述語・自然なこと） | only natural／of course | 暫定 | fuan 各話の述語用法。第3バッチの名詞形 the obvious とは文法役割で分ける |
+| 進級 | moving up to the next grade | 暫定 | fuan__aristo 訳出 |
+| 暗がり／真っ暗 | darkness／pitch-dark | 暫定 | fuan__aristo／fuan__hue 訳出。真っ暗な廊下 = a pitch-dark corridor |
+| 解きほぐす | unravel one piece at a time | 暫定 | fuan__aristo 訳出。「分けて並べる」声に寄せた |
+| 出来上がった無限／完成した無限／終わった無限 | a completed infinity／a finished infinity | 暫定 | fuan__aristo 訳出。本話の核。actual infinity と術語化して解釈を断定せず、原文の言い換えのまま |
+| いつでもまだ先を取れる無限 | an infinity where you can always take still more | 暫定 | fuan__aristo 訳出。potential infinity と術語化しない。セオの反復も同形 |
+| 割り尽くす／底 | divide all the way to the end／a bottom | 暫定 | fuan__aristo 訳出。「底に届かない」= never reaches the bottom |
+| まるごとの塊 | one whole lump | 暫定 | fuan__aristo 訳出。塊 = lump（既出）の複合形 |
+| 背負う／下ろす（無いものを） | shoulder／set down | 暫定 | fuan__aristo 訳出。「無いものは下ろせる」も set down で統一 |
+| 次の一歩ぶんの軽さ | the lightness of just the next step | 暫定 | fuan__aristo 訳出。結論句（ヴィンチアの反復は原文どおり one step と短縮形） |
+| 語を定める | fix our terms | 暫定 | fuan__kantia 訳出。「混同が、誤りの母」= Confusion is the mother of error |
+| 最悪の絵 | the worst picture | 暫定 | fuan__kantia 訳出。本話の核。絵 = picture（像 = image と原文の語で書き分け） |
+| 理性／予想の像／根拠の薄い | reason／an anticipatory image／on thin grounds | 暫定 | fuan__kantia 訳出。カント文脈の標準語 |
+| 蜃気楼／水たまり／地平／日盛り | mirage／puddle／horizon／the full heat of the day | 暫定 | fuan__kantia 訳出。核比喩一式 |
+| 未確定／確定した形 | not yet settled／a settled form | 暫定 | fuan__kantia 訳出 |
+| 空白を像で埋める | fill that blank with an image | 暫定 | fuan__kantia 訳出。欠けを埋める = fill in what's missing（既出）とは対象が異なる |
+| 錯覚／見抜く | illusion／see through | 暫定 | fuan__kantia 訳出。錯覚する = get the illusion（既出）と同系 |
+| 足を取られる／足元 | be tripped up／underfoot | 暫定 | fuan__kantia 訳出。旅人は性別を決めず名詞反復で受ける |
+| 本番 | the real thing | 暫定 | fuan__hegru 訳出。演目を限定しない |
+| 本物 | the real thing | 暫定 | fuan__spino 訳出。本番（同上）と同形になるが原文の語が異なる |
+| 渦中 | in the thick of it | 暫定 | fuan__hegru 訳出。「事のいちばん濃いところ」= the thickest part of the thing。dekaris の渦 = vortex と原文の語で書き分け |
+| 知恵の梟／黄昏 | the owl of wisdom／dusk | 暫定 | fuan__hegru 訳出。原文にミネルヴァの名はないため owl of Minerva と補わない。「梟は、黄昏に飛ぶ」= The owl flies at dusk で反復統一 |
+| まっ昼間／昼の真ん中 | broad daylight／the middle of the day | 暫定 | fuan__hegru 訳出 |
+| 欠陥 | a defect | 暫定 | fuan__hegru／fuan__hue 訳出。両話とも「欠陥じゃない」の反復核語として統一 |
+| 知（働き方） | knowledge | 暫定 | fuan__hegru 訳出。「知とは、そういうものなんだ」= That is what knowledge is。賢者 = sage（代名詞なし） |
+| 怠け／遅れ／形になる | laziness／delay／take shape | 暫定 | fuan__hegru 訳出。遅れは aseri__spino の being behind（競争の遅れ）と文脈で分ける |
+| 飲み込む（そこを） | swallow that down | 暫定 | fuan__hegru 訳出 |
+| 青ざめる／日暮れ | pale（were pale）／sunset | 暫定 | fuan__hegru 訳出 |
+| 裏を取る／疑り深い／取り柄 | verify／suspicious／redeeming quality | 暫定 | fuan__dekaris 訳出。ヴィンチアの紹介 |
+| 当番（任された） | the duty one has been entrusted with | 暫定 | fuan__dekaris 訳出 |
+| ひとつなぎに信じる／別 | believe as one connected piece／separate things | 暫定 | fuan__dekaris 訳出。本話の核の切り分け |
+| 見取り図 | a sketch (of the world) | 暫定 | fuan__dekaris 訳出 |
+| 隙間／みっちり満ちている／物 | gaps／packed full／matter | 暫定 | fuan__dekaris 訳出。物はデカルトの充満の文脈で matter |
+| 渦／一粒の塵／塵 | vortex／one grain of dust／dust | 暫定 | fuan__dekaris 訳出。宇宙の渦のため vortex（aseri__ou の念の渦 = whirlpool と文脈で分ける）。粒 = grain（既出）と同系 |
+| 鈍い | dull | 暫定 | fuan__dekaris 訳出 |
+| 待ち構える／待ち伏せる／狙う | lie in wait／lie in ambush／target | 暫定 | fuan__dekaris 訳出 |
+| 悪意／法則／敵意／読み違える | malice／laws／hostility／misread | 暫定 | fuan__dekaris 訳出。偽 = false、一点 = one point |
+| 刃／霧 | a blade／the fog | 暫定 | fuan__dekaris 訳出。「刃を握った誰か」は someone とし代名詞を付けない |
+| 獣（待ち伏せる）／罪 | a beast lying in ambush／a crime | 暫定 | fuan__dekaris 訳出 |
+| 想像／思い描く・描く | imagination／picture | 暫定 | fuan__spino 訳出。動詞は picture で統一し、絵 = a single picture（hue「一枚の絵」も同形） |
+| 大映しにする／倍率 | project … large／magnification | 暫定 | fuan__spino 訳出。核比喩 |
+| 本体（影を落とす物） | the thing itself | 暫定 | fuan__spino 訳出。本体 = the original（写し身との対、既出）とは別用法として分けた。影 = shadow は第2バッチ節の既出を応用 |
+| 活動力 | power to act | 暫定 | fuan__spino 訳出。術語として断定しない一般形 |
+| 惜しい | a waste（find … a waste） | 暫定 | fuan__spino 訳出。結論語 |
+| 輪郭 | outline | 暫定 | fuan__spino 訳出 |
+| すくむ | freeze up | 暫定 | fuan__spino／fuan__hue／fuan__makiya 訳出。身体反応で統一 |
+| 心配性 | a worrier／being a worrier | 暫定 | fuan__hue 訳出 |
+| 顔（暗がりに描く） | a face（draw a face in the darkness） | 暫定 | fuan__hue 訳出。神 = a god（小文字の一般形とし、God と断定しない） |
+| 正体がない | cannot tell what it is／nothing to identify | 暫定 | fuan__hue 訳出。正体 = true nature（hub 節既出）とは文脈で分ける |
+| 無知／理屈 | ignorance／reasoning | 暫定 | fuan__hue 訳出 |
+| 漠とした | vague | 暫定 | fuan__hue 訳出 |
+| 心の癖 | habit of mind | 暫定 | fuan__hue 訳出。慣れ = habit（おはこ節既出）と同系 |
+| 後ろめたさ／人を食った手つき | guilt／brazen sleight of hand | 暫定 | fuan__hue 訳出。ヴィンチアの hue 評 |
+| 飼われた暮らし／飼われる | a life of being kept by someone／be kept | 暫定 | fuan__makiya 訳出。結論句。pet 等に対象を限定しない |
+| 醒めた（目） | clear-eyed | 暫定 | fuan__makiya 訳出。現実家 = realist は既出 |
+| 代金／取り立てる | the price／collect | 暫定 | fuan__makiya 訳出 |
+| 屋根／軒先／雨宿り | roof／under the eaves／taking shelter from the rain | 暫定 | fuan__makiya 訳出。核比喩一式 |
+| 檻／檻の温もり | cage／the warmth of a cage | 暫定 | fuan__makiya 訳出 |
+| 雨漏りする／放り出される | leak／be thrown out | 暫定 | fuan__makiya 訳出。守る者は性別不明のため they で受ける |
+| いちばん損な取引 | the worst bargain | 暫定 | fuan__makiya 訳出。一番損な賭け = the most losing bet（第4バッチ既出）と原文の語で書き分け |
+| いくらかマシ／痛みの軽い方／害の少ない方 | somewhat better／the side where the pain is lighter／the less harmful side | 暫定 | fuan__makiya 訳出。結論の選択肢一式 |
+| 濡れる覚悟で | prepared to get wet | 暫定 | fuan__makiya 訳出。セオの反復も同形 |
+| 発表会 | the presentation coming up | 暫定 | fuan__ou 訳出。recital 等に限定せず中立形 |
+| 道場 | dojo | 暫定 | fuan__ou 訳出。原語のまま |
+| 手元／手元の一事 | at hand／the one thing at hand | 暫定 | fuan__ou 訳出。核表現、反復も同形 |
+| 引き伸ばされた心地 | stretched-out feeling | 暫定 | fuan__ou 訳出。定義部 |
+| 苗／引き抜く／枯れる | seedlings／pull up／wither | 暫定 | fuan__ou 訳出。核比喩一式 |
+| 実る | ripen | 暫定 | fuan__ou 訳出 |
+| 先取りする | take ahead of time | 暫定 | fuan__ou 訳出。ヴィンチア結びと同形 |
+| 心がやせる／地面が薄くなる | heart grows thin／ground grows thin | 暫定 | fuan__ou 訳出。対で統一 |
+| 今日の一本 | today's one seedling | 暫定 | fuan__ou 訳出。結論句、3回同形 |
+| 世話（今日できる） | care (that can be done today) | 暫定 | fuan__ou 訳出 |
+| 一番小さく、それを一度やる | Do that once, in the smallest way | 暫定 | fuan__ou 訳出。既出「一番小さく動け = Move in the smallest way」の変形 |
