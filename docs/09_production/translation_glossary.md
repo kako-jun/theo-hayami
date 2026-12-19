@@ -189,7 +189,8 @@
 
 | 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
 |---|---|---|---|---|
-| 枕元の扉 | the door by my pillow | 暫定 | act4-04 訳出（Issue #19） | 題 "The Door by the Pillow"（names.ts STORY_TITLES_EN）と同語で統一 |
+| 枕元の扉 | the door by my pillow | 暫定 | act4-04 訳出（Issue #19） | 題 "The Door by the Pillow"（names.ts STORY_TITLES_EN）の the に対し、本文ではセオ自身の枕元として my で対応 |
 | 思考の遺跡 | the ruins of thought | 暫定 | act4-05 訳出（Issue #19） | 題 "The Ruins of Thought"（names.ts）と一致。本文の「遺跡みたいに」も ruins で統一 |
 | 次の頁へ（選択肢） | To the next page | 暫定 | act4-04／act4-05 訳出（Issue #19） | ジャンプ先 slug は不変。本文中の「次の頁をめくる」も turn to the next page で対応 |
-| 世界の切れ目 | the seams of the world | 暫定 | act4-05 訳出（Issue #19） | 「前なら見えなかった線が見える」の線の在り処として |
+| 世界の切れ目 | the seams of the world | 暫定 | act4-05 訳出（Issue #19） | 「前なら見えなかった線が見える」の線の在り処として。代替案 "the breaks in the world"／"the cracks of the world" は検討のうえ見送った |
+| 使い方 | how to use what they left | 暫定 | act4-05 訳出（Issue #19） | 本章の主題語（「みんなが残したのは、答えじゃなかった。使い方だったんだ。」）。act4-08 の「言葉の使い方」にも同じ形で統一する |
