@@ -22,7 +22,7 @@ Before that, I would like to divide the desire into several kinds. Wanting to se
 
 [テロップ: "Instructions for Practical Living", 種別=しおり]
 **Ou** (ou/normal, 右):
-Once you have divided them, you only have to make it an act. To tell someone how you feel is not to produce the reply you hope for. It is to offer what is in my heart in a form the other person can choose about. That is the Unity of Knowledge and Action.
+Once you have divided them, you only have to make it an act. To tell someone how you feel is not to produce the reply you hope for. It is to offer what is in my heart in a form that leaves the other person free to choose. That is the Unity of Knowledge and Action.
 
 **Hegru** (hegru/firm, 右):
 But if you only keep preparing, you stay in the same place. If, fearing a future in which you are turned down, you keep putting the possibility off, that is the same as standing still without passing through negation.
@@ -50,7 +50,7 @@ So the problem is not how skillfully you say it, but the shape of the relationsh
 A nod won by falsehood is not the voice of innate knowledge. I call that not yet knowing. Whether you could offer it with an unclouded heart comes before the answer.
 
 **Hegru** (hegru/firm, 右):
-Then a confession is not a transaction. It is the act of setting a fantasy down, toward a place where two people can see the same reality. If you can choose whether to draw near or to step away, I am already touching the truth of the relationship. The answer lies outside winning and losing.
+Then a confession is not a transaction. It is the act of setting a fantasy down, toward a place where two people can see the same reality. If I can choose whether to draw near or to step away, I am already touching the truth of the relationship. The answer lies outside winning and losing.
 
 [テロップ: "Nicomachean Ethics", Books VIII and IX, 種別=しおり]
 **Aristo** (aristo/soften, 右):

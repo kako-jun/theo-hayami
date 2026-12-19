@@ -30,7 +30,7 @@ That extension is precisely reason's bad habit. What experience hands over is al
 And what we can picture, and what is actually so, are different things. Just because we can imagine there being no bottom, it doesn't follow that that's the true one. I think this unbalanced feeling is the sound of the imagination outrunning experience and ringing out. It's not a bad thing.
 
 **Theo** (theo/notice, 右):
-……I can't check with my eyes, so let me ask through a comparison. For me, temperature is the very shape of the world. The letters I read with my fingers, and the shape of a teacup, too, can go on being there because they hardly move. If everything leaned toward the upper side, surely no shape would remain.
+……I can't check with my eyes, so let me put it as a comparison. For me, temperature is the very shape of the world. The letters I read with my fingers, and the shape of a teacup, too, can go on being there because they hardly move. If everything leaned toward the upper side, surely no shape would remain.
 
 **Kantia** (kantia/notice, 右):
 ……Theo, does that mean, then, that where we live is the side that has almost stopped?
@@ -43,13 +43,13 @@ The world I can touch and read is always at the edge of the cold side. So rather
 
 [テロップ: "Critique of Pure Reason" (Transcendental Dialectic), 種別=しおり]
 **Kantia** (kantia/observe, 右):
-Whether there is another world line is a question to which reason cannot give an answer. But just because no answer comes out, there is no need to let go of the question itself. I, too, think that going on asking is one of reason's works.
+Whether there is another world line is a question to which reason cannot give an answer. But just because no answer comes out, there is no need to let go of the question itself. I, too, think that going on asking is one of reason's tasks.
 
 **Hue** (hue/soften, 右):
 It's enough if we don't forget that imagination and experience are different things. Going on asking, with no answer coming out, is no trouble at all. Rather, not stopping that hand seems to me the way I live.
 
 **Theo** (theo/normal, 右):
-That the floor is close -- even with the wonder left as it is, it has started to feel like not a bad story. That I can check where I am, right now, by the warmth of a teacup, is thanks to the floor being close, after all.
+That the floor is close -- even with the wonder left as it is, it has started to feel like not a bad story. That I can check where I am, right now, by the heat of a teacup, is thanks to the floor being close, after all.
 
 **Kantia** (kantia/firm, 右):
 The wonder need not be erased. Experience gives no answer, and reason does not close the question, either. But the fact that the floor is close is, turned over, also the condition under which things can keep their shape as things.
@@ -64,7 +64,7 @@ The wonder can be held just as wonder. Today, too, I am touching letters near th
 To ask whether the world has an end is the disposition of your reason. You may go on asking, with no answer coming out. That is proof that reason is working as it should.
 
 **Hue** (hue/soften, 右):
-That intuition of yours, that "an endless below would be more natural" -- I'd like you to doubt that first. What can be imagined and what the world is actually like are different things, and an unbalanced sense of wrongness is something you can, surprisingly, keep calm company with.
+That intuition of yours, that "an endless below would be more natural" -- I'd like you to doubt that first. What can be imagined and what the world is actually like are different things, and a sense of incongruity that doesn't balance out is something you can, surprisingly, keep calm company with.
 
 **Theo** (theo/soften, 右):
 You are standing near that floor, too. Even if the top is an open sky, it is only near the floor that things have shape. Today, too, near that floor, I am reading letters with my fingertips.

@@ -40,7 +40,7 @@ Even so, there are moments when you collide head-on. If, there, you decide that 
 
 [テロップ: "Ethics", Part III, Definition 3, 種別=しおり]
 **Spino** (spino/soften, 右):
-Why did the other person come to think that way? Just looking at that chain of causes changes the shape of anger. Rather than forgiving, first increase the power of understanding. As understanding increases, passive sadness draws a little closer to the active.
+Why did the other person come to think that way? Just looking at that chain of causes changes the shape of anger. Rather than forgiving, first increase the power of understanding. As understanding increases, passive sadness draws a little closer to being active.
 
 **Aristo** (aristo/observe, 右):
 However, understanding and agreement are different. Let us divide this, too. To understand the other person's premises is not to adopt their conclusion. Even if you classify a poison, you do not have to drink it.
@@ -52,14 +52,14 @@ However, understanding and agreement are different. Let us divide this, too. To 
 Hmm. What are we raising?
 
 **Hegru** (hegru/firm, 右):
-The question itself. If it is only "how do I persuade them," it becomes a matter of moving the other person over to your side. But the real problem is whether two people in opposition can remain in the same place. Even if persuasion fails, is there a way not to break the place itself? Let us raise it to there.
+The question itself. If it is only "how do I persuade them," it becomes a matter of moving the other person over to your side. But the real problem is whether two people in opposition can remain in the same setting. Even if persuasion fails, is there a way not to break the setting itself? Let us raise it to there.
 
 [テロップ: "Theological-Political Treatise", Ch. 20, 種別=しおり]
 **Spino** (spino/normal, 右):
 That is good. Another person's mind cannot be ruled by law. Thought is born from the chain of that person's causes. If you force it to bend, you only create another cause, called resistance.
 
 **Aristo** (aristo/firm, 右):
-Then, in practice, it goes like this. Is it a conversation to change the other person, a conversation to share a checking of the facts, or a conversation to draw a boundary line? Divide it into these three. You must not make all of them into conversations of persuasion.
+Then, in practice, it goes like this. Is it a conversation to change the other person, a conversation for checking the facts together, or a conversation to draw a boundary line? Divide it into these three. You must not make all of them into conversations of persuasion.
 
 [テロップ: "Science of Logic" (Doctrine of Being), 種別=しおり]
 **Hegru** (hegru/normal, 右):
@@ -72,7 +72,7 @@ If I were to give a conclusion: when you face someone you cannot persuade, first
 Let me sum it up from my side, too. Do not lump together everyone you cannot persuade. A lack of information, a difference of purpose, a difference of setting. Divide it into these three. Once divided, you can see which words should be spoken, and which words would be wasted.
 
 **Hegru** (hegru/firm, 右):
-And do not call a conversation you cannot win a loss. If the opposition remains, that is not the end. You can expose both your own one-sidedness and the other person's one-sidedness to negation, and make it an occasion to recombine what to keep and what to throw away. On top of that, draw the boundary anew, and keep the same place. Truth is not the result of a single blow. It is the whole of the road you have walked.
+And do not call a conversation you cannot win a loss. If the opposition remains, that is not the end. You can expose both your own one-sidedness and the other person's one-sidedness to negation, and make it an occasion to recombine what to keep and what to throw away. On top of that, draw the boundary anew, and keep the same setting. Truth is not the result of a single blow. It is the whole of the road you have walked.
 
 **Spino** (spino/normal, 右):
 Tomorrow, when you picture that person, you do not have to write a rebuttal right away. First, write just one line. "Is this a lack of information, a difference of purpose, or a difference of setting?" That one line makes a new riverbed in the flow of anger.

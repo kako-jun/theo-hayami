@@ -45,7 +45,7 @@ That is exactly why using dignity as an excuse not to look at the market is also
 That's right. A human being, as such, is not merchandise. But a deliverable is merchandise. Then hold arms of your own. Becoming the side that uses artificial intelligence is shallow, on its own. A position that stands on borrowed arms alone collapses at the lender's mood. The judgment that remains no matter which tool you use, the eye that knows the customer, the responsibility to steel yourself when things fail. Make those your own arms.
 
 **Ou** (ou/explain, 右):
-Move in the smallest way. From today's work, you need choose only one thing. The part you may leave to artificial intelligence. The part you must not leave to it. And, after leaving it, the part you yourself check. Write those three out separately.
+Move in the smallest way. From today's work, you need only choose one thing. The part you may leave to artificial intelligence. The part you must not leave to it. And, after leaving it, the part you yourself check. Write those three out separately.
 
 **Kantia** (kantia/firm, 右):
 That is good training. It draws the boundary of judgment. You come to ask not only "Can artificial intelligence do it?" but "On what grounds do I entrust it?"
@@ -69,7 +69,7 @@ It is polishing yourself on actual affairs. Polish the heart on top of real work
 
 [テロップ: "The Prince", Ch. 15, 種別=しおり]
 **Makiya** (makiya/close, 右):
-The conclusion. The anxiety that artificial intelligence may take your job is half right. The part you were selling on repetition alone will lose its price. Don't put on airs there. See it as it is.
+The conclusion. The anxiety that artificial intelligence may take your job is half right. The part you were selling on repetition alone will fall in price. Don't put on airs there. See it as it is.
 
 **Kantia** (kantia/firm, 右):
 But the anxiety need not become a verdict on your whole life. Keep separate the procedures that may be replaced and the responsibility that must not be. You must not identify yourself with the price of a deliverable.

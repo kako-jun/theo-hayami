@@ -352,3 +352,6 @@
 | 人格 | personhood | 暫定 | ai-extinction 訳出（Issue #31） | カント文脈の標準語 |
 | 場の違い | a difference of setting | 暫定 | unpersuadable 訳出（Issue #31） | 三分類の第三項。場所でなく会話の枠組みの違いとして |
 | 受動／能動（スピノ） | passive / active | 暫定 | unpersuadable 訳出（Issue #31） | 『エチカ』の感情論の標準対語 |
+| 契機 | occasion | 暫定 | ai-extinction／unpersuadable 訳出（Issue #31） | 弁証法用語の "moment"（Moment）に寄せると術語としての解釈を断定するため、日常語として中立な occasion で統一（PR #34 レビューで採用確定） |
+| 世界線 | world line | 暫定 | temperature 訳出（Issue #31） | 確立した訳語。"another timeline" は時間分岐の含意を足すため不採用。セオの用語をカンティアがそのまま受ける反復構造を保つ（PR #34 レビューで採用確定） |
+| 主人／奴隷 | master / slave | 暫定 | confession 訳出（Issue #31） | 学術形 "lord / bondsman" は『精神現象学』自己意識章の術語引用の場合。本話は「相手の顔色の奴隷」という日常比喩への転用のため plain な形（PR #34 レビューで採用確定） |

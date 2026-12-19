@@ -57,7 +57,7 @@ What is more, the crisis of humankind does not lie only in the moment the body p
 Even if you survive, if you have the tools decide everything for you, is that a win? I find it doubtful.
 
 **Kantia** (kantia/observe, 右):
-I admit that what an individual can do is limited. But being limited does not make it meaningless. Tell exaggerated information apart. Support the voices that question institutions. In your own work or study, do not hand things over without verifying the output. Small autonomy is not light.
+I admit that what an individual can do is limited. But being limited does not make it meaningless. Tell exaggerated information apart. Support the voices that question institutions. In your own work or study, do not hand things over without verifying the output. Small autonomy carries weight.
 
 **Makiya** (makiya/firm, 右):
 If you are in an organization, it is more concrete still. Who approves it. Do logs remain. Can it be stopped when it fails. Are you outsourcing responsibility. The more convenient the tool, the less you should begrudge the trouble before using it.
