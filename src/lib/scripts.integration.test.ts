@@ -474,7 +474,7 @@ describe("hasEnglishScript: 実データの安全網（Issue #10）", () => {
   });
 
   it("未訳の本筋セルは false", () => {
-    expect(hasEnglishScript("main/act3-04.md")).toBe(false);
+    expect(hasEnglishScript("main/act4-06.md")).toBe(false);
   });
 });
 

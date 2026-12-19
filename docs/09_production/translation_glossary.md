@@ -25,8 +25,8 @@
 | 業（作品全体の説明） | the human condition | 確定 | Issue #8 / PR #9 / site_structure.md | タグライン: `Ask timeless minds about the human condition` |
 | 業（導線・索引） | question | 確定 | Issue #8 / PR #9 | `By question` / `Choose by question` / `Ask {name} another question`。旧: By human condition（導線では不採用） |
 | 悩み（導線） | what's on your mind | 確定 | Issue #8 | 旧: Choose by worry |
-| 完全なる答えの本 | （未定） | 要判断 | final_truth.md（万物の理論） | サイト側に確定訳なし。act4 の翻訳前に確定する |
-| 答えの本 | （未定） | 要判断 | four_act_structure.md 第四幕「答えの本と卒業」 | act4 見出しは `Act Four: The Book of Answers`（names.ts ACT_HEADINGS_EN で確定）。本文中の呼称は別途 |
+| 完全なる答えの本 | the Book of Answers | 確定 | kako-jun 確定（2026-12-19）/ final_truth.md（万物の理論） | 『答えの本』と同じ本の正式名として同一の確定訳を使う。本文で「完全な」が描写として使われる箇所（act4-01 の 92・102 行目等）は名指しではなく "a complete answer" 等の描写処理とする |
+| 答えの本 | the Book of Answers | 確定 | kako-jun 確定（2026-12-19）/ four_act_structure.md 第四幕「答えの本と卒業」 | act4 見出し `Act Four: The Book of Answers`（names.ts ACT_HEADINGS_EN で確定）と一致。派生形: 選択肢「答えの本を開く」= "Open the Book of Answers"、act4-02 題は "The Book of Answers: A Complete Explanation" 形式 |
 | 消失 | disappearing / vanish | 暫定 | Issue #8「物語の消失と響き合う disappearing は維持候補」/ STORY_TITLES_EN（The Rule of Vanishing 等） | 文脈で使い分け。確定化は本編レビュー時 |
 | 想起 | （未定） | 要判断 | world_design.md（アナムネーシス） | recollection / anamnesis の採否は act1 翻訳時 |
 | けふのティータイム（コーナー名） | Today's Tea Time | 確定 | Issue #8（コーナー名は維持） | 案内文は `Topical questions … at the residents' tea table` 側を参照 |
@@ -194,3 +194,34 @@
 | 次の頁へ（選択肢） | To the next page | 暫定 | act4-04／act4-05 訳出（Issue #19） | ジャンプ先 slug は不変。本文中の「次の頁をめくる」も turn to the next page で対応 |
 | 世界の切れ目 | the seams of the world | 暫定 | act4-05 訳出（Issue #19） | 「前なら見えなかった線が見える」の線の在り処として。代替案 "the breaks in the world"／"the cracks of the world" は検討のうえ見送った |
 | 使い方 | how to use what they left | 暫定 | act4-05 訳出（Issue #19） | 本章の主題語（「みんなが残したのは、答えじゃなかった。使い方だったんだ。」）。act4-08 の「言葉の使い方」にも同じ形で統一する |
+
+### act3-04（Issue #19 PR-3）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 梯子（住人の比喩） | a ladder | 暫定 | act3-04 訳出（Issue #19） | ヴィンチアの比喩（「それは、梯子ではない」）。『答えの本』の対概念として |
+| 黒幕 | the mastermind | 暫定 | act3-04／act4-02 訳出（Issue #19） | 作中で疑いとして持ち出される語。黒幕が実在すると断定する訳にはしない |
+| 管理者 | an administrator | 暫定 | act3-04 訳出（Issue #19） | 「管理者じゃない」の否定文脈で使用 |
+| いちばん古い問い | the oldest question | 暫定 | act3-04 訳出（Issue #19） | |
+| 好奇心 | curiosity | 暫定 | act3-04 訳出（Issue #19） | |
+| 汲み尽くされた（消失の描写） | drawn dry | 暫定 | act3-04 訳出（Issue #19） | 水を汲み尽くす比喩として |
+| 宇宙の設計図 | a blueprint of the universe | 暫定 | act3-04 訳出（Issue #19） | 『答えの本』の説明（「すべての梯子を、一枚の図に畳もうとするもの」） |
+| 一枚の図 | a single diagram | 暫定 | act3-04／act4-01／act4-02 訳出（Issue #19） | 図 = diagram で統一（act4-03 の「図の一部」・act4-06 題 "A Single Diagram" とも一致） |
+| 完全な説明 | a complete explanation | 暫定 | act3-04／act4-02 訳出（Issue #19） | act4-02 題の副題側（names.ts 正本は "The Complete Explanation"、kako 確定形式 "A Complete Explanation" との冠詞の差異は判断待ちとして別途報告） |
+| 欠けを埋める | to fill in what's missing | 暫定 | act3-04 訳出（Issue #19） | |
+| 最後の誘惑 | the final temptation | 暫定 | act3-04 訳出（Issue #19） | 『答えの本』の位置づけ |
+| 残った声（選択肢） | the remaining voices | 暫定 | act3-04 訳出（Issue #19） | 選択肢文 |
+
+### act4-01〜act4-03（Issue #19 PR-3）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 禁じられた書庫 | the forbidden archive | 暫定 | act4-01 訳出（Issue #19） | |
+| 具体物 | concrete things | 暫定 | act4-01／act4-03 訳出（Issue #19） | act4-01 の「しつこい具体物」= "stubborn, concrete things" |
+| 背表紙（題のない背表紙） | spines (with no titles) | 暫定 | act4-01 訳出（Issue #19） | |
+| 万物の理論 | a theory of everything | 暫定 | act4-02 訳出（Issue #19） | 『完全なる答えの本』の根拠 final_truth.md の語。本文では不定冠詞の描写形 |
+| 数式／式 | formula | 暫定 | act4-02 訳出（Issue #19） | 「ひとつの式で説明する」= "a single formula" |
+| 答えの甘さ | the sweetness of an answer | 暫定 | act4-02 訳出（Issue #19） | |
+| 現実の崩壊 | the collapse of reality | 暫定 | act4-02 訳出（Issue #19） | 「崩れた = collapsed / fell」（§1・暫定）の名詞形 |
+| 最初の頁を見る（選択肢） | Look at the first page | 暫定 | act4-02 訳出（Issue #19） | 選択肢文 |
+| 帰り道 | my way home | 暫定 | act4-03 訳出（Issue #19） | 本章の核語（「ボクの、帰り道になってる」） |
