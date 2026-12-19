@@ -14,7 +14,7 @@ title: "I feel left behind"
 Oh, Theo. Today you have the face of someone chasing nothing but another person's back, out of breath. The footsteps running beside you sound oddly fast -- those are the eyes. Let Dekaris hear it. He is a man who will first set to doubting that "ruler" you grip as a matter of course.
 
 **Theo** (theo/akarame, 左):
-I've been watching colleagues who started with me get promoted one after another, and I feel impatient, Dekaris. We should have started from the same place, but that colleague keeps going farther and farther ahead. I alone am left far behind. When I grow impatient, my fingertips turn quietly cold, and the soles of my feet feel floaty, as if they weren't touching the ground. I feel left behind, and I can't stop it.
+I've been watching colleagues who started with me get promoted one after another, and I feel hurried along, Dekaris. We started from the same place, or so I thought, but that colleague keeps going farther and farther ahead. I alone am left far behind. When I grow impatient, my fingertips turn cold with a sudden chill, and the soles of my feet feel floaty, as if they weren't touching the ground. I feel left behind, and I can't stop it.
 
 **Dekaris** (dekaris/firm, 右):
 Left behind. Is that true? First, we break that down. --You just lined it up: "They're ahead, I'm behind." I ask you. That "ahead" and "behind": on top of what? Aren't you putting yourself and the one beside you on the same single ruler?
@@ -35,10 +35,10 @@ Exactly. A scale is a different thing for each thing it measures. And yet you gr
 But… aren't we all aiming for the same goal, running the same road? That's why there is fast and slow…
 
 **Dekaris** (dekaris/firm, 右):
-That is the assumption to begin with. Everyone competing, advancing over a single row of marks -- who confirmed that? A ruler that measures speed and a ruler that measures depth are different. Your problem and the problem of the one beside you may be things measured on different scales. And yet you lay them over one another as you please, and put yourself behind as you please.
+That is the assumption to begin with. Everyone competing, advancing over a single row of marks -- who confirmed that? A ruler that measures speed and a ruler that measures depth are different. Your problem and the problem of the one beside you may be things measured on different scales. And yet you lay them over one another on your own, and put yourself behind on your own.
 
 **Theo** (theo/notice, 左):
-As I pleased… I laid them over one another. That colleague's marks and my marks may really be different things.
+On my own… I laid them over one another. That colleague's marks and my marks may really be different things.
 
 [テロップ: "Rules for the Direction of the Mind", Rule 4, 種別=しおり]
 **Dekaris** (dekaris/close, 右):

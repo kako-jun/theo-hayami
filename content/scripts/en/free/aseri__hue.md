@@ -14,7 +14,7 @@ title: "I feel left behind"
 Oh, Theo. You are only sitting, and yet your leg will not stop jiggling. Hurried along by something, about to be left behind -- that is how you look. Hue, can I leave this to you? Even with a story of a hurried heart, you somehow take your time leading it off toward the workings of the mind.
 
 **Theo** (theo/akarame, 左):
-At night, alone in my room, looking at social media, I feel impatient the whole time. Everyone around me keeps going on ahead, and I feel as if I am the only one left behind. Behind, behind -- deep in my chest it fidgets and fidgets, and I can't stop it.
+At night, alone in my room, looking at social media, I feel hurried along the whole time. Everyone around me keeps going on ahead, and I feel as if I am the only one left behind. Behind, behind -- deep in my chest it fidgets and fidgets, and I can't stop it.
 
 **Hue** (hue/observe, 右):
 Huh. "Left behind," is it. …Say, tell me. That "behind" of yours -- where out there do you think it is, exactly? Think it through. Was there a line stuck up somewhere in the world, like a mark on a scale, saying "get this far and you are right"?
@@ -36,7 +36,7 @@ Right? But think it through. Which was really moving, then? The scenery outside?
 
 [テロップ: "A Treatise of Human Nature", Book I, Part iii, Section 14, 種別=しおり]
 **Hue** (hue/explain, 右):
-That is it. Impatience is probably the same. It looks as if "the world keeps going on ahead, and I am left behind." But what's really hurrying isn't the world. It's the inside of your heart. That hurried feeling, your heart trying to shift itself forward in a fluster. You stick that onto the scenery outside and look at it. That's why you get the illusion that the world is flying backward.
+That's it. Impatience is probably the same. It looks as if "the world keeps going on ahead, and I am left behind." But what's really hurrying isn't the world. It's the inside of your heart. That hurried feeling, your heart trying to shift itself forward in a fluster. You stick that onto the scenery outside and look at it. That's why you get the illusion that the world is flying backward.
 
 **Vincia** (vincia/soften, 右):
 Heh. To take Theo's "I feel left behind" and, before anyone notices, lead it all the way to scenery flowing past a window. You quietly stop a world that was supposed to be running outside. What was moving was the heart on this side, you say. As always, a man who leisurely reels in the rope of people's hurried hearts.
@@ -51,7 +51,7 @@ Yeah, the world moving is true. That does not vanish. But go looking for that ma
 …Just sticking it on. There is no mark outside; I was projecting the hurried feeling inside me onto the world.
 
 **Hue** (hue/soften, 右):
-Yes, that is fine. In the end, that impatience is proof that you are a person who wants to move forward. It is not a bad thing. Only, if you blame it on the scenery outside, the whole world starts to look like an enemy. Take your hands off the window and notice that the one hurrying is this side -- and you start to see that the scenery is only quietly there. That makes it a little easier to breathe, doesn't it?
+Yeah, that's fine. In the end, that impatience is proof that you are a person who wants to move forward. It is not a bad thing. Only, if you blame it on the scenery outside, the whole world starts to look like an enemy. Take your hands off the window and notice that the one hurrying is this side -- and you start to see that the scenery is only quietly there. That makes it a little easier to breathe, doesn't it?
 
 [選択]
 - Ask another resident the same question → aseri-menu

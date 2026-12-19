@@ -24,13 +24,13 @@ Hmph. First, let me say this -- if you think that impatience is a bad thing, tha
 Impatience… is of use? But it hurts this much. Deep in my chest, it feels as if I am being hurried along the whole time, and I never get any rest…
 
 **Makiya** (makiya/explain, 右):
-The pain is not the fault of impatience itself. It is because you do not know how to fold it away. --Listen. Rome's dictator always had a "term" attached. Six months, say. When the day came, however much power he held, he folded it away cleanly and went back to being an ordinary citizen. A line marking the end was drawn from the start for that concentrating power. That is the crux.
+The pain is not the fault of impatience itself. It is because you do not know how to fold it away. --Listen. Rome's dictator always had a "term" attached. Six months, say. When the day came, however much power they held, they folded it away cleanly and went back to being an ordinary citizen. A line marking the end was drawn from the start for that concentrating power. That is the crux.
 
 **Theo** (theo/think, 左):
 A term… A line marking the end. But my impatience -- I have not decided when I may fold it away… It has been left on the whole time.
 
 **Makiya** (makiya/observe, 右):
-There it is. Picture one hourglass. Turn it over, and until the sand has run out, you may be as impatient as you like. Gather it into one point and force your way through. But when the sand has fallen -- there the dictator's term expires. Let go with your hands and loosen your shoulders. The one who runs on, impatient the whole time, with no hourglass, is the one who breaks first, by their own doing.
+There it is. Picture one hourglass. Turn it over, and until the sand has run out, you may hurry with everything you have. Gather it into one point and force your way through. But when the sand has fallen -- there the dictator's term expires. Let go with your hands and loosen your shoulders. The one who runs on, impatient the whole time, with no hourglass, is the one who breaks first, by their own doing.
 
 **Theo** (theo/notice, 左):
 Until the sand runs out… Ah… I was running without an hourglass. That is why I did not know where I could stop, and my shoulders stayed stiff the whole time…

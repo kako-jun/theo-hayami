@@ -420,13 +420,13 @@
 
 | 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
 |---|---|---|---|---|
-| 焦り（主題語） | impatience | 暫定 | free 訳出（Issue #38） | 見出し Impatience（en hub aseri-menu 独白 "how they see impatience" と一致）に寄せ名詞は全話 impatience で統一。動詞・感覚の描写は hurry / be hurried along 等と文脈で分け、「置いていかれる不安」の含意を補う |
+| 焦り（主題語） | impatience | 暫定 | free 訳出（Issue #38） | 見出し Impatience（en hub aseri-menu 独白 "how they see impatience" と一致）に寄せ名詞は全話 impatience で統一。形容詞 impatient も主題語として使うが、セオの感覚描写では hurry / be hurried along 系に寄せて「置いていかれる不安」の含意を補う（PR #40 レビュー） |
 | 自然な場所 | "natural place" | 暫定 | aseri__aristo 訳出 | アリストテレス自然学の標準語。引用符付きで術語提示 |
 | 本性 | nature | 暫定 | aseri__aristo／aseri__spino 訳出 | 「本性に従って」「違う本性からは、違う歩幅が生まれる」。能力名 God or Nature とは別用法 |
 | 行き先 | destination | 暫定 | aseri__aristo 訳出 | 火／石・セオ／後輩で統一 |
 | 定規（アリスト） | measuring stick | 暫定 | aseri__aristo 訳出 | デカリスの物差し = ruler と原文の語で書き分け |
 | 最高善 | the highest good | 暫定 | aseri__kantia 訳出 | カント標準訳。徳 = virtue、幸福 = happiness、実践理性 = practical reason も標準訳 |
-| 理念 | an idea | 暫定 | aseri__kantia 訳出 | カント術語（Idee）の標準訳。イデア／観念とは別語であり、概念『灯』・イデアの要判断には当たらないと判断。代替の an ideal は直後の理想状態 = an ideal state と混線するため不採用。なお idea の一般使用は第1バッチ節「観念」行の慣用句記録と同系で、イデア概念の判断ではない |
+| 理念 | an idea | 暫定 | aseri__kantia 訳出 | カント術語（Idee）の標準訳。イデア／観念とは別語であり、概念『灯』・イデアの要判断には当たらないと判断。代替の an ideal は直後の理想状態 = an ideal state と混線するため不採用。カント術語 Idee の標準訳であり、イデア概念の判断ではない（一般使用の前例にしない。PR #40 レビュー） |
 | 無限に続く前進 | an endless progress | 暫定 | aseri__kantia 訳出 | カントの endless progress |
 | 着くべき地点 | a "point that must be reached" | 暫定 | aseri__kantia 訳出 | カンティアの命名として引用符付き |
 | ひと目盛り | a single tick mark | 暫定 | aseri__kantia 訳出 | 坂の比喩内の目盛り。デカリスの目盛り = marks、ヒューの目盛り = a mark と文脈で分ける |
@@ -457,7 +457,7 @@
 | 味方（焦りが味方になる） | ally | 暫定 | aseri__makiya 訳出 | 本話の結論語 |
 | 念（小さな念） | small thoughts | 暫定 | aseri__ou 訳出 | 本話の核。観念（a mere notion・第1バッチ節）とは別語として thoughts に寄せた |
 | 省察克治 | self-examination and self-overcoming | 暫定 | aseri__ou 訳出 | 陽明学の術語。原語併記はせず、直後の説明文と併置して解釈の断定を避けた |
-| 漫然と（見る／眺める） | vaguely | 暫定 | aseri__ou 訳出 | 「漫然と見ている」「漫然と眺めるな」両方で統一 |
+| 漫然と（見る／眺める） | without focus / absently | 暫定 | aseri__ou 訳出 | 「漫然と見ている」= looking without focus、「漫然と眺めるな」= Do not gaze absently。vaguely は「曖昧に」に寄るため不採用（PR #40 レビュー） |
 | 鼠穴／鼠／猫／前足 | mouse hole / mouse / cat / forepaw | 暫定 | aseri__ou 訳出 | 本話の核比喩一式 |
 | 取り押さえる／鎮める | pin down / settle | 暫定 | aseri__ou 訳出 | 押さえる動作と鎮める結果を原文どおり書き分け |
 | 名指す／名を呼ばれる | name / be called by name | 暫定 | aseri__ou 訳出 | 本話の結論の動作。「名前で呼んで」も call by name で統一 |

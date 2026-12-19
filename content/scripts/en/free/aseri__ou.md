@@ -24,7 +24,7 @@ Small thoughts… one after another? But to me it feels like one great wave, all
 
 [テロップ: "Instructions for Practical Living", 種別=しおり]
 **Ou** (ou/explain, 右):
-You cannot separate them because you are looking vaguely. Listen. Keep your heart like a cat poised before a mouse hole. A thought of impatience is a mouse. It stirs, just a little. Pin that one down with a forepaw, before it starts to run. --The people of old called this self-examination and self-overcoming. Examining your own thoughts, and as each one arises, pinning them down one by one and settling them: that is the practice.
+You cannot separate them because you are looking without focus. Listen. Keep your heart like a cat poised before a mouse hole. A thought of impatience is a mouse. It stirs, just a little. Pin that one down with a forepaw, before it starts to run. --The people of old called this self-examination and self-overcoming. Examining your own thoughts, and as each one arises, pinning them down one by one and settling them: that is the practice.
 
 **Theo** (theo/notice, 左):
 A cat after a mouse… The one that moved, right there, in a flash.
@@ -36,10 +36,10 @@ Yes. Miss one, and they grow to two, to three. Grow, and they become a swarm; be
 But… how do I pin it down? Feelings do not stop just because I think to stop them. Even a cat cannot keep watch all the time.
 
 **Ou** (ou/explain, 右):
-Name it. The next time your chest fidgets, catch that one thought and say to it: "What moved just now was 'I will be left behind.'" A thought called by name stops there. As a cat puts out a forepaw, that is all. Merely understanding changes nothing. Do not gaze vaguely. Name the moment it moved, and settle it.
+Name it. The next time your chest fidgets, catch that one thought and say to it: "What moved just now was 'I will be left behind.'" A thought called by name stops there. As a cat puts out a forepaw, that is all. Merely understanding changes nothing. Do not gaze absently. Name the moment it moved, and settle it.
 
 **Theo** (theo/soften, 左):
-…"What moved just now was this." Not fighting the whole whirlpool, but calling the one mouse before me by name and pinning it down. That, I feel I could do now. Somehow, my chest, which was all in a whirl, has grown a little quiet.
+…"What moved just now was this." Not fighting the whole whirlpool, but calling the one mouse before me by name and pinning it down. That… I feel I could do now. Somehow, my chest, which was all in a whirl, has grown a little quiet.
 
 **Ou** (ou/close, 右):
 That is good. Act, and you will understand. Settle one, and by that much the whirlpool grows smaller. --What was swirling around you was not someone who went on ahead. It was the thoughts you missed and let grow. You do not need them all. The one that moved just now is enough.

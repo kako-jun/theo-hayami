@@ -14,7 +14,7 @@ title: "I feel left behind"
 Well, Theo. You have been walking along looking back over your shoulder, again and again. As if the back of someone ahead of you keeps drawing farther away -- your feet tangling, only your breath rising. Tell Aristo about it. He is a man who will separate out and show you whether that road you are running is really the only one.
 
 **Theo** (theo/akarame, 左):
-The truth is, a junior in my club overtook me in no time at all. We should have started from the same place, but that junior alone keeps going farther and farther ahead. Before I knew it, I was the only one far behind. I have to catch up soon, or I'll be left behind -- and the more impatient I get, the more my feet tangle and my breathing grows shallow.
+The truth is, a junior in my club overtook me in no time at all. We started from the same place, or so I thought, but that junior alone keeps going farther and farther ahead. Before I knew it, I was the only one far behind. I have to catch up soon, or I'll be left behind -- and the more impatient I get, the more my feet tangle and my breathing grows shallow.
 
 **Aristo** (aristo/observe, 右):
 I see. First, let us separate them and look, Theo. Right now, you are gripping one thing as if it were obvious. "That junior and I are running the same single road" -- that is what you have assumed. But to me, two different things look mixed together there. A single road, and each person's destination. Shall we untangle them?
@@ -42,7 +42,7 @@ Yes. Fire heads up, a stone heads down. Each follows its own nature, advancing t
 …No. Because a stone goes down. It isn't aiming up at all.
 
 **Aristo** (aristo/firm, 右):
-Exactly. Lining up things with different destinations on the same single road, and comparing which is fast and which is slow -- that misses the mark to begin with. Fire to fire's place, a stone to a stone's place. This is a metaphor from old natural philosophy, but the error in how we compare is the same now. Because you try to measure both with the same measuring stick, one side always looks as if it is "losing." You and that junior are not necessarily competing on the same line, either. First, you should separate out and observe what each of you makes work well.
+Exactly. Lining up things with different destinations on the same single road, and comparing which is fast and which is slow -- that misses the mark to begin with. Fire to fire's place, a stone to a stone's place. This is a metaphor from old natural philosophy, but the error in how we compare is the same now. Because you try to measure both with the same measuring stick, one side always looks as if it is "losing." You and that junior are not necessarily competing on the same line, either. First, separate out and look at what each of you does well.
 
 **Theo** (theo/sad, 左):
 But… what if we are aiming for the same place? If my destination and that junior's really were the same…
