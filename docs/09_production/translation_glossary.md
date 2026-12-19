@@ -184,3 +184,12 @@
 | 犯人 | the culprit | 暫定 | act3-03 訳出（Issue #19） | act3-01 の「犯人探し」= "looking for a culprit" と同語で統一 |
 | 証拠 | evidence | 暫定 | act3-02〜03 訳出（Issue #19） | act3-03 の台詞 "I've brought evidence, all properly gathered." で使用。act3-02 の題 "Evidence" とも一致 |
 | 真相 | the truth | 暫定 | act3-03 訳出（Issue #19） | act3-03 の台詞 "it's time to hear the truth" と選択肢 "Hear the truth" で使用 |
+
+### act4-04〜act4-05（Issue #19 PR-2）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 枕元の扉 | the door by my pillow | 暫定 | act4-04 訳出（Issue #19） | 題 "The Door by the Pillow"（names.ts STORY_TITLES_EN）と同語で統一 |
+| 思考の遺跡 | the ruins of thought | 暫定 | act4-05 訳出（Issue #19） | 題 "The Ruins of Thought"（names.ts）と一致。本文の「遺跡みたいに」も ruins で統一 |
+| 次の頁へ（選択肢） | To the next page | 暫定 | act4-04／act4-05 訳出（Issue #19） | ジャンプ先 slug は不変。本文中の「次の頁をめくる」も turn to the next page で対応 |
+| 世界の切れ目 | the seams of the world | 暫定 | act4-05 訳出（Issue #19） | 「前なら見えなかった線が見える」の線の在り処として |
