@@ -659,7 +659,7 @@
 | 日本語 | English | 状態 | 根拠・備考 |
 |---|---|---|---|
 | 復讐（主題語） | Revenge（見出し）／revenge（台詞内） | 暫定 | free 訳出（Issue #38）。見出し Revenge。en hub fukushuu-menu 独白 "how they see revenge"・title "I want revenge"（THEME_TITLES_EN）と役割分担 |
-| 仕返し／やり返す | paying back／pay back・do back（動詞）／revenge（主題名詞として提示する箇所） | 暫定 | fukushuu 全話訳出。行為としての反復核語は paying back（dekaris・hegru の結論部）、「やられたら、やり返す」= "If done to, do back" は kantia の定型（hue は Done to, you pay it back）。主題名詞として提示する箇所（spino・hue・makiya、および hegru の引用・結論部と dekaris 冒頭）は revenge（ja title「仕返ししたい」= "I want revenge" のサイト正本とも一致）。復讐心 = the desire for revenge（spino・ou。術語化せず原文の定義のまま） |
+| 仕返し／やり返す | paying back／pay back・do back（動詞）／revenge（主題名詞として提示する箇所） | 暫定 | fukushuu 全話訳出。行為としての反復核語は paying back（dekaris・hegru の結論部・kantia の「自分の仕返しだけ」等）、「やられたら、やり返す」= "If done to, do back" は kantia の定型（hue は Done to, you pay it back）。主題名詞として提示する箇所（spino・hue・makiya、および hegru の引用・結論部・「きみのための仕返し」と dekaris 冒頭）は revenge（ja title「仕返ししたい」= "I want revenge" のサイト正本とも一致）。復讐心 = the desire for revenge（spino・ou。術語化せず原文の定義のまま） |
 | 報復 | retaliation | 暫定 | fukushuu__kantia／fukushuu__hegru／fukushuu__makiya 訳出。復讐・仕返しと原文の語で書き分け。「報復は連鎖する」= Retaliation chains on |
 | 恨み | resentment | 暫定 | fukushuu__hegru／fukushuu__makiya 訳出。両話で統一。「ボクの恨み」= "my resentment"、「恨みを新しく焚きつける」= kindle the resentment anew |
 | 奥歯を噛む／奥歯の力 | biting down on one's back teeth／the strength in my back teeth | 暫定 | fukushuu__aristo 訳出。冒頭と結びの身体感覚を対で統一。makiya の「奥歯を噛みしめる」= grind one's back teeth |
@@ -672,7 +672,7 @@
 | 骨が折れる | takes far more effort | 暫定 | fukushuu__aristo 訳出 |
 | 格率 | maxim | 暫定 | fukushuu__kantia 訳出。カント標準訳 |
 | 万人の従う法／万人の法 | a law everyone follows／a law for everyone | 暫定 | fukushuu__kantia 訳出。universal law と術語化せず原文の言い換えのまま |
-| 合わせ鏡 | facing mirrors | 暫定 | fukushuu__kantia 訳出。本話の核比喩。「一方に灯をともす」は物理的な炎として Light a flame on one side（概念『灯』には当たらない） |
+| 合わせ鏡 | facing mirrors | 暫定 | fukushuu__kantia 訳出。本話の核比喩。「一方に灯をともす」は物理的な炎として Light a flame before one of them（概念『灯』には当たらない） |
 | 不正には、正しく報いる | Answer injustice with what is right | 暫定 | fukushuu__kantia 訳出。格率の例として引用符付き |
 | 目には目を | an eye for an eye | 暫定 | fukushuu__hegru 訳出。反復3回とも同形 |
 | 鎖／輪 | chain／link | 暫定 | fukushuu__hegru 訳出。輪 = link は atarimae__dekaris 既出と同系 |
@@ -684,7 +684,7 @@
 | 六つの大本の情念 | the six root passions | 暫定 | fukushuu__dekaris 訳出。原初の情念 = primitive passions（ティータイム PR-3 既出）と原文の語で書き分け |
 | 引き剥がす | tear away | 暫定 | fukushuu__dekaris 訳出。本話の核動作、反復も同形 |
 | 合図（離れろの） | signal ("get away") | 暫定 | fukushuu__dekaris 訳出。結論語 |
-| 秘密をばらされる | my secret was exposed | 暫定 | fukushuu__dekaris 訳出。行為者は友達を指す they で受け性別を決めない |
+| 秘密をばらされる | they exposed my secret | 暫定 | fukushuu__dekaris 訳出。行為者は友達を指す they で受け性別を決めない |
 | 削る／削られる（力・静けさ） | whittle down／be whittled down | 暫定 | fukushuu__spino 訳出。本話の核動詞。引き算は足し算にならない = Subtraction does not become addition |
 | 静けさ | quiet | 暫定 | fukushuu__spino 訳出。結論語「きみの静けさ」= your quiet |
 | 弓／弦／引き絞る／反動 | bow／string／draw tight／recoil | 暫定 | fukushuu__spino 訳出。核比喩一式。ひと張りずつ = one notch of tension at a time |
