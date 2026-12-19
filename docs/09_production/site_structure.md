@@ -166,6 +166,8 @@ name-name は終劇（endStory）到達時、**埋め込み時のみ**親へ pos
 
 クリック時は `navigator.share` が使える環境なら OS の共有シートを開く。非対応環境では canonical URL をクリップボードへコピーし、短時間だけラベルを「頁のURLを写しました」に変える。共有URLは各ページの canonical を使うため、見た目と場所は全ページ共通で URL だけが変わる。
 
+シェア文（`navigator.share` の text）の末尾には、表示言語に応じたハッシュタグを付ける（Issue #30）。日本語は `#せおはやみ #哲学`、英語は `#TheoHayami #philosophy`。タイトル・URL は変えない。ハッシュタグの定義と付与は `src/lib/share.ts` の純粋関数 `withShareHashtags` に置く。
+
 ## サイト共通フッタ（Issue #62）
 
 全ページ共通の下部情報は `src/components/SiteFooter.astro`（`LibraryLayout.astro` が全ページで使う）に集約する。フッタのサイト名はシンプルに「せおはやみ」とし、その直下に横線区切りなしで QR・作者導線・訪問カウンタを並べる（`.th-hairline` は初期実装で使ったが後の修正で撤去済み・書架の奥付のように控えめに、汎用UI chrome・ガラス板パネルは使わず生成絵に直接乗せて `.th-glow` の text-shadow だけで可読性を担保する）。各ページのパンくずでトップページを指すラベルは「トップ」とする。現実視点の説明ページ `/about` への導線はフッタだけに置く。
