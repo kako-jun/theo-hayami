@@ -925,3 +925,39 @@
 | 瘴気 | miasma | 暫定 | ikari__ou 訳出。龍場流放の描写。地の果て = the ends of the earth、都を追われ = driven out of the capital |
 | 砥石／刃を研ぐ | a whetstone／a blade is honed by being set against things | 暫定 | ikari__ou 訳出。「事に当てて研ぐ」の陽明の磨きの意を保持 |
 | 心が開く | the heart opens | 暫定 | ikari__ou 訳出。結論句、Theo の反復も同形 |
+
+### free/ 第12バッチ・意味（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 意味（主題語） | Meaning（見出し） | 暫定 | free 訳出（Issue #38）。見出し Meaning。title は "What am I living for?"（THEME_TITLES_EN）。en hub imi-menu 独白 "how they see meaning" と一致 |
+| 働き（アリスト） | function | 暫定 | imi__aristo 訳出。エルゴンの標準訳。本話の核語として全箇所統一 |
+| 理性に従う活動 | activity in accordance with reason | 暫定 | imi__aristo 訳出。『ニコマコス倫理学』I.7 の標準句 |
+| よく果たすべき働き／よく果たす | a function to fulfill well / fulfill well | 暫定 | imi__aristo 訳出。核語 function の反復形として統一 |
+| 本性（アリスト文脈） | nature | 暫定 | imi__aristo 訳出。「きみの本性の『何のために』」= "the 'what for' of your own nature"。固有名化しない。既出「本性 | nature」（aseri 節）と同一訳の再出記録 |
+| 自然目的 | a natural purpose | 暫定 | imi__kantia 訳出。カント Naturzweck の標準訳。木の自己産出の説明語 |
+| 見なす（目的を） | regard (as if it had a purpose) | 暫定 | imi__kantia 訳出。「見つけたのではなく、見なした」の対比が核。find と対で統一 |
+| 目的を立てる | set up a purpose | 暫定 | imi__kantia 訳出。既訳 ikari__kantia の "a law you set up yourself" と同じ set up で統一 |
+| 行為の原理 | a principle of your action | 暫定 | imi__kantia 訳出。「目的は行為の原理として引き受けるもの」の受け皿。解釈を強めない標準形 |
+| 一音／「ぽん」 | a single note / "pon" | 暫定 | imi__hegru 訳出。オーケストラ比喩の核。音そのものは訳さず "pon" で保持し反復統一 |
+| かけがえのない一音 | an irreplaceable single note | 暫定 | imi__hegru 訳出。「抜いたら曲がへこむ」一音の位置づけ |
+| 刻印／証印 | a seal | 暫定 | imi__dekaris 訳出。器の比喩。原文の刻印・証印の両語を seal 1語に統一（stamp は使わず） |
+| 観念（自分を超えた意味の） | the idea (of a meaning beyond yourself) | 暫定 | imi__dekaris 訳出。デカルト的「観念」の一般語であり、プラトン的イデアの要判断とは別物（第2バッチ kantia「理念」・第9バッチ hue「観念 = ideas」の判定と同型） |
+| 源 | the source / a larger source | 暫定 | imi__dekaris 訳出。刻印の出どころ。神等への名指しに寄せず原文どおり source で保持 |
+| 有限な（お前） | finite (you) | 暫定 | imi__dekaris 訳出。「有限なお前にそれは作れん」の対比語として標準形 |
+| 灯る（動詞、小さな刻印が） | glow（"a small seal had been glowing"） | 暫定 | imi__dekaris 訳出。概念『灯』ではなく刻印が光る物理的描写のため "the light" は使わない |
+| すうすうと風通しがよい（胸の描写） | drafty | 暫定 | imi__hegru／imi__dekaris 訳出。セオの胸の空洞描写を両話で同語に統一。擬音の直写は避けた。既出「すうすう寒い（胸）| drafty」（douchou__kantia）の拡張統一 |
+| 何のために（台詞内の引用形） | "what for" | 暫定 | imi__spino 訳出。title "What am I living for?" の名詞化引用として本話の核語に統一 |
+| 必然で（在る） | by necessity | 暫定 | imi__spino 訳出。スピノの必然性の標準表現。本性 = nature（既出）に接続 |
+| 職人（時計の） | craftsman | 暫定 | imi__hue 訳出。時計論証で「作る者」を一貫。設計者 = designer と書き分け |
+| 世界の設計図 | the world's blueprint | 暫定 | imi__hue 訳出。「設計図の側／こっち側」の対比を保つ核比喩 |
+| 綱（推論の比喩） | rope | 暫定 | imi__hue 訳出。時計→職人の推論を宇宙へ伸ばすと切れる、という比喩チェーンを保持 |
+| 意味を外注する | outsource (meaning) to somewhere in the universe | 暫定 | imi__hue 訳出。原文の現代的な言い回しを強めずそのまま |
+| 接着剤／糊 | glue | 暫定 | imi__makiya 訳出。本話の核比喩。効く = works / is working（既訳マキヤの "whether it works" 系に統一） |
+| 腐った糊 | rotten glue | 暫定 | imi__makiya 訳出。「くっついて見えて内側から侵す」悪い意味の比喩として直訳保持 |
+| 束ねる／一枚に束ねる | bind / binds … into a single sheet | 暫定 | imi__makiya 訳出。板＝日々を束ねる接着剤の比喩一式 |
+| 静かな楽 | a quiet joy | 暫定 | imi__ou 訳出。本話の核語 |
+| 足元の一事 | one thing at your feet | 暫定 | imi__ou 訳出。知行の最小実践を「足元の地面」の比喩と同軸に置く |
+| 地平 | horizon | 暫定 | imi__ou 訳出。意味を探す遠方の比喩。地面 = the ground under your feet と対で統一。既出（fuan 節の複合行「蜃気楼／水たまり／地平／日盛り」）と同一訳の単独再出記録 |
+| 本質 | essence | 暫定 | imi__spino 訳出。「在ること、それ自体が、もうきみの本質」= "is already your essence」。スピノザ文脈の術語寄りの語として記録 |
+| 啓示 | revelation | 暫定 | imi__aristo 訳出。「外から降る啓示ではない」= "not a revelation that falls from outside" |
