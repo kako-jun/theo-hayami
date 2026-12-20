@@ -36,7 +36,7 @@ That is the key, you see. It only looks like reason because it is calm. There ar
 A calm desire… and a violent desire.
 
 **Hue** (hue/firm, 右):
-Right. And here is what matters. What contradicts each other is not reason and feeling. It is two "I want to"s inside you. Calmly "I want to leave," and violently "I want to stay." Both are real desires, just pulling against each other. It is not a fight; it is just that two of you are equally in earnest.
+Right. And here is what matters. It is not reason and feeling that contradict each other. It is two "I want to"s inside you. Calmly "I want to leave," and violently "I want to stay." Both are real desires, just pulling against each other. It is not a fight; it is just that two of you are equally in earnest.
 
 **Theo** (theo/sad, 左):
 Two… "I want to"s. …I see. I had thought of one as "right reason" and the other as "weak feeling." So I blamed myself, thinking I must not lose to feeling. But if both are just desires…
