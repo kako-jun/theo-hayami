@@ -1466,8 +1466,8 @@
 | 日本語 | English | 状態 | 根拠・備考 |
 |---|---|---|---|
 | 論破（主題語） | Argument（見出し） | 暫定 | free 訳出（Issue #38）。title は "I want to win the argument"（THEME_TITLES_EN・names.ts 正本）。en hub ronpa-menu と一致。台詞内は win the argument 系で受ける |
-| 言い負かす／論破する | win the argument / talk (someone) down / beat (someone) in an argument | 暫定 | ronpa 全話の核動詞。win the argument を軸に、talk down（aristo/kantia/hegru/dekaris）と beat in an argument（spino/hue/makiya/ou）を使い分け |
-| ぐうの音も出ない | cannot make a sound / can't say a word back | 暫定 | ronpa 全話。aristo 側は cannot make a sound、spino 側は can't say a word back |
+| 言い負かす／論破する | win the argument / talk (someone) down / beat (someone) in an argument | 暫定 | ronpa 全話の核動詞。win the argument を全話の軸に、talk down（kantia/hegru/dekaris）と beat in an argument（spino/makiya/ou。hue は受動形 beaten in an argument）を使い分け |
+| ぐうの音も出ない | cannot make a sound / cannot say a single word back / can't say a word back | 暫定 | ronpa 各話。cannot make a sound（aristo/kantia/hegru）、cannot say a single word back（kantia/dekaris）、can't say a word back（spino/hue/makiya）の3形 |
 | 対話（アリスト） | dialogue | 暫定 | ronpa__aristo 訳出。争論（eristic）との対概念 |
 | 争論（アリスト） | eristic | 暫定 | ronpa__aristo 訳出。『トピカ』の標準術語。対話 = dialogue と対 |
 | 真理は全体だ | the truth is the whole | 暫定 | ronpa__hegru 訳出。"Das Wahre ist das Ganze" を直後に併置する原文構造を保持（全角ラテン語は通常のラテン文字に置換） |
@@ -1495,6 +1495,6 @@
 | 鼻を明かす | show (someone) up | 暫定 | ronpa__makiya 訳出 |
 | 掲示板 | a message board | 暫定 | ronpa__ou 訳出。ネットの言い合いの場 |
 | 言葉に詰まる | be at a loss for words | 暫定 | ronpa__ou 訳出 |
-| 口が回る／回らない | whose tongue turns well / does not turn | 暫定 | ronpa__ou 訳出。「口の巧拙 ≠ 是非」の核 |
+| 口が回る／回らない | who is glib / who is not | 暫定 | ronpa__ou 訳出。「口の巧拙 ≠ 是非」の核。直訳形（whose tongue turns）は第1巡レビュー nit で可読性のため平易形に変更 |
 | 後味（の悪さ） | a bad aftertaste | 暫定 | ronpa__ou 訳出。良知の入口として反復使用 |
 | 私的な札 | a private label | 暫定 | ronpa__ou 訳出。良知を勝敗の代わりに掲げる札。札の比喩用法（label、mayoi__aristo 先例）に倣う |

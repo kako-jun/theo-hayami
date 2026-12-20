@@ -11,7 +11,7 @@ title: "I want to win the argument"
 [待機: 表示完了]
 
 **Makiya** (makiya/observe, 右):
-So you've come. That face --it's the face of someone who wants to beat someone in an argument, win the debate and show them up. No need to hide it. So, what do you want to say back?
+So you've come. That face --it's the face of someone who wants to beat someone in an argument, win the argument and show them up. No need to hide it. So, what do you want to say back?
 
 **Theo** (theo/angry, 左):
 …Yeah. Someone said something to me that doesn't make sense logically. I'm the one who's right, but they wore a perfectly calm face. So I want to beat them thoroughly in argument, and make them admit they were wrong, so completely they can't say a word back.

@@ -11,7 +11,7 @@ title: "I want to win the argument"
 [待機: 表示完了]
 
 **Vincia** (vincia/notice, 右):
-Ho, Theo. You are quite worked up today. You want to talk someone down, refute them so thoroughly they cannot make a sound -- that is the face you are making. Well, go and learn from that man of logic over there. If it is the art of twisting a person down with words, there is no one who knows it better than he does.
+Ho, Theo. You are quite worked up today. You want to talk someone down, refute them so thoroughly they cannot make a sound -- that is the face you are making. Well, go and learn from that man of logic over there. If it is the art of forcing a person into submission with words, there is no one who knows it better than he does.
 
 **Theo** (theo/angry, 左):
 In an exchange with a friend, I got stuck for words, and it has been frustrating me ever since. Next time, I absolutely want to refute them perfectly. I want to talk them down and silence them so they cannot say a single word back.
@@ -29,14 +29,14 @@ Not necessarily. Try thinking about it. Suppose you refute them perfectly, and t
 …That is true. When I could not talk back, I had not been convinced either. I was just frustrated, and kept silent…
 
 **Kantia** (kantia/firm, 右):
-That is right. You yourself are the proof of that. The side that gets refuted is not thinking. Rather, they close their thinking. Winning an argument is a technique for closing the other person's mouth, not a technique for opening their head.
+That is right. You yourself are the proof of that. The side that gets refuted is not thinking. Rather, they shut down their thinking. Winning an argument is a technique for closing the other person's mouth, not a technique for opening their head.
 
 **Theo** (theo/akarame, 左):
 But… even so, I want to win an argument. If there is a win and a loss, does winning not mean you are right…?
 
 [テロップ: "An Answer to the Question: What Is Enlightenment?", 種別=しおり]
 **Kantia** (kantia/explain, 右):
-You must not confuse that. What I value is not winning or losing. It is that each person, without waiting for another's instructions, has the courage to think with their own head -- I call that "enlightenment." Dare to be wise. Winning an argument takes that courage away from the other person. Someone who has been silenced stops thinking for themselves.
+You must not confuse that. What I value is not winning or losing. It is that each person, without looking to another for guidance, has the courage to think with their own head -- I call that "enlightenment." Dare to be wise. Winning an argument takes that courage away from the other person. Someone who has been silenced stops thinking for themselves.
 
 **Theo** (theo/think, 左):
 Thinking for themselves… they stop.

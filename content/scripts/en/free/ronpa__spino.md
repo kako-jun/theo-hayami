@@ -35,7 +35,7 @@ The joy of understanding needs no one to defeat. Only a heart rushing to win is 
 It clouds over… and what is beyond it becomes invisible.
 
 **Spino** (spino/firm, 右):
-That's right. While you are searching for words to silence the other person, your eyes turn only to their expression, and to which of you is above or below. The essential "thread of the matter" hazes over beyond your white breath. Winning and losing are noise outside understanding. One who truly understands contends with no one. Because there is nowhere any need to contend.
+That's right. While you are searching for words to silence the other person, your eyes turn only to their expression, and to which of you is above or below. The essential "thread of the matter" hazes over beyond your white breath. Winning and losing are noise outside understanding. One who truly understands contends with no one. Because there is no need to contend at all.
 
 **Theo** (theo/notice, 左):
 …No need to contend. Seeing what is right, and throwing that at the other person to win, are completely different things.

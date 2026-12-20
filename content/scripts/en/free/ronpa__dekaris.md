@@ -29,7 +29,7 @@ How can you say that? A person good with words silencing someone inarticulate ov
 …Certainly. It may be that I was just cleverly talked around. But the winner ends up looking right.
 
 **Dekaris** (dekaris/explain, 右):
-Only looking. Recall one thing. Add up all the interior angles of a triangle, and they equal a straight angle. Who did the person who showed that defeat? Did he make the opposing side cry? No. There, there is neither winner nor loser.
+Only looking. Recall one thing. Add up all the interior angles of a triangle, and they equal a straight angle. Who did the one who showed that defeat? Did they make the opposing side cry? No. There, there is neither winner nor loser.
 
 **Theo** (theo/think, 左):
 …There is not. A proof is only shown… it does not mean someone won.

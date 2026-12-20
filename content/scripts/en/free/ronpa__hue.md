@@ -49,7 +49,7 @@ That's what it is. Have you ever seen someone who was beaten in an argument and 
 …True. Even if I won, I'd gain nothing. If anything, we'd only end up on worse terms…
 
 **Hue** (hue/explain, 右):
-And here is the real point. If you can't change the other person, how do you think it's easiest to hold yourself? My recommendation is to hold it loosely: "I might be wrong, too." Much lighter on your feet than declaring things certain and trading blows.
+And here is the real point. If you can't change the other person, what stance do you think is easiest to take? My recommendation is to hold it loosely: "I might be wrong, too." Much lighter on your feet than declaring things certain and trading blows.
 
 **Theo** (theo/akarame, 左):
 That I might be wrong, too… But doesn't that sound like I have no confidence, and feel somehow like losing?

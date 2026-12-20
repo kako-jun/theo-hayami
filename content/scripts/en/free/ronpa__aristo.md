@@ -36,7 +36,7 @@ Even if the tool is the same, if the aim differs, it is a different path. Think 
 …The truth has not increased. That is true. Even if I silence them, whether I was really right… remains unknown.
 
 **Aristo** (aristo/explain, 右):
-You noticed well. That is the crux. Winning an argument is a technique for catching the other person on a turn of phrase, tripping them up, and making the onlookers gasp. But the person who wins that way is not necessarily the closest to the truth. Sometimes they are just good with words. On the path that seeks truth, the loser may even profit -- because they can throw away one mistake.
+You noticed well. That is the crux. Winning an argument is a technique for catching the other person on a turn of phrase, tripping them up, and making the onlookers marvel. But the person who wins that way is not necessarily the closest to the truth. Sometimes they are just good with words. On the path that seeks truth, the loser may even profit -- because they can throw away one mistake.
 
 **Theo** (theo/think, 左):
 The loser profits… I had never thought of that. I only wanted to stand above them… being right may have been an excuse.

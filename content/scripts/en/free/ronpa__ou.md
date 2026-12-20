@@ -24,7 +24,7 @@ You beat them in argument, and they fall silent. Does that make you right? --Qui
 
 [テロップ: "Mencius", 種別=しおり]
 **Ou** (ou/explain, 右):
-It does not. The one whose tongue turns well wins, and the one whose tongue does not turn loses. That is all. One skilled with words can be wrong. One who faltered and fell silent can be right. --Right and wrong are not things decided by arguing. Your innate knowledge lights that place. The heart, born in you, that judges right and wrong. Still, that is not a private label to hold up in place of winning and losing.
+It does not. The one who is glib wins, and the one who is not loses. That is all. One skilled with words can be wrong. One who faltered and fell silent can be right. --Right and wrong are not things decided by arguing. Your innate knowledge lights that place. The heart, born in you, that judges right and wrong. Still, that is not a private label to hold up in place of winning and losing.
 
 **Theo** (theo/akarame, 左):
 Innate knowledge… A heart that knows right and wrong from birth. But how do I verify that it's truly right? It might be just my own assumption. If I beat them in argument, at least it takes a visible form, that my argument got through. Innate knowledge is invisible.
