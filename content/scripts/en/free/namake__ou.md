@@ -43,13 +43,13 @@ Knowledge is the beginning of action. Your not moving is neither laziness nor we
 Then… how do I make it into true knowledge? Should I resolve myself more strongly in my heart?
 
 **Ou** (ou/firm, 右):
-Do not pile up resolutions. That is still only piling up letters. --Move in the smallest way. Set just one toe on the beginning of the road. You don't have to sit at your desk. Open just one page of your materials. Write just one line. At that single point where you moved, the letters in your head change, for the first time, into true knowledge.
+Do not pile up resolutions. That is still only piling up letters. --Move in the smallest way. Set just one toe on the beginning of the road. You don't have to sit at your desk. Open just one page of your materials. Write just one line. At that single point where you moved, the letters inside your head change, for the first time, into true knowledge.
 
 **Theo** (theo/notice, 左):
 Just one page… just one line… I don't have to do it all.
 
 **Ou** (ou/soften, 右):
-You don't need it all. One is enough. To know and not act is not to know. But step even a single step, and you are no longer one who does not know. --Putting things off is only the idea that you have sent it on to tomorrow. In truth, you are only not yet standing on the road. Now, set your toe on it.
+You don't need it all. One is enough. To know and not act is not to know. But step even a single step, and you are no longer one who does not know. --Putting things off is only thinking you have sent it on to tomorrow. In truth, you are only not yet standing on the road. Now, set your toe on it.
 
 **Theo** (theo/soften, 左):
 …It wasn't that I knew and couldn't move. Because I wasn't moving, I didn't know yet. Somehow, the feeling of blaming myself has loosened a little. Today, before I sleep. I'll open just one page of the materials. That, I think I can do.

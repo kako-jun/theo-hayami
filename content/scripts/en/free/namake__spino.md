@@ -43,7 +43,7 @@ You are not being lazy. Your body knows first that that task will make your powe
 …A signal. It wasn't something to be scolded for. My body had noticed before I did, and was telling me… Somehow, around my shoulders, I feel suddenly lighter. But… even if I know it wanes, the things I have to do don't disappear.
 
 **Spino** (spino/explain, 右):
-That's right, they don't disappear. That is exactly why you read the signal. When the moon wanes, there is one thing to ask. "Is this a task that may wane it?" If it is something you truly don't need, you may let it go, using the waning as your reason. If it is something you truly do need --then look for the reason why the moon wanes. Is the way of doing it not suited to your body, or are you carrying too much alone? Usually, there is a reason proper to the waning.
+That's right, they don't disappear. That is exactly why you read the signal. When the moon wanes, there is one thing to ask. "Is this a task you may let wane?" If it is something you truly don't need, you may let it go, using the waning as your reason. If it is something you truly do need --then look for the reason why the moon wanes. Is the way of doing it not suited to your body, or are you carrying too much alone? Usually, there is a reason of its own for the waning.
 
 **Theo** (theo/notice, 左):
 …A reason. Instead of forcing my hands to it, I first look at why it grows heavy… I see. Because I thought of the heaviness as an enemy and tried to push it away, I may have been even less able to move.

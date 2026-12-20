@@ -14,7 +14,7 @@ title: "I keep putting things off"
 Aristo, those shelves of yours have grown again, haven't they. --Come here, Theo. For a while now, that pen has stayed gripped in your hand without moving. The things that have to be done must already have gone around in your head many times over.
 
 **Theo** (theo/akarame, 左):
-Aristo, will you listen? There are papers I have to submit, and they have been sitting left on my desk for three days now. I understand what goes in them. I understand how to write them, too. And yet, every time, I stop right at putting my hand to the envelope. If I understand this much and still cannot move, am I really such a lazy person, I wonder?
+Aristo, will you listen? There are papers I have to submit, and they have been left sitting on my desk for three days now. I understand what goes in them. I understand how to write them, too. And yet, every time, I stop right at putting my hand to the envelope. If I understand this much and still cannot move, am I really such a lazy person, I wonder?
 
 **Aristo** (aristo/explain, 右):
 I see. Your head says "do it," but your feet do not take a single step. --Theo, before blaming yourself, let us unravel it into two. Right now, you are lumping two things together. "Knowing that you should do it" and "actually stepping forward." To me, these do not look like things that belong on the same shelf.
@@ -42,7 +42,7 @@ That is how it looks to me. You are not being lazy. There is only the knowledge 
 Then… how can that pushing force be made to wake up? If I wait, will it well up someday, I wonder?
 
 **Aristo** (aristo/explain, 右):
-Even if you wait, a finger remains a finger and does not move. Desire wakes when you bring its object smaller and closer. With "do it all," it is too far away, and the feet are not pushed. "Put one sheet of paper on the desk." "Write just the first line." --When you shrink the target that far, suddenly "then I want to go toward that" sprouts. You draw what the finger points at back toward you, to a distance your feet can reach.
+Even if you wait, a finger remains a finger and does not move. Desire wakes when you make its object smaller and bring it closer. With "do it all," it is too far away, and the feet are not pushed. "Put one sheet of paper on the desk." "Write just the first line." --When you shrink the target that far, suddenly "then I want to go toward that" sprouts. You draw what the finger points at back toward you, to a distance your feet can reach.
 
 **Theo** (theo/soften, 左):
 Bring it close… I had been glaring at it while it stayed big, so the finger only kept pointing, and my feet had frozen. Today, I will step out with my own feet, just the first line. I'm glad I didn't decide I was lazy.

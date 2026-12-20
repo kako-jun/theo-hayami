@@ -1373,10 +1373,11 @@
 | 荒削り | rough-hewn | 暫定 | namake__kantia 訳出。彫りかけの像の状態、反復核語 |
 | 度を超える | "passing beyond the measure" | 暫定 | namake__hegru 訳出。本話の核語（量が一点で別の質へひっくり返る）。量／質 = quantity / quality、転化 = transformation も同話 |
 | 慣性 | inertia | 暫定 | namake__dekaris 訳出。本話の核語。デカルトの法則として |
-| 延長（を持つ物） | extension (a thing that has extension) | 暫定 | namake__dekaris 訳出。体の物としての規定 |
+| 延長（を持つ物） | extension (a single thing that has extension) | 暫定 | namake__dekaris 訳出。体の物としての規定 |
 | 外力 | an external force | 暫定 | namake__dekaris 訳出。最初のひと押しの同定 |
 | 最初のひと押し | the first push | 暫定 | namake__dekaris 訳出。本話の結論語、反復統一 |
 | 気合い | spirit | 暫定 | namake__dekaris 訳出。「気合いさえあれば」「気合いを込める」を spirit で受ける |
+| 気合い（ヒュー） | fighting spirit | 暫定 | namake__hue 訳出。「気合いの量」= the amount of your fighting spirit。dekaris の spirit と同一語の話者別表記として併記（第1巡レビュー nit） |
 | 力の満ち欠け | the waxing and waning of power | 暫定 | namake__spino 訳出。核比喩。月が満ちる／欠ける = wax / wane と一式 |
 | 生き生きしている（考えの）／生気 | vivid / alive and vivid | 暫定 | namake__hue 訳出。核語。ヒュームの vivacity を術語化せず平易形に。本話の「観念」はヒューム自身の ideas の話として idea を使用（ai__ou の a mere notion はオウ文脈の先例で、本話には適用しない） |
 | 音量（遠い目標の） | the volume (of the far one) | 暫定 | namake__hue 訳出。核比喩。近い楽しさ = loud volume と対 |

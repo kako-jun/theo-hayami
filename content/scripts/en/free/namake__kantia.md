@@ -33,7 +33,7 @@ I am carving me… The statue, still in the middle, still rough-hewn…
 There is no need to worry. Being rough-hewn is not, in itself, a punishment. Rather, it means room to carve still remains. A finished beast has no freedom. It lives in its fixed form, and ends in its fixed form. But you have the freedom to choose how to carve. --The question is when you use that freedom.
 
 **Theo** (theo/think, 左):
-When… to use it…
+When to use it…
 
 **Kantia** (kantia/firm, 右):
 Then, what is putting things off? --It is to lay the chisel gently on the stone and say this: "Tomorrow's me will carve the rest of this." But listen well. Tomorrow's you, too, will lay the chisel down again. Saying the same words, sending it further ahead. The work sent onward, gripped in no one's hand, keeps stopping at the rough-hewn place.
@@ -42,7 +42,7 @@ Then, what is putting things off? --It is to lay the chisel gently on the stone 
 …Stopped, just as it is. I thought I had handed it to tomorrow's me, but really, no one is carving… I felt as if my fingertips had touched the chisel left lying there, and it gave me a chill.
 
 **Kantia** (kantia/soften, 右):
-This is the crucial point. --You are what you make. You are not finished from birth. So putting things off is not mere laziness. It is the act of pushing the very work of carving the statue that is you onto tomorrow's you. But turn it over. The chisel is now in your hands. Not tomorrow's. If today's you puts in one strike, the statue advances by just that much, surely. I am not telling you to finish it. One strike is enough.
+This is the crucial point. --You are what you make of yourself. You are not finished from birth. So putting things off is not mere laziness. It is the act of pushing the very work of carving the statue that is you onto tomorrow's you. But turn it over. The chisel is now in your hands. Not tomorrow's. If today's you puts in one strike, the statue advances by just that much, surely. I am not telling you to finish it. One strike is enough.
 
 **Theo** (theo/soften, 左):
 One strike… I don't have to try to do it all. If today's me puts the chisel in, just a little, that is no longer sending it to tomorrow… Somehow, I feel as if the heavy weight of stone has returned, solidly, to my palms that were empty.

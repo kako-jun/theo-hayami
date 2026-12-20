@@ -54,7 +54,7 @@ Hmph. --But the talk is not over yet.
 There's still… something?
 
 **Makiya** (makiya/explain, 右):
-Drawing it once does not mean the preparation is finished. People, you see, soon set down the bow when peace goes on. If you let go of the string because it doesn't hurt, the skin of your fingers softens again, and your arm dulls. No one's hands fail to move at the crucial moment like those of a man who drew once and felt completely reassured. --So practice is not done only for war's sake. Touching the string again today is so that you will touch it again tomorrow. The only ones who do not regret it after the fire has caught are those who stacked up, one day at a time, the days they did not put off.
+Drawing it once does not mean the preparation is finished. People, you see, soon set down the bow when peace goes on. If you let go of the string because it doesn't hurt, the skin of your fingers softens again, and your arm dulls. No one's hands fail to move at the crucial moment like those of someone who drew once and felt completely reassured. --So practice is not done only for war's sake. Touching the string again today is so that you will touch it again tomorrow. The only ones who do not regret it after the fire has caught are those who stacked up, one day at a time, the days they did not put off.
 
 **Vincia** (vincia/soften, 右):
 …A very plain talk about a bow, wasn't it? But told that the one draw you do now works best of all, your face looks as if the stiffness in your shoulders has loosened a little, Theo.

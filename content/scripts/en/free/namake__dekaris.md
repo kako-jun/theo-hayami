@@ -51,7 +51,7 @@ That's right. Do not try to do it all before you do it. Grip one pen. Write just
 You are beginning to understand. --You keep putting things off. But that is not because you are lazy; it is only that no one has pushed you yet. When you feel you cannot move, doubt first. "I cannot move because my will is weak" --is that true? A thing left alone stays stopped. If you want to move, give the first push yourself. And once you start rolling, that will mean your body could roll properly from the start.
 
 **Vincia** (vincia/notice, 右):
-Heh. Stopping and moving are two sides of the same inertia. --Though, to give that "first push," as you call it, one's back grows heavy again, that is what it is to be human, though.
+Heh. Stopping and moving are two sides of the same inertia. --Though, to give that "first push," as you call it, getting going grows heavy all over again --that is what it is to be human.
 
 [選択]
 - Ask another resident the same question → namake-menu
