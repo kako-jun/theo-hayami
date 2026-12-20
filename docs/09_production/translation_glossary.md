@@ -1615,3 +1615,46 @@
 | 値札 | price tag | 暫定 | shuuchaku__ou 訳出。私的な札 = a private label（ronpa__ou 先例）は勝敗の札で、本話はセオ自身が「値段のふだ」と受ける価格札のため price tag と書き分け。札一般は tag で統一 |
 | 四句教 第一句「無善無悪是心之体」 | No good, no evil: that is the substance of the heart | 暫定 | shuuchaku__ou 訳出。原句の転写は入れず英訳文で受け、直後の JA の言い換え（心の本体には、善悪の名はない）をそのまま続ける |
 | 私欲の値札 | the price tag of selfish desire | 暫定 | shuuchaku__ou 訳出。外す対象。私欲 = selfish desire・良知 = innate knowledge（いずれも既出カノン）と一式 |
+
+### free/ 第31バッチ・喪失（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 喪失（主題語） | Loss（見出し） | 暫定 | free/ 第31バッチ・喪失 訳出（Issue #38）。title は "I can't recover from a loss"（THEME_TITLES_EN・names.ts 正本）。台詞内は loss で統一 |
+| 名ばかりの手 | a hand in name only | 暫定 | soushitsu__aristo 訳出。本話の核語。『動物部分論』I の同名性（homonymy）の含みは術語化せず、原文の言い換え（同じ名で呼ばれても働きをしない）のまま保持し、反復も同形 |
+| 働き（きみの働き） | (your own) working | 暫定 | soushitsu__aristo 訳出。物と結ばれて動いていた側を指す核語。function と術語化せず working とし、「手の働き」= the work of a hand と同系で統一 |
+| 物そのもの | "the thing itself" | 暫定 | soushitsu__aristo 訳出。働きとの対で引用符付き提示。fuan__spino の「本体 = the thing itself」とは原文の語が異なる別用法 |
+| 幼なじみ | childhood friend | 暫定 | soushitsu__aristo 訳出。性別不明のため they / their と名詞反復（that friend）で受け、動詞の一致も確認済み |
+| 崇高 | the sublime | 暫定 | soushitsu__kantia 訳出。本話の核語。カント美学の標準訳。名詞・述語とも the sublime で統一 |
+| 美／快／不快 | beauty / pleasure / displeasure | 暫定 | soushitsu__kantia 訳出。崇高との対比の三項として標準語で統一。「すごく美しい」= "very beautiful" と書き分け |
+| 絶壁 | cliff | 暫定 | soushitsu__kantia 訳出。本話の核比喩 |
+| 毅然 | resoluteness / resolute | 暫定 | soushitsu__kantia 訳出。「屈さぬ君の毅然」= your unyielding resoluteness |
+| 屈しない | do not yield / unyielding | 暫定 | soushitsu__kantia 訳出。本話の反復核語。「打ちのめされ、それでも屈しない」構造を全箇所 yield 系で統一 |
+| 芯（胸の真ん中に通る） | something like a core | 暫定 | soushitsu__kantia 訳出。既出「芯 = the core」（act4-06 節）の比喩的変形として like を付けた形 |
+| 在るだけのもの | "something that merely is" | 暫定 | soushitsu__hegru 訳出。本話の核表現。在る = "is"（ai__kantia 既出）の系で、引用符付き提示し反復も同形 |
+| 対象（ヘグル） | an "object" | 暫定 | soushitsu__hegru 訳出。「対象として立ち上がる」= stand up … as an "object"。カンティアの対象 = object（atarimae__kantia 既出）とは文脈が異なるが同語 |
+| 陽が沈む／沈んだ星 | the sun sets / the star that set | 暫定 | soushitsu__hegru 訳出。本話の核比喩一式。星 = star（s）で統一 |
+| あったかい光が灯った | one warm light has lit up | 暫定 | soushitsu__hegru 訳出。感覚描写としての比喩的な光であり、物理的・比喩的 light の用法として処理した。概念『灯』（the light）の確定運用には当たらない。直前の「光が消えて」も The light goes out と物理的な光として同系処理（mie__spino の先例と同型） |
+| 蜜蝋／蝋 | beeswax / wax | 暫定 | soushitsu__dekaris 訳出。本話の核素材。初出は a piece of beeswax、以降は wax で統一（『省察』第二の標準的な呼称） |
+| 姿（感覚で触れていた姿） | the "figure" | 暫定 | soushitsu__dekaris 訳出。本話の核語。声・温もり・姿かたちを束ねる語として figure とし、shape（形）とは原文の語で書き分け。引用符付きで提示 |
+| 本体（デカリス） | the thing itself | 暫定 | soushitsu__dekaris 訳出。「本体は……溶けてない」= "The thing itself… has not melted." 姿が消えても残るその人そのもの。fuan__spino の「本体 = the thing itself」の別用法先例と同系。aristo の「物そのもの」= 引用符付き "the thing itself" とは引用符の有無で書き分け |
+| 特徴や関係 | features and relations | 暫定 | soushitsu__dekaris 訳出。本話の結論語。反復も同形 |
+| 頭（同じ蝋だと分かるのは） | the mind | 暫定 | soushitsu__dekaris 訳出。感覚との対で判断する主体として mind とし、全箇所統一。デカリス既出話の mind の用法と同系 |
+| 付き合っていた人 | the person I was seeing | 暫定 | soushitsu__dekaris 訳出。性別不明のため they / them / their と名詞反復（that person）で受け、動詞の一致も確認済み |
+| 思慕 | longing | 暫定 | soushitsu__spino 訳出。『エチカ』III の desiderium の含みだが、脚本本文は定義文（「失った相手を、なお『いま、ここにいるもの』として、愛し続ける思い」）で展開されるため、ラテン語併記はせず一般語 longing で受けた |
+| 空いた席 | the empty seat | 暫定 | soushitsu__spino 訳出。本話の核比喩。act1 節「空席 = an empty seat」（暫定）と同形で統一 |
+| 刻印（愛の） | the imprint | 暫定 | soushitsu__spino 訳出。「穴は欠けたしるしじゃない。愛の刻印さ」の核表現 |
+| 汎神家（スピノ） | the man of God or Nature | 暫定 | soushitsu__spino 訳出。再出。汎神家 = the man of God or Nature（aseri 節・kodoku 節の既出カノン）と同形で統一。おはこ節「汎神を扱う者 = one who deals in God or Nature」は別語（汎神を扱う者）の訳で、本語には適用しない（第31バッチ第1巡レビュー should） |
+| 残像 | an afterimage | 暫定 | soushitsu__hue 訳出。本話の核比喩。瞼の裏に残る光の形として |
+| 生きた手応え／色あせた写し | the living impact you feel directly / the faded copy you recall afterward | 暫定 | soushitsu__hue 訳出。ヒュームの impressions / ideas の含みだが、原文自体が術語を出さず言い換えているため、訳も術語化せず原文の言い換えに沿った |
+| 経験家（ヒュー） | empiricist | 暫定 | soushitsu__hue 訳出。再出。ティータイム PR-1 節「経験家（ヒュー自称）= empiricist」（暫定）と同一訳で統一（本話はヴィンチアの他称） |
+| 運命（フォルトゥナ） | Fortune | 暫定 | soushitsu__makiya 訳出。再出（第11・第26バッチ先例）。『君主論』25章の擬人化として大文字。擬人化の受けは名前反復で処理し she/her は使っていない |
+| 腕（ヴィルトゥ） | skill (virtù) | 暫定 | soushitsu__makiya 訳出。本話の核語。「建てた物／建てる腕」の対で skill を本訳とし、初出で virtù を併記。以後の台詞は skill で統一。virtù 単独使用の先例（fukushuu__makiya 等）と同系 |
+| 大工の腕 | the carpenter's skill | 暫定 | soushitsu__makiya 訳出。「家を建てる腕」の具体化された比喩形。skill と同語で統一 |
+| 勘定（マキヤの比喩） | the accounting / the accounts balance | 暫定 | soushitsu__makiya 訳出。「勘定が間違っている」= an error in the accounting、「勘定が合っている」= the accounts balance。hub 節「勘定ぐせ = the habit of keeping accounts」と同系 |
+| 枯禅 | withered Zen | 暫定 | soushitsu__ou 訳出。『伝習録』の戒めの語。「枯れ木 = a withered tree」と withered で統一 |
+| 静と動 | stillness and movement | 暫定 | soushitsu__ou 訳出。本話の核対語。「静と動は一つ」= Stillness and movement are one |
+| 退く／退き | retreat / a retreat | 暫定 | soushitsu__ou 訳出。本話の核語。「良い退き」= a good retreat |
+| 事（目の前の一つの事） | an affair | 暫定 | soushitsu__ou 訳出。「一つの事へ戻る」= return to one affair。ティータイム PR-2 節「事上磨錬 = polishing yourself on actual affairs」の affairs と同系 |
+| 心を養う | to nourish the heart | 暫定 | soushitsu__ou 訳出。静坐の目的として |
+| 部活 | the club | 暫定 | soushitsu__ou 訳出。セオの文脈（大怪我で続けられなくなった活動）。学校の club activity の含みを保ちつつ短形にした |
