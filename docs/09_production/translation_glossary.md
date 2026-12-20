@@ -1027,3 +1027,33 @@
 | 中（未発の） | equilibrium | 暫定 | jikan__ou 訳出。未発之中の標準訳。原文は書名（中庸）への直接言及ではないため書名化しない |
 | 心の本体 | the original substance of the heart | 暫定 | jikan__ou 訳出 |
 | 響き（鐘の比喩） | ringing | 暫定 | jikan__ou 訳出。鐘 = bell、撞く = strike とセット |
+
+### free/ 第15バッチ・自由（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 自由（主題語） | Freedom（見出し） | 暫定 | free 訳出（Issue #38）。title は "I can't tell if I'm choosing freely"（THEME_TITLES_EN）。hub jiyuu-menu 独白 "how they see freedom" と一致 |
+| 起点（行いの） | origin | 暫定 | jiyuu__aristo 訳出。行いの始まりの核語 |
+| 自発的／非自発的 | voluntary / involuntary | 暫定 | jiyuu__aristo 訳出。ヘクーシオン／アクーシオンは (hekousion) / (akousion) で原語併記 |
+| 強制 | compulsion | 暫定 | jiyuu__aristo / dekaris / hue 訳出。必然（necessity）と対置される側 |
+| 必然 | necessity | 暫定 | jiyuu__hue 訳出。自由の反対は必然でなく強制、という核句の対 |
+| 無知ゆえの行い | an act due to ignorance | 暫定 | jiyuu__aristo 訳出 |
+| 混じったもの（行い） | "something mixed" | 暫定 | jiyuu__aristo 訳出。嵐に荷を捨てる船乗りの行い |
+| 打つ鎚／打たれる釘 | the hammer that strikes / the nail that is struck | 暫定 | jiyuu__aristo 訳出。起点の内外を問う比喩の核 |
+| 叡知的に見る | seen intelligibly | 暫定 | jiyuu__kantia 訳出 |
+| 因果の側／自由の側 | the side of causality / the side of freedom | 暫定 | jiyuu__kantia 訳出。一枚の絵を二度見る比喩の対 |
+| 獲得物（自由） | something acquired | 暫定 | jiyuu__hegru 訳出。自由は天から降ってこない、の核語 |
+| 広間（歴史の比喩） | a great hall | 暫定 | jiyuu__hegru 訳出。ひとり→幾人か→みんな、と広がる比喩 |
+| 明晰に、判明に | clearly, distinctly | 暫定 | jiyuu__dekaris 訳出。デカルト標準訳語 |
+| 釣り合った天秤 | a balance, evenly poised | 暫定 | jiyuu__dekaris 訳出。最も低い自由の比喩 |
+| 判断を止める | stop your judgment | 暫定 | jiyuu__dekaris 訳出 |
+| 汎神論者 | a man of God or Nature | 暫定 | jiyuu__spino 訳出。「〜論者」と決めつけない（§6 ルール6）。aseri の汎神家（the man of God or Nature）と同系で、本話では存在文のため a |
+| 鎖 | chains | 暫定 | jiyuu__hue 訳出。自由 = 原因が無いことではなく鎖が無いこと、の核語 |
+| 非支配 | non-domination | 暫定 | jiyuu__makiya 訳出。自由を測る一点 |
+| ヴィヴェレ・リベロ | vivere libero | 暫定 | jiyuu__makiya 訳出。原語保持（フォルトゥナ等と同型）。「自由に生きる」と原文の言い換えを併記 |
+| 能動（マキヤ、名詞対） | being active | 暫定 | jiyuu__makiya 訳出。「能動を手放した」側。passivity/activity の既出対とは文脈で分ける |
+| 能動か、受動か（マキヤ、結論の二択） | active, or passive | 暫定 | jiyuu__makiya 訳出 |
+| 致す | to extend | 暫定 | jiyuu__ou 訳出。致良知の核語。直後の説明文で意味を開く |
+| 最後の現場 | the very end of the act | 暫定 | jiyuu__ou 訳出。書道比喩（一画を引ききる）との接続を優先 |
+| 是非 | right and wrong | 暫定 | jiyuu__ou 訳出。よし・あしを判ずる心の対象 |
+| 一画／字／墨の点 | a stroke / a character / a dot of ink | 暫定 | jiyuu__ou 訳出。選ぶことの書道比喩の構成要素 |
