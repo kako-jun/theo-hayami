@@ -28,7 +28,7 @@ Then… my face and my body, too, are all "phenomena" that pass away? But I myse
 Let us be precise about where that flow is taking place. It is not the scenery outside. Inside you, things change one after another. I call this inner flow "inner sense," and the form of that flow is "time." Aging is phenomena flowing through the time of inner sense. Wrinkles, and forgetting too, are no more than one scene in that flow. --Now let me ask. The face of ten years ago you acknowledge, "that was me," and the wrinkles of now you take upon yourself, "this is me," whose working is that?
 
 **Theo** (theo/notice, 左):
-…Ah. Whether I look at an old photograph, or at the mirror now, I think, "this is me." That is certainly so. That alone never changes.
+…Ah. Whether I look at an old photograph, or at the mirror now, "this is me"… I think. That is certainly so. That alone never changes.
 
 [テロップ: "Critique of Pure Reason", 種別=しおり]
 **Kantia** (kantia/firm, 右):
@@ -50,11 +50,11 @@ If you say "outside" in spatial terms, you will mistake it again. It is enough t
 …I see. What I had been fearing was the scenery all along. Watching the scenery flow away, I felt as if the side doing the watching would disappear along with it….
 
 **Vincia** (vincia/observe, 右):
-Hmm, splendid. …But, Kantia, just one thing. That "I think" of yours that does not age, or whatever -- then, what is it? It is not scenery, and it is not a thing in the flow. Then may we call it an immortal soul that does not grow old, or something?
+Hmm, splendid. …But, Kantia, just one thing. That "I think" bit of yours that does not age, or whatever -- then, what is it? It is not scenery, and it is not a thing in the flow. Then may we call it an immortal soul that does not grow old, or something?
 
 [テロップ: "Critique of Pure Reason", 種別=しおり]
 **Kantia** (kantia/think, 右):
-…No. Stop your feet there. The "I think," as the working that binds experience together, certainly is there. But the moment you fashion that working into a substance, saying "therefore a thing called an immortal soul is there," you are dragging the working that binds down to the side of the scenery that is bound. I regard that mistake as an error. --The "I" that binds is there. Let us acknowledge that. But when you try to grasp head-on what it is, inside the hand that grasps, you yourself are already there. It cannot be grasped. And that is fine.
+…No. Stop there. The "I think," as the working that binds experience together, certainly is there. But the moment you fashion that working into a substance, saying "therefore a thing called an immortal soul is there," you are dragging the working that binds down to the side of the scenery that is bound. I regard that mistake as an error. --The "I" that binds is there. Let us acknowledge that. But when you try to grasp head-on what it is, inside the hand that grasps, you yourself are already there. It cannot be grasped. And that is fine.
 
 **Theo** (theo/think, 左):
 …It cannot be grasped, but it is there.

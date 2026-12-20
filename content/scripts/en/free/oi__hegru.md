@@ -30,7 +30,7 @@ Being, and nothing…? Are you saying my youth is the same as nothing…?
 
 [テロップ: "Science of Logic" (Doctrine of Being), 種別=しおり]
 **Hegru** (hegru/explain, 右):
-Calm down. I did not say they are the same. I said the movement in which being and nothing pass over into each other is itself the truth. That movement I call "becoming." You are not a stopped "being called youth." From the moment you were born, you have always been the movement itself of "keeping on becoming" something.
+Calm down. I did not say they are the same. I said the movement in which being and nothing pass over into each other is itself the truth. That movement I call "becoming." You are not a frozen "being" called youth. From the moment you were born, you have always been the movement itself of "keeping on becoming" something.
 
 **Theo** (theo/notice, 左):
 Keeping on becoming… I am… movement?
@@ -52,7 +52,7 @@ Folded in… at the bottom of me, still…?
 Yes! Listen, this is the word I most want to hand you today. --Youth has not been lost. Folded up, it is preserved at the bottom of you. The you of now has taken the young you in whole, and stands one step higher. Far from subtraction, you are a richer you, containing the whole of the you of when you were young. Growing old, you see, is not decreasing. It is folding up, holding, and rising toward ripeness.
 
 **Theo** (theo/soften, 左):
-…Ah. I see. I had been counting the young me as "lost." But I have not lost it… I have folded it up, and I hold it at my bottom. The me of now is a larger me, one that has taken in the me of that time. …Yes. Somehow, I feel clear now. I have come to look forward a little to growing old. Thank you, Hegru.
+…Ah. I see. I had been counting the young me as "lost." But I have not lost it… I have folded it up, and I hold it at the bottom of me. The me of now is a larger me, one that has taken in the me of that time. …Yes. Somehow, I feel clear now. I have come to look forward a little to growing old. Thank you, Hegru.
 
 [選択]
 - Ask another resident the same question → oi-menu

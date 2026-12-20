@@ -17,7 +17,7 @@ You don't want to grow old, eh. --And what has that wish brought you? Did it mak
 I'm scared. I realized I still haven't climbed the mountain I promised myself as a child that I'd climb someday. Every time I remember that promise, I feel as if a me I don't know is increasing, little by little. Things I could do before, I no longer can. No sooner do I learn something than I forget it. I wonder if, in the end, I'm just going to be shaved away, and nothing more.
 
 **Makiya** (makiya/observe, 右):
-Shaved away, eh. You're looking at only one side. Listen. What is the weapon of youth? Momentum. The strength to charge in without thinking of what comes after, brute force, recklessness that recovers after one night's sleep -- those are truly rounds that only a young body can load. But as those rounds run out, another magazine fills up in their place.
+Shaved away, eh. You're looking at only one side. Listen. What is the weapon of youth? Momentum. The strength to charge in without thinking of what comes after, brute force, recklessness that comes back after one night's sleep -- those are truly rounds that only a young body can load. But as those rounds run out, another magazine fills up in their place.
 
 **Theo** (theo/notice, 左):
 Another… magazine?
@@ -37,7 +37,7 @@ The situation…. But luck sides with young people, doesn't it? It feels as if g
 
 [テロップ: "The Prince", Ch. 25, 種別=しおり]
 **Makiya** (makiya/think, 右):
-Luck -- Fortune, you mean. Ah, Fortune is a capricious woman. Who Fortune smiles on is not ours to decide. Fortune does have a tendency to side with the bold, but tomorrow Fortune will betray you without a second thought. But listen. Do not confuse Fortune with opportunity.
+Luck -- Fortune, you mean. Ah, Fortune is a capricious woman. Who Fortune smiles on is not ours to decide. Fortune does have a tendency to side with the bold, but tomorrow Fortune will betray them without a second thought. But listen. Do not confuse Fortune with opportunity.
 
 **Theo** (theo/notice, 左):
 Opportunity… is it different from luck?

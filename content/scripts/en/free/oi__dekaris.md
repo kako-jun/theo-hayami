@@ -16,7 +16,7 @@ title: "I don't want to grow old"
 …Lately, at night, I cannot sleep well, and I stare at the ceiling and end up thinking only about age. More tomorrow than today, and more the day after than tomorrow. Declining little by little, changing, it feels as if I am sliding and rolling down a slope I cannot stop….
 
 **Dekaris** (dekaris/firm, 右):
-A slope, is it. Let me break that apart for you, one piece. This "little by little" you speak of, does it really exist?
+A slope, is it. Let me break one thing apart for you. This "little by little" you speak of, does it really exist?
 
 **Theo** (theo/think, 左):
 Eh… it does. Because time is flowing…. The me of last year and the me of now are properly connected. That flow is going downward.

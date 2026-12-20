@@ -14,7 +14,7 @@ title: "I don't want to grow old"
 Well now, Theo. You were gently checking the area around the corners of your eyes with a finger, weren't you? Next year's you, grown just a little older than this year's you -- the sound of those footsteps, is it frightening? Come, try asking the man of Knowledge and Action in the back. That man has never once worried over the number of his own years. A strangely settled person, he is.
 
 **Theo** (theo/sad, 左):
-…Yeah. Today, I met a friend from long ago. They had aged so much it surprised me, and without thinking I touched my own face, too. My body declines, and things I could do become impossible, little by little. That friend, and I too, feel as if we are growing farther and farther apart. Being unable to stop myself changing… is frightening. I don't want to grow old.
+…Yeah. Today, I met a friend from long ago. They had aged so much it surprised me, and without thinking I touched my own face, too. My body declines, and things I could do become impossible, little by little. That friend, and I too, feel as if we are drifting farther and farther away. Being unable to stop myself changing… is frightening. I don't want to grow old.
 
 **Ou** (ou/firm, 右):
 It cannot be stopped. Your body certainly does grow old. --But look closely. This is how I see it. What ages is your body. And the vanity stuck fast to that body. The selfish desire that wants to be seen as young, that does not want to show decline to others. Those two grow old together, side by side.

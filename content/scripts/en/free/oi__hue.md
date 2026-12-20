@@ -11,7 +11,7 @@ title: "I don't want to grow old"
 [待機: 表示完了]
 
 **Vincia** (vincia/notice, 右):
-Well now. Today you have the face of someone sighing over old photographs, Theo. Time flowing away, frightening beyond bearing -- something like that, I suppose. Come, try telling the empiricist over there. He's a man who takes the very words "growing changed" and undoes them, piece by piece.
+Well now. Today you have the face of someone sighing over old photographs, Theo. Time flowing away, frightening beyond bearing -- something like that, I suppose. Come, try telling the empiricist over there. He's a man who takes the very words "going on changing" and undoes them, piece by piece.
 
 **Theo** (theo/sad, 左):
 …Yeah. The other day, at my parents' house, I found an old album. The me in the photographs had more energy, and faced forward more. But the me now keeps growing older, declining, becoming like a different person. When I think that the "real me" is being shaved away little by little, and lost… I can't bear how frightening it is.
@@ -23,7 +23,7 @@ Ah, that. It's a worry everyone carries once. But you know, to put that lament i
 …Yeah, that's right. Because, for me to feel that I've changed, the "same me" from before the change must properly have been there, mustn't it?
 
 **Hue** (hue/observe, 右):
-That's just the spot. Well then, shall we try looking for it? The you of ten years ago, and the you of now. That "ever-unchanged me" running through the two of them in a single line -- where is it? Trace the inside of your mind straight back, all the way into the past.
+That's just the spot. Well then, shall we try looking for it? The you of ten years ago, and the you of now. That "ever-same me" running through the two of them in a single line -- where is it? Trace the inside of your mind straight back, all the way into the past.
 
 **Theo** (theo/notice, 左):
 Um… trace…. I remember memories from ten years ago, and then up to the me now…. Huh. Along the way, there's nothing but scattered memories….
