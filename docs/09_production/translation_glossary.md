@@ -1700,3 +1700,21 @@
 | 曇り | clouding | 暫定 | tadashisa__ou 訳出。再出（netami 節の霧／曇り系） |
 | 外注する | outsource | 暫定 | tadashisa__ou 訳出。「正しさを、書物や世間に外注するな」 |
 | 針（心の針） | needle | 暫定 | tadashisa__ou 訳出。結びの比喩（「はじめて自分の針を見た」） |
+
+### free/ 第33バッチ・退屈（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 退屈（主題語） | Boredom（見出し） | 暫定 | free/ 第33バッチ・退屈 訳出（Issue #38）。title は "Everything is boring"（THEME_TITLES_EN・names.ts 正本）。hub taikutsu-menu 独白 "how they see boredom" と一致 |
+| 腑分けする | dissect | 暫定 | taikutsu__aristo 訳出。kodoku 節の dissect の再出（fushin 節の take apart と同系）。冒頭の「分けて見せる」モチーフに合わせ解剖の含みを保持 |
+| 目的なき合目的性 | purposiveness without a purpose | 暫定 | taikutsu__kantia 訳出。カント『判断力批判』の標準術語（Zweckmäßigkeit ohne Zweck）。本話の核語 |
+| 悟性（ヘグル） | the understanding | 暫定 | taikutsu__hegru 訳出。ヘーゲル Verstand の標準訳。対の理性 = reason（既出カノン）と対比を保持 |
+| 驚き（デカリス） | wonder | 暫定 | taikutsu__dekaris 訳出。『情念論』で六つの大本の情念の先頭に立つ情念（l'admiration）の標準訳。セオの受け「わあ」= "wow" と温度差を分けた |
+| 独楽 | a spinning top | 暫定 | taikutsu__spino 訳出。本話の核比喩。一般語として処理 |
+| 味わう力 | the power to taste | 暫定 | taikutsu__hue 訳出。既出カノン「趣味の繊細さ = delicacy of taste」と同系で、舌の繊細さの成長を担う語 |
+| 鈍い舌／繊細な舌 | a dull tongue / a delicate tongue | 暫定 | taikutsu__hue 訳出。『趣味の標準について』の鍵と革ひもの逸話の対概念として対で固定 |
+| 利き酒の名人 | master wine tasters | 暫定 | taikutsu__hue 訳出。同逸話の標準的言及に合わせた |
+| 活力（マキヤ） | vigor | 暫定 | taikutsu__makiya 訳出。本話の核語。virtù（術語・原語保持の既出カノン）とは別語彙の一般語。風船の張り・しぼみの身体的比喩で通し "deflated vigor" / "vigor withers" で一貫 |
+| 今この世 | this world here and now | 暫定 | taikutsu__makiya 訳出。反復語（変形 "this present world here and now"）。「ここではない、いつかどこか」への対置が核のため here and now を保持 |
+| ふいご | bellows | 暫定 | taikutsu__makiya 訳出。結びの比喩（活力に息を入れる）。一般語 |
+| 心の参与 | the participation of your heart | 暫定 | taikutsu__ou 訳出。花の色の立ち現れの条件として直訳保持 |
