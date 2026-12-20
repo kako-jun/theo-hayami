@@ -1827,3 +1827,40 @@
 | よし・あしを判ずる心（是非の心） | the heart of right and wrong | 暫定 | wakeru__ou 訳出。『孟子』是非の心の標準的な言い回しに寄せた。話内で2回同形で反復 |
 | はみ出す | stick out | 暫定 | wakeru__ou 訳出。型紙に収まらない部分の動詞 |
 | 棚に貼った札 | labels stuck on shelves | 暫定 | wakeru__ou 訳出。棚 = shelves、札は比喩の a label 系（act1-03 節「棚の札 = shelf tags」は物理札で、本話は比喩側） |
+
+### free/ 第37バッチ・許し（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 許し（主題語） | Forgiveness（見出し） | 暫定 | free/ 第37バッチ・許し 訳出（Issue #38）。title は "I just can't forgive"（THEME_TITLES_EN・names.ts 正本）。hub yurushi-menu 独白 "how they see forgiveness" と一致。台詞内は forgive / forgiveness |
+| 恨み | resentment | 暫定 | yurushi 8話の核語。再出（fukushuu 節の既出カノンと同形）。untie 系の含みは ou 終盤ヴィンチアの "what comes untied"（握っていた手）で実現（「ほどけない恨み」は hub 独白側の表現で、本バッチ実文には現れない） |
+| 見逃す（許すと混同される形） | let … off / overlook | 暫定 | yurushi__aristo / yurushi__spino 訳出。許しと見逃しは別という本バッチ共通の対立軸。aristo は "letting that person off"、spino は "overlooking the other person's wrongdoing" と文脈で配分 |
+| 罪（相手の） | wrongdoing | 暫定 | yurushi__aristo / yurushi__spino 訳出。罪が軽くなる = the wrongdoing becomes lighter、罪が消える = the wrongdoing would disappear |
+| 浄化（悲劇の） | purification | 暫定 | yurushi__aristo 訳出。原文がカタルシスと名指しせず平易に「浄化だ」と言う構造のため、catharsis と術語化せず平易形。悲劇の働き = the working of tragedy |
+| 標本 | a specimen | 暫定 | yurushi__aristo 訳出。「痛い標本」= a painful specimen。観察家の比喩 |
+| 航跡 | a wake | 暫定 | yurushi__kantia 訳出。船底との比喩対 |
+| 船底 | the hull | 暫定 | yurushi__kantia 訳出。水面下で見えない動機側の比喩核として航海比喩の標準語。原文が「船の底」に語を変える Theo の受けは "the bottom of the boat" と書き分け、原文の語の変化を保持 |
+| 領分（理性の） | domain | 暫定 | yurushi__kantia 訳出。「理性が領分を踏み越える」= reason overstepping its domain |
+| 判決を保留にする | keep the verdict on hold | 暫定 | yurushi__kantia 訳出。本話の結論語。許す／許さないの二分への対 |
+| 余白 | margin | 暫定 | yurushi__kantia 訳出。結びのヴィンチア「その余白」= that margin |
+| 裂け目（布の） | a tear | 暫定 | yurushi__hegru 訳出。本話は布の比喩で一貫するため tear とし、縫い目 = a seam と対。gensou 節「裂け目／亀裂 = rift」は別文脈（同一対象への統一）のカノンで、本話には適用しない |
+| 縫い目 | a seam | 暫定 | yurushi__hegru 訳出。裂け目との対。「裂け目を縫い目に変える」= change a tear into a seam |
+| 職場の先輩 | a senior at work | 暫定 | yurushi__hegru 訳出 |
+| 意志 | the will | 暫定 | yurushi__dekaris 訳出。『省察』第四省察の標準訳。知 = knowledge と対 |
+| 明晰判明 | clear and distinct | 暫定 | yurushi__dekaris 訳出。同上。「まだ明晰判明じゃない」= not yet clear and distinct |
+| 掴み損なう | grab wrong | 暫定 | yurushi__dekaris 訳出。実文形は grabbing wrong in the darkness / may have grabbed wrong outside the light / The grab goes wrong（名詞形は a wrong grab）。光の輪の比喩の核動詞 |
+| 憎しみ（スピノの定義） | hatred — sadness with a cause from outside attached to it | 暫定 | yurushi__spino 訳出。『エチカ』III の憎しみ定義（悲しみに外的原因の観念が伴ったもの）の原文平易な言い換えを保持。「あの人のせいだ」という思いを連れた悲しみ = "Sadness accompanied by the thought, 'It is that person's fault.'" |
+| 生きる力 | power to live | 暫定 | yurushi__spino 訳出。活動力 = power to act（fuan__spino 節の既出カノン）とは原文の語が異なるため書き分け。単独の「力」は power |
+| 荷（憎しみの比喩） | a (heavy) load | 暫定 | yurushi__spino 訳出。本話の核比喩。下ろす = set (it) down、地面に置く = place that weight on the ground |
+| 誰が見ても同じに見える場所 | a place that looks the same no matter who looks at it | 暫定 | yurushi__hue 訳出。『人間本性論』III.iii.1 の general point of view の言い換えだが、原文が術語を出さず平易に言い換える構造のため術語は露出させない。受けの「共通の場所」= a place common to everyone（commonplace との誤読回避のため2語の a common place は使わない） |
+| 大映し（になる） | loom large | 暫定 | yurushi__hue 訳出。毛穴／傷の大映しで統一 |
+| 公の告発 | public accusation | 暫定 | yurushi__makiya 訳出。『ディスコルシ』I.7–8 の制度。行為としての告発 = an accusation と対 |
+| 陰口 | gossip behind backs | 暫定 | yurushi__makiya 訳出。陰で並べる悪口 = bad-mouthing lined up in the shadows と文脈で配分（実文2回目は that gossip と短縮形） |
+| 中傷 | slander | 暫定 | yurushi__makiya 訳出。路地裏の中傷・ただの中傷で統一 |
+| 出口／逃し口 | an outlet / a vent | 暫定 | yurushi__makiya 訳出。怒りの出口は outlet、圧の逃し口は vent と文脈で使い分け |
+| 罅 | cracks | 暫定 | yurushi__makiya 訳出。罅が走る = cracks run、内側の罅 = the cracks inside |
+| 水盤 | a basin | 暫定 | yurushi__ou 訳出。「水盤に張った水」= water held in a basin。Theo の受けで原文が「傾いた皿」に語を変える箇所は a tilted dish と原文の語の変化を保持 |
+| 水面 | the surface of the water | 暫定 | yurushi__ou 訳出。傾き／水平の語彙と話内で一貫 |
+| 傾き | tilt | 暫定 | yurushi__ou 訳出。「これは、私の傾きだ」= "This is my tilt."。水平に戻す = bring back to level、平らに = flat と併せて一貫 |
+| 心を正す | set your heart right | 暫定 | yurushi__ou 訳出。再出（mayoi__ou 節の既出カノンと同形）。本話の核語 |
+| 動かぬ知は知らぬに等しい | Knowledge that does not move is the same as not knowing. | 暫定 | yurushi__ou 訳出。知行の核句の平易形（names.ts blurb の "To know and not act is not to know" とは文脈が異なるため別形） |
