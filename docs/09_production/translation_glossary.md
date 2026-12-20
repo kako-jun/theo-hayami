@@ -1084,3 +1084,47 @@
 | 絵に描いた餅 | a rice cake drawn in a picture | 暫定 | kitai__ou 訳出。比喩のまま保持。「紙の餅」= paper rice cake と対。餅 = rice cake |
 | 真の知 | true knowledge | 暫定 | kitai__ou 訳出。「聞いた話・描いた未来はまだ真の知ではない」。良知 = innate knowledge（既出）とは原文の語で書き分け |
 | 本物の知 | real knowledge | 暫定 | kitai__ou 訳出。真の知 = true knowledge と原文の語（真／本物）で書き分け |
+
+### free/ 第17バッチ・孤独（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 孤独（主題語） | Loneliness（見出し） | 暫定 | free 訳出（Issue #38）。title は "I'm lonely on my own"（THEME_TITLES_EN）。hub kodoku-menu 独白 "how they see loneliness" と一致 |
+| 棚（アリスト） | a shelf | 暫定 | kodoku__aristo 訳出。「棚を作ろう」= make a shelf |
+| 獣か、神か | a beast, or a god | 暫定 | kodoku__aristo 訳出。『政治学』I の核句 |
+| 他者と善く生きる本性 | a nature to live well with others | 暫定 | kodoku__aristo 訳出。本性 = nature（aseri 節既出）の再出 |
+| 働き（故障の対） | a working | 暫定 | kodoku__aristo 訳出。"That is not a breakdown. It is a working." |
+| 羅針盤 | a compass | 暫定 | kodoku__aristo 訳出 |
+| 非社交的社交性 | unsocial sociability | 暫定 | kodoku__kantia 訳出。カント標準訳（『普遍史の理念』の文脈） |
+| 磁石／引力／斥力／N極 | a magnet / attraction / repulsion / the N pole | 暫定 | kodoku__kantia 訳出。距離の比喩一式 |
+| ちょうどよい距離 | just the right distance | 暫定 | kodoku__kantia 訳出 |
+| 胸のこわばり | the tightness in my chest | 暫定 | kodoku__kantia 訳出 |
+| 私／我々（ヘグル） | "I" / "we" | 暫定 | kodoku__hegru 訳出 |
+| 独り言 | talking to yourself | 暫定 | kodoku__hegru 訳出。「独り言は、ほんとうは、ひとりごとじゃない」= "Talking to yourself is, in truth, not talking by yourself alone." |
+| 膜（冷たい膜） | a cold film | 暫定 | kodoku__hegru 訳出 |
+| ほんとうの孤立 | true isolation | 暫定 | kodoku__hegru 訳出 |
+| 精神（ヘグル） | spirit | 暫定 | kodoku__hegru 訳出。ティータイム PR-2 節既出と同一訳の再出 |
+| 腑分けする | dissect | 暫定 | kodoku__kantia 訳出。fushin 節の take apart と同系 |
+| 考える点 | a "thinking point" | 暫定 | kodoku__dekaris 訳出 |
+| 船の操縦士 | the pilot of a ship | 暫定 | kodoku__dekaris 訳出 |
+| 心と体が混ざって一個（体） | a single entity in which heart and body have mixed together | 暫定 | kodoku__dekaris 訳出。塩が水に溶ける比喩一式（salt dissolved into water） |
+| 胸がしんと冷える | one's chest goes quietly cold | 暫定 | kodoku__dekaris 訳出 |
+| 崩す（デカリス） | break down | 暫定 | kodoku__dekaris 訳出。aseri__dekaris 節既出の再出 |
+| 一枚の布／糸 | one piece of cloth / a single thread | 暫定 | kodoku__spino 訳出。本話の核比喩 |
+| 縦糸／横糸 | warp / weft | 暫定 | kodoku__spino 訳出 |
+| すうすう（胸） | drafty | 暫定 | kodoku__spino 訳出。douchou__kantia／imi 節既出の再出 |
+| 汎神家 | the man of God or Nature | 暫定 | kodoku__spino 訳出。aseri 節既出の再出 |
+| 跳ね返り／跳ね返る | "bouncing back" / bounce back | 暫定 | kodoku__hue 訳出。本話の核語、引用符付きで統一 |
+| こだま | an echo | 暫定 | kodoku__hue 訳出 |
+| 欠陥 | a defect | 暫定 | kodoku__hue 訳出。fuan 節既出（hegru/hue 統一形）の再出 |
+| 相続／遺産 | an inheritance / an estate | 暫定 | kodoku__makiya 訳出 |
+| 世襲の君主／新君主 | a prince who inherits a country by heredity / a new prince | 暫定 | kodoku__makiya 訳出 |
+| 更地 | empty land | 暫定 | kodoku__makiya 訳出。本話の核語 |
+| ヴィルトゥ | virtù | 暫定 | kodoku__makiya 訳出。ティータイム既出の再出 |
+| 井戸／汲む・汲まれる／淀む | a well / draw from / stagnate | 暫定 | kodoku__ou 訳出。本話の核比喩一式 |
+| 親民 | drawing close to the people | 暫定 | kodoku__ou 訳出。gouman__ou の "draw close to the people" と同系 |
+| ひと汲み | one drawing (of water) | 暫定 | kodoku__ou 訳出 |
+| 正体 | the true nature | 暫定 | kodoku__ou 訳出。hub 節既出の再出 |
+| 知行家 | the man of Knowledge and Action | 暫定 | kodoku__ou 訳出。douchou 節既出の再出 |
+| 観念で終わらせるな | do not let it end as a mere notion | 暫定 | kodoku__ou 訳出。ai__ou 既出の同句再出。一般語 notion でイデア要判断には当たらない |
+| 『大学』（台詞内） | the Great Learning | 暫定 | kodoku__ou 訳出。citations.ts WORKS_EN の確定形。テロップの『大学問』= "Inquiry on the Great Learning" とは原文の語で書き分け |
