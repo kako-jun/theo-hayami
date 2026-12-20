@@ -24,7 +24,7 @@ Throw one away…? But they contradict each other; can I really keep holding bot
 
 [テロップ: "The Prince", Ch. 18, 種別=しおり]
 **Makiya** (makiya/explain, 右):
-Listen well. You are trying to narrow it to a single blade: "good or evil," "kindness or strength." But a man who has only the lion's fangs falls into a trap and dies. A man with only the fox's cunning is pushed down by force and finished. The one who takes his prey carries both at his waist. He only changes which blade he draws, depending on the scene.
+Listen well. You are trying to narrow it to a single blade: "good or evil," "kindness or strength." But someone with only the lion's fangs falls into a trap and dies. Someone with only the fox's cunning is pushed down by force and finished. The one who takes their prey carries both at their waist. They only change which blade they draw, depending on the scene.
 
 **Theo** (theo/notice, 左):
 Depending on the scene… change the blade I draw. But what if, in the moment, I don't know which one to draw…?
@@ -44,13 +44,13 @@ A toolbox… I can keep everything stored in it, then. Without making one the ri
 
 [テロップ: "The Prince", Ch. 21, 種別=しおり]
 **Makiya** (makiya/explain, 右):
-That is what it is. Compare, on the spot, which is the better of the two, and draw it. There is no completely safe blade anywhere. Choose the side of lesser harm --that is the eye for crossing reality. A man who stops to search for one ideal blade goes far less far than a man who walks carrying two. I always choose the latter. --But.
+That is what it is. Compare, on the spot, which is the better of the two, and draw it. There is no completely safe blade anywhere. Choose the side of lesser harm --that is the eye for crossing reality. Someone who stops to search for one ideal blade goes nowhere near as far as someone who walks carrying two. I always choose the latter. --But.
 
 **Theo** (theo/surprised, 左):
 Huh…?
 
 **Makiya** (makiya/observe, 右):
-The hand that keeps holding both is heavy. A man who has narrowed it to one is light. He does not waver, and he does not agonize. Carrying two, you will have to keep asking "which one?" at every turn. That weight cannot be set down. The moment you set it down, you return to the self who cannot choose.
+The hand that keeps holding both is heavy. Someone who has narrowed it to one is light. They do not waver, and they do not agonize. Carrying two, you will have to keep asking "which one?" at every turn. That weight cannot be set down. The moment you set it down, you return to the self who cannot choose.
 
 **Theo** (theo/sad, 左):
 …I walk with the weight still on. It will not get lighter.

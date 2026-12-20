@@ -42,7 +42,7 @@ Let us check. Are your two choices really fighting on top of the same ring? Or a
 …So that was why, however much I thought, I could not decide. It was not that it would not be decided; the question itself was made so that it could not be decided…
 
 **Kantia** (kantia/firm, 右):
-That is right. And this is what matters. You do not need to force yourself to choose one side. Nor do you need to secretly push one of the two, which will not move, and make it move. What you should do is not choose, but rebuild the question. Not "which is right?" but ask again, "are these two really a matter of the same ring in the first place?" The moment the ring splits in two, both remain right on their own ring, and the contradiction disappears and is gone.
+That is right. And this is what matters. You do not need to force yourself to choose one side. Nor do you need to secretly push at one of the two immovable sides to make it move. What you should do is not choose, but rebuild the question. Not "which is right?" but ask again, "are these two really a matter of the same ring in the first place?" The moment the ring splits in two, both remain right on their own ring, and the contradiction disappears and is gone.
 
 **Theo** (theo/soften, 左):
 …I had been blaming myself, all this time, for being unable to choose. But being unable to choose was not because I was weak, was it? I only had to doubt the question itself… Somehow, I feel as if the area around my shoulders has suddenly grown lighter.

@@ -36,7 +36,7 @@ Ah… you mean I had treated places I had not even seen as if I had already "dec
 
 [テロップ: "Meditations on First Philosophy", Meditation IV, 種別=しおり]
 **Dekaris** (dekaris/firm, 右):
-That is right. That is what a contradiction really is. It is not that the facts have split in two. Your assent has only raced ahead, twice, to things you have not even seen, and been pressed there. I call that a false start by the will.
+That is right. That is what a contradiction really is. It is not that the facts have split in two. Your assent has merely raced ahead and been stamped twice, on things you have not even seen. I call that a false start by the will.
 
 **Theo** (theo/sad, 左):
 Then… what should I do? If I stop nodding to either one, nothing will be decided at all.

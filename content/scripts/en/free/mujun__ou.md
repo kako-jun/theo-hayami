@@ -14,10 +14,10 @@ title: "I can't choose between the two"
 Oh, Theo. Your steps have been oddly small for a while now. As if you cannot step forward and are just marking time on the spot. --If you choose one, you betray the other. If that is the kind of being caught in between it is, throw it at the man of Knowledge and Action sitting in the back. He is a person who preaches standing and moving over sitting and thinking things through.
 
 **Theo** (theo/akarame, 左):
-At night, alone in my room, when I think back over today, there are two things I want to do, both are important, and I become unable to move. If I choose one, I feel as if the other will die. The more I think, the less the contradiction unravels, and I stay frozen in my futon the whole time. I feel as if I cannot move until I find an answer that satisfies both…
+At night, alone in my room, when I think back over today, there are two things I want to do, both important, and I become unable to move. If I choose one, I feel as if the other will die. The more I think, the less the contradiction unravels, and I stay frozen in my futon the whole time. I feel as if I cannot move until I find an answer that satisfies both…
 
 **Ou** (ou/firm, 右):
-Until you find an answer, is it. --You are trying to move after the contradiction has disappeared. What I say is that the order is reversed. Alone in a quiet room, no matter how hard you wish for it, a contradiction will not unravel. Because you are not yet standing inside the matter itself.
+'Until you find an answer,' hm. --You are trying to move after the contradiction has disappeared. What I say is that the order is reversed. Alone in a quiet room, no matter how hard you wish for it, a contradiction will not unravel. Because you are not yet standing inside the matter itself.
 
 **Theo** (theo/sad, 左):
 But… if I move while it is still tangled, I will get it wrong. Choosing one and then regretting it, thinking it was the wrong one after all, that is what I am afraid of. So unless I check first…
@@ -36,7 +36,7 @@ That is right. That very contradiction, pushing you from both sides, is your spa
 …A place of training. Then the reason the contradiction will not unravel is not because I am weak…?
 
 **Ou** (ou/firm, 右):
-It is not because you are weak. You have simply not been worked over enough yet. A person who sits and thinks stays forever on a floor that does not shake. Only when you are shaken, and push back, do you learn how to stand. Once you learn it, at the next time you are caught in between, you will not fall.
+It is not because you are weak. You have simply not been worked over enough yet. A person who sits and thinks stays forever on a floor that does not shake. Only when you are shaken, and push back, do you learn how to stand. Once you learn it, next time you are caught in between, you will not fall.
 
 **Theo** (theo/notice, 左):
 But… how should I decide which one to choose? Even if you say half a step, which way do I step that half step…?

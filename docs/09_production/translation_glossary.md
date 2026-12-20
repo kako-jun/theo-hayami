@@ -1354,7 +1354,7 @@
 | 理（ことわり） | reason | 暫定 | mujun__spino 訳出。「ひとすじの理に変わる」は a single line of reason とし、問いの引用句で意味を開く |
 | 静かな願い／荒ぶる願い | a calm desire / a violent desire | 暫定 | mujun__hue 訳出。Hume の calm / violent passions の対に倣いつつ、原文が一貫して「願い」のため desire で統一。静かな本気／荒ぶる本気 = a calm earnestness / a violent earnestness |
 | 板挟み | being caught in between | 暫定 | mujun__makiya／mujun__ou 訳出 |
-| 矛盾は道具箱だ | a contradiction is a toolbox | 暫定 | mujun__makiya 訳出。核句 |
+| 矛盾は病じゃない、道具箱だ | a contradiction is not a sickness; it is a toolbox | 暫定 | mujun__makiya 訳出。核句（実文の二節形で登録） |
 | 害の少ない方 | the side of lesser harm | 暫定 | mujun__makiya 訳出。『君主論』21章テロップ対応箇所 |
 | 組み手（の相手） | sparring (partner) | 暫定 | mujun__ou 訳出。型 = forms、半歩 = half a step と一式 |
 | 稽古の場 | a place of training | 暫定 | mujun__ou 訳出。「矛盾こそが稽古の場」 |

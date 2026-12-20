@@ -42,7 +42,7 @@ Right. And here is what matters. What contradicts each other is not reason and f
 Two… "I want to"s. …I see. I had thought of one as "right reason" and the other as "weak feeling." So I blamed myself, thinking I must not lose to feeling. But if both are just desires…
 
 **Hue** (hue/explain, 右):
-Right, it is not about winning or losing. There is no such thing as a right desire and a wrong desire, either. There is a calm earnestness, and a violent earnestness. Whichever you choose, you could call one side "I followed reason" and the other "I was swept away by feeling." In the end, you see, it is a matter of how you stick the labels on.
+Right, it is not about winning or losing. There is no such thing as a right desire and a wrong desire, either. There is a calm earnestness, and a violent earnestness. Whichever you choose, you could call it either "I followed reason" or "I was swept away by feeling." In the end, you see, it is a matter of how you stick the labels on.
 
 **Theo** (theo/soften, 左):
 …Somehow, the tension has gone out of my shoulders. I thought I had to stop the fight, to make one side win. But that is not it. Both of them are "my desires." Both of them are properly me.
