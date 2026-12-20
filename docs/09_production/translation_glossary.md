@@ -1864,3 +1864,41 @@
 | 傾き | tilt | 暫定 | yurushi__ou 訳出。「これは、私の傾きだ」= "This is my tilt."。水平に戻す = bring back to level、平らに = flat と併せて一貫 |
 | 心を正す | set your heart right | 暫定 | yurushi__ou 訳出。再出（mayoi__ou 節の既出カノンと同形）。本話の核語 |
 | 動かぬ知は知らぬに等しい | Knowledge that does not move is the same as not knowing. | 暫定 | yurushi__ou 訳出。知行の核句の平易形（names.ts blurb の "To know and not act is not to know" とは文脈が異なるため別形） |
+
+### free/ 第38バッチ・罪悪感（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 罪悪感（主題語） | Guilt（見出し） | 暫定 | free/ 第38バッチ・罪悪感 訳出（Issue #38）。title は "I blame myself"（THEME_TITLES_EN・names.ts 正本）。hub zaiakukan-menu 独白 "how they see guilt" と一致。台詞内は guilt。罪そのものは文脈で wrongdoing 等（yurushi 節カノン参照） |
+| ハマルティア | hamartia | 暫定 | zaiakukan__aristo 訳出。原語保持し「的を外す」= missing the mark の言い換えを伴わせる（原文の構造どおり） |
+| 的を外す | miss the mark / missing the mark | 暫定 | zaiakukan__aristo 訳出。本話の核語として話を通して一貫。踏み外す（階段）= miss one's footing / a missed step と比喩側で書き分け |
+| 悪意 | malice | 暫定 | zaiakukan__aristo / zaiakukan__kantia 訳出。悪い心 = a bad heart と原文の語で書き分け（aristo） |
+| 尊敬（カント術語 Achtung） | respect | 暫定 | zaiakukan__kantia 訳出。偉い人を見上げる敬意ではないと原文が明示する構造を保持。法則への尊敬 = respect for the law |
+| 道徳法則 | the moral law | 暫定 | zaiakukan__kantia 訳出。正しさへの法則 = a law of rightness と原文の語で書き分け |
+| 自惚れ | self-conceit | 暫定 | zaiakukan__kantia 訳出。再出（wakattete 節の既出カノンと同形）。挫く = strike down で本話内一貫 |
+| 内なる重力 | inner gravity | 暫定 | zaiakukan__kantia 訳出。姿勢を正しい向きへ引き戻す比喩の核 |
+| 過剰な罪悪感／誤った自責 | excessive guilt / mistaken self-blame | 暫定 | zaiakukan__kantia 訳出。核心の問いの対として |
+| 天（理想の自分の置き場）／地上 | heaven / the ground | 暫定 | zaiakukan__hegru 訳出。本話の核の二分。天と地上を結びなおす = bind heaven and ground into one again |
+| 引き裂く／引き裂かれた | tear apart / torn, split | 暫定 | zaiakukan__hegru 訳出。二つに分かれている = split in two と一貫 |
+| 円（前提と結論の循環） | a circle | 暫定 | zaiakukan__dekaris 訳出。出発点 = the starting point／到達点 = the arrival point の同形反復を保持。入口の前提 = the premise at the entrance |
+| 駄目（だ） | no good | 暫定 | zaiakukan__dekaris 訳出。前提と結論で同一語の反復が論理の核のため "I am no good" / "that was no good" で統一 |
+| 証明 | a proof / prove | 暫定 | zaiakukan__dekaris 訳出。前提 = a premise と対で保持 |
+| お前（デカリス→セオ） | 直接的で荒い you の用法 | 暫定 | zaiakukan__dekaris 訳出。再出（§3 デカリス専有ルールの既出カノン）。短い詰問のレジスタで表現 |
+| 良心の呵責 | remorse | 暫定 | zaiakukan__spino 訳出。原文が「済んだことを悪く受け取って、自分を噛むときの悲しみ」と説く構造のため、噛む含意が残る remorse を採用し、実文は定義構造をそのまま保持。koukai 節の 後悔 = repentance（感情の定義17の術語）とは原文の語が異なるため書き分け |
+| 後悔（「後悔も、自罰も」） | repentance | 暫定 | zaiakukan__spino 訳出。再出（koukai 節「後悔（スピノザ術語・感情の定義17）= repentance」の系。スピノザ文脈の術語として同系で受ける） |
+| 自罰 | self-punishment | 暫定 | zaiakukan__spino 訳出。後悔 = repentance と対で使用 |
+| 活動力 | power to act | 暫定 | zaiakukan__spino 訳出。再出（fuan 節の既出カノン。実文2箇所とも同形で統一） |
+| 徳（『エチカ』IV def8「徳と力は同じ」） | virtue | 暫定 | zaiakukan__spino 訳出。定義文の構造で受ける（"Virtue … is power to act -- the power to move forward -- itself"） |
+| 刃／切先 | a blade / the edge | 暫定 | zaiakukan__spino 訳出。話を通して核比喩として一貫（切先は刃の向きの語として the edge で統一、point は不使用） |
+| 灯りをつけたきり（物理的な明かり） | (the room) has had its light left on | 暫定 | zaiakukan__spino 訳出。再出（物理的な明かり = light の既出運用。概念『灯』の the light は発動しない） |
+| 共通の視点 | a common point of view | 暫定 | zaiakukan__hue 訳出。yurushi 節「誰が見ても同じに見える場所」の先例どおり、術語 general point of view は露出させず、原文の平易な言い換え（「少し離れて、誰にでも通じる共通の視点」）の構造を保持 |
+| 染み | a stain | 暫定 | zaiakukan__hue 訳出。本話の核比喩（胸の染み）として一貫。汚れた手 = a dirty hand と対で使用 |
+| 手当て（胸の） | tending (to your chest) | 暫定 | zaiakukan__hue 訳出。責めること（blaming）と対の語として統一 |
+| 物差し | a ruler | 暫定 | zaiakukan__makiya 訳出。再出（既出カノンと同形）。目盛り = marks と対で使用 |
+| 瀬戸際 | the brink | 暫定 | zaiakukan__makiya 訳出。本話の核語として一貫 |
+| 罪の意識 | a sense of guilt | 暫定 | zaiakukan__makiya 訳出。主題語 guilt の語で受け、主題との接続を保持（「罪の意識に溺れる」= drown in a sense of guilt） |
+| 贅沢な道楽 | a luxurious pastime | 暫定 | zaiakukan__makiya 訳出 |
+| 悔い | regret | 暫定 | zaiakukan__ou 訳出。本話の核語。薬／毒の比喩と対で一貫使用 |
+| 悔いは病を去る薬（『伝習録』引用句） | Regret is medicine that drives illness away | 暫定 | zaiakukan__ou 訳出。引用句として原文の構造どおりに置く |
+| 改める | to amend | 暫定 | zaiakukan__ou 訳出。本話の接続の核（「飲んで『改めて』初めて効く」= it works only when you drink it and "amend"）。覚えていること = remembering と対で使用 |
+| 舐め続ける（薬を） | to go on licking | 暫定 | zaiakukan__ou 訳出。比喩の核（舐めると毒 = Medicine you go on licking becomes poison、飲み込む = swallow / drink と対） |
