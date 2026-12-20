@@ -996,3 +996,34 @@
 | 一念発動する処、便ち是れ行なり | The moment a single thought stirs into motion, that is already action | 暫定 | izon__ou 訳出。『伝習録』の引用句として型を保持 |
 | 観念（オウ） | a mere notion | 暫定 | izon__ou 訳出。ai__ou の既出 a mere notion（同句「観念で終わらせるな」）の再出記録。一般語であり、プラトン的イデアの要判断とは別物 |
 | 灯る（火種が） | light / catch | 暫定 | izon__ou 訳出。マッチの火の物理的用法であり、概念『灯』の "the light" は使わない |
+
+### free/ 第14バッチ・時間（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 時間（主題語） | Time（見出し） | 暫定 | free 訳出（Issue #38）。title は "I'm trapped in time gone by"（THEME_TITLES_EN） |
+| 過ぎた時間 | time gone by | 暫定 | jikan 全話で統一。title と同形 |
+| 時間とは、運動を、前と後ろに分けて数えた数 | Time is the number of that motion, counted by dividing it into before and after | 暫定 | jikan__aristo 訳出。『自然学』IV の定義に寄せた核句 |
+| 数え手 | the counter | 暫定 | jikan__aristo 訳出。「数える心」と対 |
+| 数える心 | a mind that counts | 暫定 | jikan__aristo 訳出。数え手と対をなす核語 |
+| 直観の形式 | form of intuition | 暫定 | jikan__kantia 訳出。カント標準訳語 |
+| 感性の枠 | a frame of (one's) sensibility | 暫定 | jikan__kantia 訳出 |
+| 座標軸 | coordinate axis | 暫定 | jikan__kantia 訳出。時間の比喩の中核 |
+| 止揚 | sublation | 暫定 | jikan__hegru 訳出。ヘーゲル標準訳語（Aufhebung）の再出記録 |
+| 畳み込む／巻き込む | to fold up / to be taken up into | 暫定 | jikan__hegru 訳出。止揚の平易な言い換え側 |
+| 厚み（本の） | thickness | 暫定 | jikan__hegru 訳出。読み終えたページが積もる本の比喩の中核。止揚と対 |
+| 持続 | duration | 暫定 | jikan__dekaris / jikan__spino 訳出。デカルト・スピノザ双方で標準訳 duration（spino では永遠と対置） |
+| 単純な本性 | a simple nature | 暫定 | jikan__dekaris 訳出 |
+| 永遠の相のもとに（考える） | under the aspect of eternity | 暫定 | jikan__spino 訳出。sub specie aeternitatis の英語定形 |
+| 永遠 | eternity | 暫定 | jikan__spino 訳出。「長い時間／終わらずに続くことではない」と対置される概念 |
+| 理（ことわり） | reason | 暫定 | jikan__spino 訳出 |
+| （本質を）原因の必然の中で妥当に理解する | understand (one's essence) adequately within the necessity of causes | 暫定 | jikan__spino 訳出 |
+| 知覚（別々の瞬間の） | perceptions | 暫定 | jikan__hue 訳出。『人間本性論』の標準語 |
+| 綴じる／結合の原理 | binding / a firm principle of binding | 暫定 | jikan__hue 訳出。糊 = glue、綴じ目 = seam と文脈で書き分け |
+| 政体 | polity | 暫定 | jikan__makiya 訳出。マキヤヴェリ標準訳 |
+| （政体の）循環 | a cycle | 暫定 | jikan__makiya 訳出。興・栄・腐・刷新の輪 |
+| 栄・腐・刷新 | prosperity, rot, renewal | 暫定 | jikan__makiya 訳出。車輪の比喩の構成要素として原文の順で |
+| 輻 | a spoke | 暫定 | jikan__makiya 訳出。車輪の比喩 |
+| 中（未発の） | equilibrium | 暫定 | jikan__ou 訳出。未発之中の標準訳。原文は書名（中庸）への直接言及ではないため書名化しない |
+| 心の本体 | the original substance of the heart | 暫定 | jikan__ou 訳出 |
+| 響き（鐘の比喩） | ringing | 暫定 | jikan__ou 訳出。鐘 = bell、撞く = strike とセット |
