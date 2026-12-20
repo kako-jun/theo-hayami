@@ -1743,3 +1743,39 @@
 | 持って見える | appear to have | 暫定 | uso__makiya 訳出。『君主論』18章の含意（持つことより持って見えること）に寄せた |
 | 主（知覚を持つ主） | owner | 暫定 | uso__hue 訳出。master は主奴の含意が強く、lord は大仰なため |
 | 二枚目 | a second face | 暫定 | uso__makiya 訳出。「二枚舌／第二の顔」の含意と解し、看板／仮面の比喩系に寄せた |
+
+### free/ 第35バッチ・わかってても（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| わかってても（主題語） | Even Though I Know（見出し） | 暫定 | free/ 第35バッチ・わかってても 訳出（Issue #38）。title は "I know what I should do, but I can't bring myself to do it"（THEME_TITLES_EN・names.ts 正本）。hub wakattete-menu 独白 "how they bridge knowing and acting" の knowing 側に対応。台詞内の反復形は "knowing, but being unable to move" / "I know, but I can't move" と構文で変形 |
+| 腑分けする | dissect | 暫定 | wakattete__aristo / wakattete__hue 訳出。再出（kodoku 節・taikutsu 節の既出カノン dissect と同形。fushin 節の take apart と同系） |
+| 知識が眠っている | knowledge is asleep | 暫定 | wakattete__aristo 訳出。アリストテレス『ニコマコス倫理学』VII の知の保有／使用の区別の文脈。眠り／目覚めの比喩系で統一（起こす = wake） |
+| 性向（アリスト） | disposition | 暫定 | wakattete__aristo 訳出。再出（ティータイム farewell 節「性向 = disposition」の既出カノンと同形）。繰り返しで身につく構えとして |
+| 繰り返し | repetition | 暫定 | wakattete__aristo 訳出。本話の結論語。起こす回数の反復として |
+| 格率 | maxim | 暫定 | wakattete__kantia 訳出。再出（fukushuu 節・moke 節・tadashisa 節の既出カノン、カント標準訳と同形） |
+| 主観的な原則 | subjective principle | 暫定 | wakattete__kantia 訳出。格率の定義文（カント標準訳） |
+| 根本悪 | radical evil | 暫定 | wakattete__kantia 訳出。『たんなる理性の限界内の宗教』の標準訳語。生まれつきの邪悪さと断定しない原文の留保を保持 |
+| 性向（カンティア） | propensity | 暫定 | wakattete__kantia 訳出。格率の順序の転倒が巣くう性向として。再出（ティータイム PR-3 節「性向（自由の）= a propensity of freedom」の propensity と同系）。アリスト話の disposition とは原文の文脈で分ける |
+| 美しい魂 | the beautiful soul | 暫定 | wakattete__hegru 訳出。『精神現象学』（C. 精神／良心・美しい魂）の標準訳語。テロップ部表記と一致 |
+| 良心 | conscience | 暫定 | wakattete__hegru 訳出。『精神現象学』C. 精神の部表記の標準訳。テロップ訳出と同形 |
+| 自惚れ | self-conceit | 暫定 | wakattete__hegru 訳出。立ち止まった純粋さの帰結として |
+| 情念 | passion / passions | 暫定 | wakattete__dekaris / wakattete__hue 訳出。再出（ai 節「情念 = passion」の既出カノン）。デカリスは『情念論』の標準訳で身体から来て受け取るものという受動性を保持。ヒューは「理性は情念の奴隷」= "Reason may be a slave of the passions"（『人間本性論』II.iii.3 の標準形。原文「奴隷でいい」の許容含意を may で保持） |
+| 精気 | spirits | 暫定 | wakattete__dekaris 訳出。再出（ティータイム sage-time 節・ikari 節「動物精気 = animal spirits」の既出カノンの系。本話は単独の「精気」のため spirits とし、急流の比喩と連動） |
+| 御す | manage (by changing direction) | 暫定 | wakattete__dekaris 訳出。力比べでなく向きを変える制御として。舵／手綱の比喩系と統一 |
+| お前（デカリス→セオ） | 直接的で荒い you の用法 | 暫定 | wakattete__dekaris 訳出。再出（§3 デカリス専有ルールの既出カノン）。命令形・短い詰問のレジスタで表現し、方言は使わない |
+| 頭だけの知 | knowledge of the head alone | 暫定 | wakattete__spino 訳出。本話の核語（直観の知との対） |
+| 直観の知／直観 | intuitive knowledge / intuition | 暫定 | wakattete__spino 訳出。『エチカ』II p40s2 の第三種認識に対応する標準的な言い回しとして術語化を抑えた。直観 = intuition は koukai 節の既出カノンの再出（カント文脈とは文脈で分ける） |
+| 腑に落ちる | settle into (one) / be taken in whole | 暫定 | wakattete__spino 訳出。地形が「そっくり腑に落ちる」= settles into you, whole、「丸ごと腑に落ちた知」= knowledge taken in whole と核比喩を通した |
+| 欲する力 | the power of desire | 暫定 | wakattete__spino 訳出。「動こうとする力」と同格で受ける |
+| 文（もん） | sentences | 暫定 | wakattete__spino 訳出。読み仮名の術語化はせず、暗記の対象としての一般語で処理 |
+| 経験家（ヒュー紹介） | empiricist | 暫定 | wakattete__hue 訳出。再出（ティータイム finite-life 節「経験家（ヒュー自称）= empiricist」の既出カノン。本話はヴィンチアの紹介） |
+| 地図／道しるべ | a map / a signpost | 暫定 | wakattete__hue 訳出。本話の核比喩一式。知識 = knowledge と対で固定 |
+| 肩の力が抜ける | the tightness in my shoulders slips away | 暫定 | wakattete__hue 訳出。再出（douchou 節 dekaris の既出形と同形） |
+| 丸腰／武装した予言者／丸腰の予言者 | unarmed / armed prophets / unarmed prophets | 暫定 | wakattete__makiya 訳出。『君主論』6章の核の対 |
+| 理念（サヴォナローラの） | ideals | 暫定 | wakattete__makiya 訳出。一般語としての複数形 ideals。aseri__kantia の「理念 = an idea」（カント術語 Idee）とは文脈・用法が異なるため分け、プラトン的イデアの要判断には当たらない |
+| 火あぶり | burned at the stake | 暫定 | wakattete__makiya 訳出。サヴォナローラの結末 |
+| 寝言 | sleep-talk | 暫定 | wakattete__makiya 訳出。「ただの寝言」の比喩を保持 |
+| 自前の武器 | arms of one's own | 暫定 | wakattete__makiya 訳出。ティータイム ai-job 節「自前の武器 = your own arms」の既出カノンと同系の再出。話内は arms / weapon を数え方で分ける（武器一般・比喩の核は arms、明日できる一手がなる「最初の武器」は first weapon） |
+| 段取り | arrangements | 暫定 | wakattete__makiya 訳出。本話の核語。「最初の一手の段取り」= arrangements for the first single move |
+| 一手 | a (single) move | 暫定 | wakattete__makiya 訳出。「最初の一手」= the first single move、「一手を握れ」= take hold of one move |
