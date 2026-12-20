@@ -24,7 +24,7 @@ Entrusting it to the outside…? But is it not natural to be glad when something
 
 [テロップ: "The Passions of the Soul", Part II, 種別=しおり]
 **Dekaris** (dekaris/explain, 右):
-Doubting what is natural is my job. Listen, happiness is one of the passions --"joy." But depending on where that joy wells up from, it becomes something entirely different. Joy that comes from luck outside, when luck changes direction, vanishes just as it is. What you said is slipping away right now is that. Happiness handed over from outside can be taken back at any time by the hand that owns it.
+Doubting what is natural is my job. Listen, happiness is one of the passions --"joy." But depending on where that joy wells up from, it becomes something entirely different. Joy that comes from luck outside, when luck changes direction, vanishes just as it is. That slipping away you just mentioned is exactly it. Happiness handed over from outside can be taken back at any time by the hand that owns it.
 
 **Theo** (theo/think, 左):
 Taken back… Then, is there a joy that cannot be taken away?

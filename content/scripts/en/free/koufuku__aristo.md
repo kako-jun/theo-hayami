@@ -30,7 +30,7 @@ The word is the same, but what is inside differs. Pleasure is an event. It comes
 Not just once, but keeping on…
 
 **Aristo** (aristo/firm, 右):
-That is the crucial point. So, you see, just because you had no enjoyable moment in a day, it does not necessarily mean you are not happy. The reverse is also true. Even if you spend one terribly delightful night, that does not make you a happy person. Watching people, I see them often mix this up.
+That is the crucial point. So, you see, just because you had no enjoyable moment in a day, it does not necessarily mean you are not happy. The reverse is also true. Even if you spend one wildly delightful night, that does not make you a happy person. Watching people, I see them often mix this up.
 
 **Theo** (theo/notice, 左):
 Then… what should I look at? Not whether today was enjoyable.

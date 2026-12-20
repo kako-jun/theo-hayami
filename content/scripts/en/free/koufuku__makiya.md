@@ -30,7 +30,7 @@ At first. But power with no one to stop it always runs wild. This is a principle
 
 [テロップ: "Discourses on Livy", Book I, Ch. 2, 種別=しおり]
 **Makiya** (makiya/observe, 右):
-It's the opposite. I'll teach you one thing. A state that lasted long was not a state one king held alone. A king, the nobles, and the people -- three powers, glaring at each other's runaway moves and holding them down. It is called a mixed government. Rome lasted for hundreds of years because when one of them began to jut out, the other two pushed back.
+It's the opposite. I'll teach you one thing. A state that lasted long was not a state one king held alone. A king, the nobles, and the people -- three powers, glaring at each other's runaway moves and holding them down. It is called a mixed government. Rome lasted for hundreds of years because when one of them began to grow too prominent, the other two pushed back.
 
 **Theo** (theo/notice, 左):
 Three powers, holding each other… down.
@@ -48,7 +48,7 @@ Listen well. A heart governed by a single desire alone is a government of a sing
 Huh…?
 
 **Makiya** (makiya/close, 右):
-I did not say, "If they hold each other in check, you can leave the rest alone." A balance, you see, if left alone, will always have one of them store up power and come to seize the king's seat. Before you notice, work has eaten everything; that is that coup. So, from time to time, look around the assembly inside you. Is there a power being silenced? Is only the loud one running things? To keep the checks in place, you need the upkeep to keep them. Only those who can keep that up can last long without letting it rot. That is how a realist grips happiness.
+I did not say, "If they hold each other in check, you can leave the rest alone." A balance, you see, if left alone, will always have one of them store up power and come to seize the king's seat. Before you notice, work has eaten everything; that is exactly such a coup. So, from time to time, look around the assembly inside you. Is there a power being silenced? Is only the loud one running things? To keep the checks in place, you need the upkeep to keep them. Only those who can keep that up can last long without letting it rot. That is how a realist grips happiness.
 
 [選択]
 - Ask another resident the same question → koufuku-menu

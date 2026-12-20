@@ -30,7 +30,7 @@ Appeared… Certainly, I had not put them away somewhere. Before I knew it, they
 
 [テロップ: "Lectures on Aesthetics", 種別=しおり]
 **Hegru** (hegru/explain, 右):
-That is it. When it comes to beauty, this is how I think of it. There are moments when truth --the Idea, borrowing a sensuous form, is seen shining for an instant. It is not the thing itself. Through the thing, the true thing behind it shows its form for just a moment. That "appearance" is beauty. Here, let us borrow that idea as a metaphor for happiness.
+That is it. When it comes to beauty, this is how I think of it. There are moments when truth --the Idea, which borrows a sensuous form, is seen shining for an instant. It is not the thing itself. Through the thing, the true thing behind it shows its form for just a moment. That "appearance" is beauty. Here, let us borrow that idea as a metaphor for happiness.
 
 **Theo** (theo/think, 左):
 Happiness too… an appearance?
@@ -42,7 +42,7 @@ You have seen the sun suddenly shine through a gap in the clouds, have you not? 
 …It cannot be gripped. But it is no lie. So every time I tried to grip it, it vanished… The gripping itself was wrong.
 
 **Hegru** (hegru/soften, 右):
-Rather than wrong, you were still on the way. Listen, from here let us lift the viewpoint one level higher. You tried to own it, and it vanished --that experience of "it vanished" is what lifts you up. Only someone who has learned it cannot be grasped becomes able to wait for an appearance. When the sun shines through, simply stand within that light. When it ends, look up at the clouds again, and wait for the next shining-through.
+Rather than wrong, you were still on the way. Listen, from here let us lift the viewpoint one level higher. You tried to own it, and it vanished --that experience of "it vanished" is what lifts you up. Only someone who has learned it cannot be grasped becomes able to wait for an appearance. When the sun shines through, simply stand within that light. When it ends, look up at the clouds again, and wait for the next shaft of light.
 
 **Theo** (theo/soften, 左):
 Wait… Not putting it away, but, when it appears, being properly there in that moment.

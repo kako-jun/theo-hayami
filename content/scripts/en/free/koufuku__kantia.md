@@ -36,7 +36,7 @@ Picture a single blade. The same blade, in a doctor's hands, saves a person, and
 Then… no matter how much happiness I get hold of, by that alone, nothing is decided yet.
 
 **Kantia** (kantia/explain, 右):
-Exactly. So rebuild the question. Before asking "Am I happy?", ask this --"How will my good will use this happiness?" Whether you hold happiness or not is only half the answer. The other half lies in what you wield it for.
+Exactly. So rebuild the question. Before asking "Am I happy?", ask this --"How does my good will use this happiness?" Whether you hold happiness or not is only half the answer. The other half lies in what you wield it for.
 
 **Theo** (theo/soften, 左):
 …I had been counting only what was inside happiness all this time, and I had never once thought about how I myself would use it.

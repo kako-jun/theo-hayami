@@ -42,7 +42,7 @@ Try it. In the morning, you drank warm soup -- the agreeable to oneself drawer. 
 …You're right. I was searching for one big right answer, but when you break it down, there's properly something inside.
 
 **Hue** (hue/explain, 右):
-That's it. Because you try to grasp one big right answer all by itself, it looks heavy and far away. If you divide it small into the drawers, you can notice that today, several are already in there. Happiness is a collection of "useful and agreeable" to oneself and to someone. Probably.
+That's it. Because you try to grasp one big right answer all by itself, it looks heavy and far away. If you divide it small into the drawers, you can notice that today, several are already in there. Happiness is a collection of things "useful and agreeable" to oneself and to others. Probably.
 
 **Theo** (theo/soften, 左):
 …All this time, I was searching for one thing somewhere far away, and never opened the drawers at my feet.

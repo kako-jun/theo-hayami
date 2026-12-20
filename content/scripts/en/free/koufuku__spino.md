@@ -24,7 +24,7 @@ Turn it upside down…?
 
 [テロップ: "Ethics", Part V, Proposition 42, 種別=しおり]
 **Spino** (spino/firm, 右):
-Blessedness, you see, is not a reward for having lived well. It is the very thing of living well itself. It is not a gift placed at the finishing point. Being well, that itself already bears the name of blessedness.
+Blessedness, you see, is not a reward for having lived well. It is living well itself. It is not a gift placed at the finishing point. Being well, that itself already bears the name of blessedness.
 
 **Theo** (theo/think, 左):
 But… if it's not a reward, what do I try hard for? If there's nothing to receive at the end of it, what's the meaning of living well…?
@@ -36,7 +36,7 @@ That's exactly where you're stumbling. Think about it. When you're climbing a sl
 My feet, being light…. So it isn't that I become happy after arriving somewhere….
 
 **Spino** (spino/explain, 右):
-That's right. It isn't something you receive after you've finished walking. The very thing of walking well is already happiness. You were searching for a treasure chest, and your feet had grown heavy. But what you were searching for was not inside a treasure chest. From the start, it was there in your feet.
+That's right. It isn't something you receive after you've finished walking. Walking well, in itself, is already happiness. You were searching for a treasure chest, and your feet had grown heavy. But what you were searching for was not inside a treasure chest. From the start, it was there in your feet.
 
 **Theo** (theo/soften, 左):
 …I feel as if I had been paying all of today in advance for some "day when it will be rewarded" someday. I never even thought that today could be light, and that that was fine.
