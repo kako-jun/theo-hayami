@@ -1833,7 +1833,7 @@
 | 日本語 | English | 状態 | 根拠・備考 |
 |---|---|---|---|
 | 許し（主題語） | Forgiveness（見出し） | 暫定 | free/ 第37バッチ・許し 訳出（Issue #38）。title は "I just can't forgive"（THEME_TITLES_EN・names.ts 正本）。hub yurushi-menu 独白 "how they see forgiveness" と一致。台詞内は forgive / forgiveness |
-| 恨み | resentment | 暫定 | yurushi 8話の核語。再出（fukushuu 節の既出カノンと同形）。hub 節の予告どおり「ほどけない恨み」は untie 系の含みで受ける |
+| 恨み | resentment | 暫定 | yurushi 8話の核語。再出（fukushuu 節の既出カノンと同形）。untie 系の含みは ou 終盤ヴィンチアの "what comes untied"（握っていた手）で実現（「ほどけない恨み」は hub 独白側の表現で、本バッチ実文には現れない） |
 | 見逃す（許すと混同される形） | let … off / overlook | 暫定 | yurushi__aristo / yurushi__spino 訳出。許しと見逃しは別という本バッチ共通の対立軸。aristo は "letting that person off"、spino は "overlooking the other person's wrongdoing" と文脈で配分 |
 | 罪（相手の） | wrongdoing | 暫定 | yurushi__aristo / yurushi__spino 訳出。罪が軽くなる = the wrongdoing becomes lighter、罪が消える = the wrongdoing would disappear |
 | 浄化（悲劇の） | purification | 暫定 | yurushi__aristo 訳出。原文がカタルシスと名指しせず平易に「浄化だ」と言う構造のため、catharsis と術語化せず平易形。悲劇の働き = the working of tragedy |
@@ -1852,10 +1852,10 @@
 | 憎しみ（スピノの定義） | hatred — sadness with a cause from outside attached to it | 暫定 | yurushi__spino 訳出。『エチカ』III の憎しみ定義（悲しみに外的原因の観念が伴ったもの）の原文平易な言い換えを保持。「あの人のせいだ」という思いを連れた悲しみ = "Sadness accompanied by the thought, 'It is that person's fault.'" |
 | 生きる力 | power to live | 暫定 | yurushi__spino 訳出。活動力 = power to act（fuan__spino 節の既出カノン）とは原文の語が異なるため書き分け。単独の「力」は power |
 | 荷（憎しみの比喩） | a (heavy) load | 暫定 | yurushi__spino 訳出。本話の核比喩。下ろす = set (it) down、地面に置く = place that weight on the ground |
-| 誰が見ても同じに見える場所 | a place that looks the same no matter who looks at it | 暫定 | yurushi__hue 訳出。『人間本性論』III.iii.1 の general point of view の言い換えだが、原文が術語を出さず平易に言い換える構造のため術語は露出させない。受けの「共通の場所」= a common place |
+| 誰が見ても同じに見える場所 | a place that looks the same no matter who looks at it | 暫定 | yurushi__hue 訳出。『人間本性論』III.iii.1 の general point of view の言い換えだが、原文が術語を出さず平易に言い換える構造のため術語は露出させない。受けの「共通の場所」= a place common to everyone（commonplace との誤読回避のため2語の a common place は使わない） |
 | 大映し（になる） | loom large | 暫定 | yurushi__hue 訳出。毛穴／傷の大映しで統一 |
 | 公の告発 | public accusation | 暫定 | yurushi__makiya 訳出。『ディスコルシ』I.7–8 の制度。行為としての告発 = an accusation と対 |
-| 陰口 | gossip behind backs | 暫定 | yurushi__makiya 訳出。陰で並べる悪口 = bad-mouthing lined up in the shadows と文脈で配分 |
+| 陰口 | gossip behind backs | 暫定 | yurushi__makiya 訳出。陰で並べる悪口 = bad-mouthing lined up in the shadows と文脈で配分（実文2回目は that gossip と短縮形） |
 | 中傷 | slander | 暫定 | yurushi__makiya 訳出。路地裏の中傷・ただの中傷で統一 |
 | 出口／逃し口 | an outlet / a vent | 暫定 | yurushi__makiya 訳出。怒りの出口は outlet、圧の逃し口は vent と文脈で使い分け |
 | 罅 | cracks | 暫定 | yurushi__makiya 訳出。罅が走る = cracks run、内側の罅 = the cracks inside |

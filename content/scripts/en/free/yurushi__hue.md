@@ -36,13 +36,13 @@ That's how it is. If you are too close, you cannot see. The pores loom large, an
 
 [テロップ: "A Treatise of Human Nature", Book III, Part iii, Section 1, 種別=しおり]
 **Hue** (hue/firm, 右):
-That's right. And the way I see it, your "I can't forgive" is the same right now. You are standing right in front of the wound, and only the wound looms large. Of course it does: you are close. But, you know, that heat is also the heat of being "too close." You are one of the party involved -- that is, you have only seen it yet from the side of your own pain. Step back one step, down to a place that looks the same no matter who looks at it, and strangely, something else comes into view.
+That's right. And the way I see it, your "I can't forgive" is the same right now. You are standing right in front of the wound, and only the wound looms large. Of course it does: you are close. But, you know, that heat is also the heat of being "too close." You are on the inside of it -- that is, so far you have only seen it from the side of your own pain. Step back one step, down to a place that looks the same no matter who looks at it, and strangely, something else comes into view.
 
 **Theo** (theo/think, 左):
 A place that looks the same no matter who looks……. Not right in front of my own wound, but from farther back.
 
 **Hue** (hue/explain, 右):
-That's right. I do not want you to get me wrong: this is not me telling you "forgive them." What was done does not become lighter, and it does not become as if it never happened. You simply change the position you look from. Not from the tip of your nose, but from a common place, look at that event once more. In the end -- that "I can't forgive" may just be hot because you are too close. Try looking from a place one step back.
+That's right. I do not want you to get me wrong: this is not me telling you "forgive them." What was done does not become lighter, and it does not become as if it never happened. You simply change the position you look from. Not from the tip of your nose, but from a place common to everyone, look at that event once more. In the end -- that "I can't forgive" may just be hot because you are too close. Try looking from a place one step back.
 
 **Theo** (theo/soften, 左):
 ……From a place one step back. My chest, which had stiffened stuck to the wound, feels as if it suddenly breathed in air through a gap. Before deciding whether to forgive or not, first, I should try stepping back.

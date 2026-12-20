@@ -24,7 +24,7 @@ Someone wrote something terrible about me online. No matter how many times I try
 
 [テロップ: "Ethics", Part III, Proposition 13, Scholium, 種別=しおり]
 **Spino** (spino/explain, 右):
-Let me check one thing there. That heat you are carrying now -- hatred, you see, is simply sadness with a cause from outside attached to it. Sadness accompanied by the thought, "It is that person's fault." And sadness is your power to live quietly decreasing. All the while you hate, your power keeps being whittled away.
+Let me check one thing there. That heat you are carrying now -- hatred, you see, is simply sadness with a cause from outside attached to it. Sadness accompanied by the thought, "It is that person's fault." And sadness is the steady draining away of your power to live. All the while you hate, your power keeps being whittled away.
 
 **Theo** (theo/think, 左):
 My power…… is whittled away? But the one I hate is the other person, and the one who should be diminished is also the other person, isn't it? I am just angry, that's all…….

@@ -29,14 +29,14 @@ Is that true? "I can't think of it any other way" is not something you saw. You 
 A mechanism…? Mistakes have something like that?
 
 **Dekaris** (dekaris/explain, 右):
-They do. Picture one hand. Around that hand, there is a ring of lamplight. Inside the ring is bright -- that is the range you truly, clearly understand. But the hand extends beyond the ring. Because your power to "do" and "decide" calmly overtakes the breadth the light reaches.
+They do. Picture one hand. Around that hand, there is a ring of lamplight. Inside the ring is bright -- that is the range you truly, clearly understand. But the hand extends beyond the ring. Because your power to "do" and "decide" easily outruns the breadth the light reaches.
 
 **Theo** (theo/think, 左):
 …Sticking out beyond the bright ring. Out beyond, where the light doesn't reach…?
 
 [テロップ: "Meditations on First Philosophy", Meditation IV, 種別=しおり]
 **Dekaris** (dekaris/firm, 右):
-That's right. The hand plunges into the darkness and grabs at something without seeing. It grabs wrong. That's where people err. The hand isn't bad. It only extended farther than the light. If you ask me, there is something to doubt before deciding it was malice. The possibility that the will judged, sticking out beyond the ring of knowledge.
+That's right. The hand plunges into the darkness and grabs at something without seeing. The grab goes wrong. That's where people err. The hand isn't bad. It only extended farther than the light. If you ask me, there is something to doubt before deciding it was malice. The possibility that the will judged, sticking out beyond the ring of knowledge.
 
 **Theo** (theo/notice, 左):
 Then… that person also grabbed at the darkness…?

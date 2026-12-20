@@ -23,7 +23,7 @@ Wait. Before we talk, let us align what the words contain. If we proceed with th
 But… look at the attitude and you can tell. What someone who treats me like that is like inside: he must have been looking down on me. It has to be that.
 
 **Kantia** (kantia/observe, 右):
-Do not let "it has to be" stand in for observation. Here, let us form one image. --On the water, a single boat goes. Behind it, a white wake stretches out long. What you can see is that wake. Now I ask: can you, from the streaks on the surface alone, name the shape of the hull sunk beneath the water?
+Do not let "it has to be" stand in for observation. Here, let us form one image. --On the water, a single boat goes. Behind it, a white wake stretches out long. What you can see is that wake. Now I ask: can you, from the streaks on the surface alone, name the shape of the sunken hull beneath the water?
 
 **Theo** (theo/notice, 左):
 …No. I can see the wake, but the hull is in the water, so… Even with the same track, what shape the bottom of the boat has, you can't peek at it from above.
@@ -43,10 +43,10 @@ No. I am not defending that person. The wake hurt you; that is a fact. You may b
 Overstepping its domain… I had already decided that even the hull I couldn't see was pitch black, and lowered a lock on the door…?
 
 **Kantia** (kantia/soften, 右):
-That's right. Feeling that you were hurt is your correct sense. You need not lower that. But "that heart is not even worth forgiving" -- that far, you cannot have come to know. I will not say "forgive." There is only one thing I can say. That room to keep the verdict on hold still exists for you.
+That's right. Feeling that you were hurt is your correct sense. You do not have to put that down. But "that heart is not even worth forgiving" -- that far, you cannot have come to know. I will not say "forgive." There is only one thing I can say. That room to keep the verdict on hold still exists for you.
 
 **Theo** (theo/soften, 左):
-…On hold. Neither forgiving nor not forgiving. For the part of the hull I can't see, I keep my rush to decide undone, still. …The hardest part of the fist I had been gripping feels as if it has loosened, just a little.
+…On hold. Neither forgiving nor not forgiving. For the part of the hull I can't see, I leave my conclusions loosened, still undone. …The hardest part of the fist I had been gripping feels as if it has loosened, just a little.
 
 **Vincia** (vincia/soften, 右):
 Hmm. …With only the wake you saw, you draw even the hull you can't see. Everyone does that, don't they. Now, Theo. How much of that margin to leave -- the answer is held by none of us. It is only inside you.

@@ -37,7 +37,7 @@ My…… tilt, I bring back myself. Not forgiving that person, but making the su
 
 [テロップ: "Instructions for Practical Living", 種別=しおり]
 **Ou** (ou/explain, 右):
-Even if you chant "I will forgive" in your head, the surface of the water will not become flat by one bit. Knowledge that does not move is the same as not knowing. --Move in the smallest way. Today, if you remember that person and your chest grows hot, at that single thought, just one thing. Try saying in your heart, "This is my tilt." Swallow the words that judge the other person, just once. That alone is enough.
+Even if you chant "I will forgive" in your head, the surface of the water will not become one bit flatter. Knowledge that does not move is the same as not knowing. --Move in the smallest way. Today, if you remember that person and your chest grows hot, at that single thought, just one thing. Try saying in your heart, "This is my tilt." Swallow the words that judge the other person, just once. That alone is enough.
 
 **Theo** (theo/soften, 左):
 Swallow the words that judge, just once……. Not doing something about that person, but with my own hand, bringing a tilted dish back, just a little, as it were. If it is that, I might be able to do it today.

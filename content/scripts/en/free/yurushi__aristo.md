@@ -14,7 +14,7 @@ title: "I just can't forgive"
 Hey, Theo. You have quite a hard face today. Something someone did to you, something that stays caught in your chest and won't go down even after years have passed -- that is the look in your eyes. Aristo is a man who always separates things out once before he talks about them. For today, you should have him separate this out for you.
 
 **Theo** (theo/sad, 左):
-…Yeah. There is someone I just can't forgive. We don't meet anymore, and there's no connection, and yet every time I remember, the depths of my chest grow cold and hard, and sit heavy. I know in my head that forgiving would make it easier. But forgiving means letting that person off, doesn't it? That alone, I just can't do.
+…Yeah. There is someone I just can't forgive. We don't meet anymore, and there's no connection, and yet every time I remember, the depths of my chest grow cold and hard, and sit heavily. I know in my head that forgiving would make it easier. But forgiving means letting that person off, doesn't it? That alone, I just can't do.
 
 **Aristo** (aristo/explain, 右):
 I see. First, let's separate it out and look, Theo. Right now, you are packing two things into one word. "Letting the other person win" and "forgiving." --As for me, before I talk about things, I first separate out "what kind" they are. Is forgiveness something that happens on the other person's side? Or is it something that happens on your side?
@@ -48,7 +48,7 @@ It would not. Letting it flow and making it into something that never happened a
 Keep the record. Open the gripping hand… I always thought I was gripping it so as not to forget. But in truth, while I kept gripping, it was hardening and growing cold.
 
 **Aristo** (aristo/explain, 右):
-You separated it well. So I can say this. Forgiveness is not for the other person's sake. It is letting the feelings that hardened inside you flow. --Like after watching a tragedy, pity and fear and anger, if you let them down outside one by one, that is enough. What becomes clear is not the other person's side, but your chest. When you can forgive, the one who gains is none other than you.
+You separated it well. So I can say this. Forgiveness is not for the other person's sake. It is letting the feelings that hardened inside you flow. --Like after watching a tragedy, pity and fear and anger, if you let them down and out, one by one, that is enough. What becomes clear is not the other person's side, but your chest. When you can forgive, the one who gains is none other than you.
 
 **Theo** (theo/soften, 左):
 …Forgiving isn't for that person's sake; it's to make my chest clear. Somehow, the thing that was heavy for so long feels as if it is going down, just a little. I can let it flow. Without making it into something that never happened.

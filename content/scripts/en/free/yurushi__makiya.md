@@ -30,7 +30,7 @@ Let me tell you an old story. I have long watched how countries are formed. A co
 ……A country and my chest are the same……?
 
 **Makiya** (makiya/observe, 右):
-Think about it. What happens if you keep putting fire into a container with its lid shut? If there is no vent, the pressure seeks an outlet and cracks the container itself. The anger you have pressed into your chest is that pressure. The more you store it up telling no one, the more it reaches the other person not one drop, and cracks run only inside you. It is not the person you cannot forgive who cracks. The one who cracks is you.
+Think about it. What happens if you keep putting fire into a container with its lid shut? If there is no vent, the pressure seeks an outlet and cracks the container itself. The anger you have pressed into your chest is that pressure. The more you store it up telling no one, not one drop of it reaches the other person, and cracks run only inside you. It is not the person you cannot forgive who cracks. The one who cracks is you.
 
 **Theo** (theo/sad, 左):
 ……The one who cracks is me. It is true: that person still smiles as always, knowing nothing. The one growing heavy and cracking is only my chest.
