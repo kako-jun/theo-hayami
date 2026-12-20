@@ -30,7 +30,7 @@ My hands… empty?
 
 [テロップ: "The Prince", Ch. 6, 種別=しおり]
 **Makiya** (makiya/normal, 右):
-Do you know two prophets? Moses had the power to push his own words through. So he could lead his people. Savonarola preached splendid ideals and set all of Florence ablaze with enthusiasm. But -- he did not have a single bit of armed force to carry them through.
+Do you know two prophets? Moses had the power to push his own words through. So he could lead his people. Savonarola preached splendid ideals and set all of Florence ablaze with enthusiasm. But -- he had no armed force at all to carry them through.
 
 **Theo** (theo/observe, 左):
 And then… what happened?
@@ -55,7 +55,7 @@ That is why your feet won't move. Not borrowed resolve, and not the power of hav
 …They are not. But, I see. It was not that my thinking was not enough; I simply had no arms. Then what I am missing is not resolve, but arrangements for the first single move.
 
 **Makiya** (makiya/close, 右):
-That is it. Small is fine. Take hold of one move you can make tomorrow. That will become your first weapon. Rightness starts walking only once it has arms in its hands.
+That is it. Small is fine. Take hold of one move you can make tomorrow. That will become your first weapon. Rightness starts walking only once it has taken up arms.
 
 **Theo** (theo/soften, 左):
 …Yeah. I see. I couldn't move not because I was weak. I was just standing there empty-handed. --I feel clear now. First, I will prepare just one move.

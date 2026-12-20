@@ -45,7 +45,7 @@ Listen, Theo. A good that is only known is a good that does not yet exist. Step 
 …If I do not move, it is the same as not existing. What I was afraid of was not being soiled… it was really taking on a self that makes mistakes.
 
 **Hegru** (hegru/soften, 右):
-You have it! Purity that does not pass through soil is a promise not yet born. You may make mistakes. You may dirty your hands. Only there does your good rise up outside you for the first time. Come--that right answer you are clutching, let it go, however timidly. Only then can you take one step forward!
+You have it! Purity that does not pass through being soiled is a promise not yet born. You may make mistakes. You may dirty your hands. Only there does your good rise up outside you for the first time. Come--that right answer you are clutching, let it go, however timidly. Only then can you take one step forward!
 
 **Theo** (theo/think, 左):
 …Yes. In my head, I properly understood. Nothing begins unless I move, and only by being soiled do I go forward. …But you know, Hegru. Even now, as I nod like this, my feet are still very heavy. Between knowing and stepping forward, I still feel as if there is a distance of one more step…

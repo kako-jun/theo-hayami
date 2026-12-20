@@ -51,7 +51,7 @@ It cannot decide it. So, you see, "if I only knew more strongly, I would become 
 See? So the place to work on is reversed. If you want to move, move not the map but the side of feelings. Rather than rereading the knowledge "staying up late is bad" a hundred times, growing a single desire, "that light feeling on a morning after sleeping early, I like that," works far better on your legs. You do not order yourself with knowledge. You quietly increase the feeling of wanting to go.
 
 **Theo** (theo/soften, 左):
-…I see. I couldn't move not because my will was weak, but because I had simply been training the wrong place. If I want to move, I should move not knowledge, but feelings… The tightness in my shoulders slips away. --But, Hue. One thing remains. That "feeling of wanting to go"… how do I plant it? In the end, isn't that something I cannot move myself, either…?
+…I see. I couldn't move not because my will was weak, but because I had simply been training the wrong place. If I want to move, I should move not knowledge, but feelings… Somehow, the tightness in my shoulders slips away. --But, Hue. One thing remains. That "feeling of wanting to go"… how do I plant it? In the end, isn't that something I cannot move myself, either…?
 
 **Hue** (hue/soften, 右):
 Oh, you hit a good spot. Yes, that is the next wall. Feelings do not spring up by order -- but you can set them rolling. Well, that is a story that needs another map. For today, at least, you have "stopped blaming the place that does not move." That alone is a fine job. Well, beyond this, you will not know until you try setting it rolling.

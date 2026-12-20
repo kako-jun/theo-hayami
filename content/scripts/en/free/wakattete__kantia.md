@@ -23,7 +23,7 @@ There. But you have mistaken the name of the problem. What you are running into 
 An order of priority…? I mean to place what is right properly at the very top, Kantia.
 
 **Kantia** (kantia/observe, 右):
-You mean to. Let us look at the actual order. Your maxim, while raising what ought to be done to the top with your lips, has one line secretly added beneath it. --"Except that, when the easier way, the way I prefer, feels weightier than what ought to be done, I take that instead." On top of the law you raised, you have secretly placed your own preference.
+You mean to. Let us look at the actual order. Your maxim, while in words raising what ought to be done to the top, has one line secretly added beneath it. --"Except that, when the easier way, the way I prefer, feels weightier than what ought to be done, I take that instead." On top of the law you raised, you have secretly placed your own preference.
 
 **Theo** (theo/notice, 左):
 …Ah.
@@ -52,7 +52,7 @@ Swap top and bottom… Not learning something new, but just returning what I alr
 That will do. From today, just one thing is enough. Return the one line you raised above preference, and move just once in that order. An order is not a declaration made only once. At each act, it is chosen anew.
 
 **Vincia** (vincia/notice, 右):
-Oh, how neatly untied. …But, Kantia. You said the order is chosen anew at each act, did you not? --Then let me ask you, Theo. Did you keep it even once today? Well. Let us hope that tomorrow morning, too, those two lines have not secretly swapped places again.
+Oh, how neatly untied. …But, Kantia. You said the order is chosen anew at each act, did you not? --Then let me ask you, Theo. Did you keep it even once today? Well. Let us hope that tomorrow morning, too, those two lines have not secretly swapped places.
 
 [選択]
 - Ask another resident the same question → wakattete-menu

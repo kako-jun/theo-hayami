@@ -55,7 +55,7 @@ That is it. There is no knowledge that wakes with a start at a single resolve. P
 …I feel as if I understand. But just one thing. If repetition is what wakes sleeping knowledge… then that very first repetition--how should I, still asleep, begin it?
 
 **Vincia** (vincia/notice, 右):
-Oh. Where does the first push that wakes the sleep come from, you ask. Well… perhaps it is to close the page for now, and take just one small step. The answer, it seems, will not come to you while you sit and wait.
+Oh. Where does the first thrust that wakes the sleep come from, you ask. Well… perhaps it is to close the page for now, and take just one small step. The answer, it seems, will not come to you while you sit and wait.
 
 [選択]
 - Ask another resident the same question → wakattete-menu

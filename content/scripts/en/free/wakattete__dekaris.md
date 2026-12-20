@@ -43,7 +43,7 @@ I am not saying do not blame yourself. But stop trying to win by brute force. Tr
 
 [テロップ: "Treatise on Man", 種別=しおり]
 **Dekaris** (dekaris/explain, 右):
-Right. You lose because you try to win head-on. Your way of managing it is backwards. When you want to stop a runaway horse, no fool pulls the reins straight back with every bit of strength. You change the direction of its neck. Aim it where it wants to go, and the horse runs that way on its own. The work of the will is not a contest of strength. It is changing direction.
+Right. You lose because you try to win head-on. Your way of managing it is backwards. When you want to stop a runaway horse, no fool pulls the reins straight back with every bit of strength. You change the direction of its neck. Aim it where you want to go, and the horse runs that way on its own. The work of the will is not a contest of strength. It is changing direction.
 
 **Theo** (theo/notice, 左):
 Change the direction… Not hold it down by force…?

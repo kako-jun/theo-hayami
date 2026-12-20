@@ -45,7 +45,7 @@ That your knowledge is still shallow. Knowing alone does not make a person move.
 You don't have to hurry and try to grasp it in one leap. To get a road into your body, walking it once is not enough, is it? It is the same. Don't memorize "why I should do it" as a rule; trace it back, again and again, to the source of its reasons. Go down to the very root, and look out over it again. As you repeat that, the reasons that were separate will one day suddenly come together into a single form. In that moment, knowledge of the head changes into intuition.
 
 **Theo** (theo/soften, 左):
-I see… I thought I couldn't move because my will was weak. But my knowledge was simply still shallow. If I deepen it, my feet will step out without my having to push them. …Somehow, I feel clear now. Before blaming myself, I should have known more deeply.
+I see… I thought I couldn't move because my will was weak. But my knowledge was simply still shallow. If I deepen it, my feet will step out without my having to push them. …Somehow, I feel clear now. I should have deepened my knowledge before blaming myself.
 
 **Spino** (spino/soften, 右):
 That's fine. Remember this -- "knowing, but being unable to move" is not the trouble of someone who knows too much. It is only a view along the way, where your knowledge has not yet deepened that one step further. So don't blame yourself; deepen that knowledge, without hurrying. Knowledge that has settled in will one day push your back forward, on its own.
