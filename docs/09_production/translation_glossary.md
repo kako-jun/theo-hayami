@@ -1426,3 +1426,37 @@
 | 天の理（ou） | the principle of Heaven | 暫定 | netami__ou 訳出。陽明学 tianli の一般形 |
 | 妬まれる側／羨む側（makiya） | the side that gets envied / the envying side | 暫定 | netami__makiya 訳出。本話の対句構造を保つ形 |
 | 薪（妬みの比喩・makiya） | firewood | 暫定 | netami__makiya 訳出。「毒にも薪にもなる」= becomes poison or firewood |
+
+### free/ 第26バッチ・老い（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 老い（主題語） | Aging（見出し） | 暫定 | free 訳出（Issue #38）。title は "I don't want to grow old"（THEME_TITLES_EN・names.ts 正本）。en hub oi-menu 独白 "how they see aging" と一致。台詞内は aging / grow old で受ける |
+| 完全現実態（エンテレケイア） | complete actuality (entelechy) | 暫定 | oi__aristo 訳出。アリストテレス標準語。可能態／現実態 = potentiality / actuality は既出 |
+| 年輪 | growth ring | 暫定 | oi__aristo 訳出 |
+| 内感 | inner sense | 暫定 | oi__kantia 訳出。カント標準語 |
+| 超越論的統覚 | transcendental apperception | 暫定 | oi__kantia 訳出。カント標準語 |
+| 『私は考える』 | the "I think" | 暫定 | oi__kantia 訳出 |
+| 有／無／生成（なる） | being / nothing / becoming | 暫定 | oi__hegru 訳出。『大論理学』有論の標準対語 |
+| 円熟 | ripeness | 暫定 | oi__hegru 訳出 |
+| スマホの『一年前の今日』 | "On This Day" | 暫定 | oi__hegru 訳出。写真アプリの同名機能の表示名として |
+| 在らしめられる | be made to exist / being made to exist | 暫定 | oi__dekaris 訳出。「持続的創造」等の術語を持ち込まず原文の言い方のまま保持 |
+| 勢い | momentum | 暫定 | oi__dekaris / oi__makiya 訳出。両話の核語として統一（dekaris は老いの幻としての勢い、makiya は若さの武器） |
+| 老眼鏡 | reading glasses | 暫定 | oi__spino 訳出 |
+| 心細さ | helpless feeling | 暫定 | oi__spino 訳出。anxiety に寄せない |
+| 数え（年数の） | counting | 暫定 | oi__spino 訳出。「数えの側」= the side of counting。持続 = duration（第14バッチ既出）と対 |
+| フォルトゥナ | Fortune | 暫定 | oi__makiya 訳出。『君主論』25章の擬人化として大文字（第11バッチ ikari__makiya の先例の再出）。原文の「気まぐれな女」を受ける代名詞は she/her ゼロ規則により使わず、名前反復で処理 |
+| 運（フォルトゥナと対比される一般語） | luck | 暫定 | oi__makiya 訳出。Fortune と書き分け |
+| 好機 | opportunity | 暫定 | oi__makiya 訳出。オッカジオーネ（occasione、原語保持は既出）の言い換え側 |
+| 時の窓 | a window in time | 暫定 | oi__makiya 訳出。本話の核比喩 |
+| 読み（老いの武器） | reading | 暫定 | oi__makiya 訳出。「読む」= read で統一し、結論語 reading と対 |
+| 弾倉／弾／残りの玉数 | magazine / rounds / remaining rounds | 暫定 | oi__makiya 訳出 |
+| 持ち替え | switching what you hold | 暫定 | oi__makiya 訳出。「言い換え（rewording）じゃない、持ち替えだ」の対 |
+| 逆境の顔／災難の皮 | the face of adversity / the skin of a disaster | 暫定 | oi__makiya 訳出。窓の比喩一式 |
+| 一本の私／ずっと同じ私 | a single me / the ever-same me | 暫定 | oi__hue 訳出。本話の核。前提の提示部と結論部で同形反復 |
+| 記憶の糸 | a thread of memory | 暫定 | oi__hue 訳出。糸 = thread（既出）の複合形 |
+| 本体（hue） | a single unchanging main body | 暫定 | oi__hue 訳出。写し身との対の the original（既出）、fuan__spino の the thing itself とは文脈で分ける |
+| 本体（ou） | your true substance | 暫定 | oi__ou 訳出。心の本体 = the original substance of the heart（jikan__ou 既出）に近いが、本話は単独使用のため substance で受ける |
+| 殻 | a shell | 暫定 | oi__ou 訳出。henka__hegru の殻 = a shell（既出）と同語。本話の核比喩 |
+| 見栄（ou） | vanity | 暫定 | oi__ou 訳出。主題語見出しの Vanity（第21バッチ）と同語の台詞内使用 |
+| 鏡の枠／映す働き | the frame of a mirror / the working of reflecting | 暫定 | oi__ou 訳出。本話の核比喩一式 |
