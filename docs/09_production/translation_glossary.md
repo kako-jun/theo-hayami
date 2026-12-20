@@ -1166,3 +1166,28 @@
 | 器 | a vessel | 暫定 | koufuku__ou 訳出 |
 | 濁り | clouding | 暫定 | koufuku__ou 訳出。水面の比喩。除く動作は clear away |
 | 渇き | thirst | 暫定 | koufuku__ou 訳出。満ちているのに注ぎ足して溢れさせる状態の名 |
+
+### free/ 第19バッチ・後悔（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 後悔（主題語） | Regret（見出し） | 暫定 | free 訳出（Issue #38）。title は "If only I had done it differently"（THEME_TITLES_EN）。hub koukai-menu 独白 "how they see regret" と一致 |
+| 認知（『詩学』の anagnorisis） | recognition | 暫定 | koukai__aristo 訳出。核語。術語 anagnorisis は出さず標準訳の平易形 |
+| 構想力 | imagination | 暫定 | koukai__kantia 訳出。カント Einbildungskraft の標準訳。productive imagination には寄せない |
+| 直観 | intuition | 暫定 | koukai__kantia 訳出。カント標準訳。像（image）と対で使用 |
+| 礎 | foundation | 暫定 | koukai__hegru 訳出。核比喩。土台・地盤は文脈で base / ground と書き分け |
+| 情念 | passion | 暫定 | koukai__dekaris 訳出。既出「原初の情念 = primitive passions」と同系の単独形 |
+| かじかむ | numbed with cold | 暫定 | koukai__dekaris 訳出。「過去に向かってかじかんでいる」= "numbed with cold toward the past" |
+| 後悔（スピノザ術語・感情の定義17） | repentance / to repent | 暫定 | koukai__spino 訳出。『エチカ』III 感情の定義17 の定訳。実文は定義文のため動詞形 "To repent, you see, is to be made to pay twice" で使用。主題語 Regret とは原文の術語性で書き分け |
+| 二度払い | paying twice / to be made to pay twice | 暫定 | koukai__spino 訳出。済んだ苦しみを悔いで再び払う比喩 |
+| 詰みの盤 | a checkmated board on which only one move could be played | 暫定 | koukai__spino 訳出。実文では "a board that had only one move" 等の言い換えも併用。将棋は shogi のまま保持（盤・駒の比喩はそのまま通るため chess に寄せない） |
+| 確からしさ | likelihood | 暫定 | koukai__hue 訳出。『人間本性論』I.iii の蓋然性の度合い |
+| 伏せられた賽／出目 | a die lying face down / what came up | 暫定 | koukai__hue 訳出。開く前の賽と、開いて確定した目 |
+| 後出し | playing out of turn | 暫定 | koukai__hue 訳出。結果を見てから手を出す不正の比喩 |
+| 初心 | the first purpose | 暫定 | koukai__makiya 訳出。建国の志。本文の語彙に合わせ、概念名 return to beginnings は出さない |
+| 原点 | the origin | 暫定 | koukai__makiya 訳出。『ディスコルシ』III.1 の立ち返り先 |
+| ズレ（初心からの） | drift | 暫定 | koukai__makiya 訳出。時とともに志から逸れていく動き。第10バッチの ズレ = a mismatch（二者の食い違い）とは原文の意味で書き分け |
+| 錘／梃子 | a weight / a lever | 暫定 | koukai__makiya 訳出。後悔の二つの使い方の対 |
+| 立ち返りの合図 | a signal of return | 暫定 | koukai__makiya 訳出 |
+| 綯う／綯い上がる | to twist (strands) together / to be twisted up | 暫定 | koukai__ou 訳出。縄の核比喩 |
+| 一筋（縄の） | one strand | 暫定 | koukai__ou 訳出 |
