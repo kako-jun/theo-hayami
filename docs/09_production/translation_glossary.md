@@ -878,3 +878,50 @@
 | 為善去悪 | doing good and removing evil | 暫定 | henka__ou 訳出。原文の読み「いぜんきょあく」を (izen kyoaku) と括弧併記 |
 | 一手 | a single move | 暫定 | henka__ou 訳出。本話の核語。目の前の一事 = the one thing before your eyes |
 | 心の向きを正す | set the direction of your heart right | 暫定 | henka__ou 訳出。向きが違う = facing the wrong way、元の向き = the old direction と一式 |
+
+### free/ 第11バッチ・怒り（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 怒り（主題語） | Anger（見出し） | 暫定 | free 訳出（Issue #38）。見出し Anger。title は "I'm at the mercy of my emotions"（THEME_TITLES_EN） |
+| 激情 | excessive passion | 暫定 | ikari__aristo 訳出。長く激しく煮え立つ「怒りすぎ」の側。情念 = passion と同系で excess を明示。対の腑抜け側と並ぶ構造を保持 |
+| 腑抜け | spiritless | 暫定 | ikari__aristo 訳出。何をされても怒れない側（湯がぬるすぎる側） |
+| ちょうど（湯加減の） | just right | 暫定 | ikari__aristo 訳出。本話の核語。"just the right degree / temperature" で反復統一 |
+| 鈍さ | dullness | 暫定 | ikari__aristo 訳出。穏やかさと取り違えるものとして |
+| 早見表 | a single quick-reference chart | 暫定 | ikari__aristo 訳出。「一枚の早見表に書いて済むなら」の一般名詞として（作品名の含意は足さない） |
+| 情動 | affect | 暫定 | ikari__kantia 訳出。長く居座る情念 = passion と区別するカント標準語。突風の比喩とセット |
+| 裁定者 | adjudicator | 暫定 | ikari__kantia 訳出。本話の核比喩（胸の内の裁定者）。性別不定の比喩的存在のため代名詞は回避し "take up the pen and write the verdict" とした |
+| 実践理性 | practical reason | 暫定 | ikari__kantia 訳出。裁定者の名として。カント標準訳 |
+| 休廷 | adjourned（keep … adjourned） | 暫定 | ikari__kantia 訳出。「裁定を休廷にする」の核動作。判決 = verdict、傍聴席 = the gallery、怒号 = heckling と法廷比喩一式 |
+| 自律 | autonomy | 暫定 | ikari__kantia 訳出。自分の立てた法で裁くことの名として。カント標準訳 |
+| 誤審 | a miscarriage of judgment | 暫定 | ikari__kantia 訳出。怒りに任せた判決の結末 |
+| 目印（待つ目印） | a marker | 暫定 | ikari__kantia 訳出。「一度眠る／歩く／湯を浴びる」を挟む目印 |
+| 外化／疎外 | externalization / alienation | 暫定 | ikari__hegru 訳出。ヘーゲル標準訳の対で提示 |
+| 我を忘れる | losing yourself / lose yourself | 暫定 | ikari__hegru 訳出。本話の核表現、反復統一 |
+| （自分を）投げ出す | throw (oneself) out / be thrown out of yourself | 暫定 | ikari__hegru 訳出。核動作。「拾い上げて昇る」= pick up … and climb と対 |
+| 段差（怒りの） | a step for climbing | 暫定 | ikari__hegru 訳出。結論語。「一段上の自分」= a self one step higher と一式 |
+| 精気（動物精気） | animal spirits | 暫定 | ikari__dekaris 訳出。ティータイム既出の確定形を適用。「細かい流れ」= a fine stream |
+| 精神（身体の動きを受け取る側） | the mind | 暫定 | ikari__dekaris 訳出。精気 = animal spirits との混線を避け mind で受ける |
+| 機械（身体） | a machine | 暫定 | ikari__dekaris 訳出。「身体は一個の機械」= the body is a single machine。歯車 = gears、管 = tubes と一式 |
+| 受動で被る | undergo, passively | 暫定 | ikari__dekaris 訳出。能動で起こすものではない、の対。受動/能動 = passive/active（既出）と同系 |
+| 同意する | consent | 暫定 | ikari__dekaris 訳出。怒りの発生と同意・行動を分ける核語。意志 = the will と一式 |
+| 隙間＝距離 | a gap / distance | 暫定 | ikari__dekaris 訳出。結論比喩。「隙間が距離だ」= That gap is distance |
+| 手綱を取られない | not let the reins be taken | 暫定 | ikari__dekaris 訳出。手綱 = reins（第2バッチ既出）を応用 |
+| 受け身の感情 | a passive emotion | 暫定 | ikari__spino 訳出。スピノの受動感情を術語化しすぎず原文の言い換えのまま |
+| 受け身／能動 | passivity／activity | 暫定 | ikari__spino 訳出。結論部の対 |
+| 妥当な理解 | adequate understanding | 暫定 | ikari__spino 訳出。『エチカ』の妥当な観念に対応する一般形 |
+| 像／絵 | image／picture | 暫定 | ikari__spino 訳出。像 = image（第8バッチ節既出）、絵 = picture（fuan__spino 既出）と原文の語で書き分け。まっ黒な姿 = a pitch-black figure、白いところ = the white parts、筆を進める = paint on |
+| 激しい情念／穏やかな情念 | violent passion／calm passion | 暫定 | ikari__hue 訳出。『人間本性論』II.iii.3 の標準対。情念 = passion は既出 |
+| 理性は情念の召使い | Reason is their servant | 暫定 | ikari__hue 訳出。原文の言い換えのまま（slave と強めない） |
+| 共感（ヒュー） | sympathy | 暫定 | ikari__hue 訳出。『人間本性論』の術語。伝染の仕掛け = a mechanism by which feelings infect us、事情が移る = circumstances seep over |
+| 敵の塊 | a lump of enemy | 暫定 | ikari__hue 訳出。塊 = lump の既出と同系 |
+| 燭台の小さな灯り／火種（ヒュー） | the small light on a candlestand／spark | 暫定 | ikari__hue 訳出。物理的な炎の比喩の流れであり、概念『灯』の要判断には当たらない。火種は gouman__ou の spark（確定チェーン）と同語で統一し "feed a spark to that quiet fire" とした |
+| 決めつけ／頭ごなし | flatly …／flat judgment | 暫定 | ikari__makiya 訳出（"passed flat judgment on me"）。頭ごなしの断定は flatly 系でバッチ内統一: kantia "flatly doubted me"、spino「頭ごなしに責められた」"blamed me flatly, without hearing a word I said"、dekaris「決めつけられて」"Flatly judged without my say"。レビュー指摘で "talking down at me"（非標準な前置詞＋見下しへの置換）を全廃 |
+| 竈（怒りの比喩） | a stove | 暫定 | ikari__makiya 訳出。「飯は一粒も炊けない」= cannot cook a single grain of rice |
+| 運命（マキヤ） | Fortune | 暫定 | ikari__makiya 訳出。『君主論』25章の fortuna は川の比喩で擬人化された能動者のため標準訳どおり大文字。川の比喩一式: 増水 = swelling、堤 = embankment、濡れ鼠 = a drowned rat |
+| カッと血がのぼる | the blood rushed to my head with a flash | 暫定 | ikari__ou 訳出。冒頭の身体感覚 |
+| 踏みにじられた | trampled on | 暫定 | ikari__ou 訳出。「何が本当に踏みにじられたのか」が本話の核 |
+| 逆境の底／怒りの底 | the bottom of adversity／the bottom of anger | 暫定 | ikari__ou 訳出。底へ降りる = descend to the bottom を反復核動詞に統一 |
+| 瘴気 | miasma | 暫定 | ikari__ou 訳出。龍場流放の描写。地の果て = the ends of the earth、都を追われ = driven out of the capital |
+| 砥石／刃を研ぐ | a whetstone／a blade is honed by being set against things | 暫定 | ikari__ou 訳出。「事に当てて研ぐ」の陽明の磨きの意を保持 |
+| 心が開く | the heart opens | 暫定 | ikari__ou 訳出。結論句、Theo の反復も同形 |
