@@ -474,8 +474,12 @@ describe("hasEnglishScript: 実データの安全網（Issue #10）", () => {
   });
 
   it("未訳のセルは false", () => {
-    // 本編（main）は全章英訳済み（Issue #19）のため、未訳セルの実例は free から取る（ai・aseri・atarimae・douchou・fuan・fukushuu・fushin・gensou・gouman・henka・ikari・imi・izon・jikan・jiyuu・kitai・kodoku・koufuku・koukai・mayoi・mie・moke・mujun・namake・netami・oi・ronpa・shi・shihai・shuuchaku・soushitsu・tadashisa・taikutsu・uso・wakattete・wakeru・yurushi は Issue #38 第1〜第37バッチで英訳済み）。
-    expect(hasEnglishScript("free/zaiakukan__aristo.md")).toBe(false);
+    // 本編（main）は全章英訳済み（Issue #19）、free も全296話が英訳済み（Issue #38 第1〜第38バッチで完了）のため、未訳セルの実例は翻訳対象外の current-drafts から取る。
+    expect(hasEnglishScript("current-drafts/adhd.md")).toBe(false);
+  });
+
+  it("英訳済みの free セルは true", () => {
+    expect(hasEnglishScript("free/zaiakukan__aristo.md")).toBe(true);
   });
 });
 
