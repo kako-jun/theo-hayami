@@ -1498,3 +1498,44 @@
 | 口が回る／回らない | who is glib / who is not | 暫定 | ronpa__ou 訳出。「口の巧拙 ≠ 是非」の核。直訳形（whose tongue turns）は第1巡レビュー nit で可読性のため平易形に変更 |
 | 後味（の悪さ） | a bad aftertaste | 暫定 | ronpa__ou 訳出。良知の入口として反復使用 |
 | 私的な札 | a private label | 暫定 | ronpa__ou 訳出。良知を勝敗の代わりに掲げる札。札の比喩用法（label、mayoi__aristo 先例）に倣う |
+
+### free/ 第28バッチ・死（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 死（主題語） | Death（見出し） | 暫定 | free/ 第28バッチ・死 訳出（Issue #38）。title は "I'm afraid of disappearing"（THEME_TITLES_EN・names.ts 正本）。台詞内の「消える」は disappearing / vanish / disappear（動詞形）と文脈で受け（hue・makiya・ou では disappearance / being gone も）、主題名詞は Death |
+| 中身（魂の比喩） | "insides" | 暫定 | shi__aristo 訳出。箱に入った中身としての魂の素朴な像。contents とせず引用符付きの口語形で保持 |
+| 形（アリスト） | form | 暫定 | shi__aristo 訳出。蝋と印章の比喩の核語。素材 = material と対 |
+| 素材（アリスト） | material | 暫定 | shi__aristo 訳出。形 = form と対 |
+| 形であることをやめる | stop being in the form that is you | 暫定 | shi__aristo 訳出。死の定義句。「どこかへ行く」の否定と対で保持 |
+| 現象（カンティア） | phenomena | 暫定 | shi__kantia 訳出。単独言及は a phenomenon。おはこ節の phenomenon（単数形）と同系 |
+| 認識の限界線 | the boundary line of cognition | 暫定 | shi__kantia 訳出。本話の核比喩。「あの世の地図」= a map of the next world と対 |
+| 要請／公準（カンティア） | postulate | 暫定 | shi__kantia 訳出。動詞形も postulate。証明 = proof との対比を全話で保持 |
+| 実践理性 | practical reason | 暫定 | shi__kantia 訳出。カント標準訳 |
+| 魂の存続 | the continuation of the soul | 暫定 | shi__kantia 訳出。消滅 = annihilation と対 |
+| 否定（ヘグル） | negation | 暫定 | shi__hegru 訳出。おはこ節の negation と同一訳の再出。本話では「否定の極み」= the extreme of negation |
+| 留まる（ヘグル） | tarry (with) | 暫定 | shi__hegru 訳出。『精神現象学』序文の標準訳語（tarrying with the negative）に寄せた |
+| 労働（ヘグル） | labor | 暫定 | shi__hegru 訳出。否定のもとに留まること自体を指す核語 |
+| 関節人形 | a jointed doll | 暫定 | shi__dekaris 訳出。繋ぎ目 = seams、部品 = parts と一式 |
+| 思惟（デカリス） | thought | 暫定 | shi__dekaris 訳出。身体（部品でできた機械 = a machine made of parts）と分割可能性で対置される核語 |
+| 動力 | motive power | 暫定 | shi__dekaris 訳出。機械の比喩内 |
+| 印象（ヒュー） | impression | 暫定 | shi__hue 訳出。ヒューム『人間本性論』I.i.1 の impressions の標準語。「生々しい印象」= vivid impressions |
+| 観念（ヒュー） | idea / ideas | 暫定 | shi__hue 訳出。ヒューム経験論の術語としての一般語（印象の写し）。プラトン的イデアの要判断（§1・§7）には当たらない（第9バッチ hue「観念 = ideas」・第12バッチ dekaris「観念 = the idea」の判定と同型） |
+| 生の手触り | a "living touch" | 暫定 | shi__hue 訳出。印象の質感を指すヒューの言い回し。セオの触覚語彙に寄せ、視覚語彙に寄せない |
+| 薄れた写し／色あせたコピー | a faded copy / faded copies | 暫定 | shi__hue 訳出。観念＝印象のコピーという本話の核。実文は複数形 faded copies で出現。「写し身 = a copy」（§7 act1-01 節・暫定）と同系 |
+| もと（写すもと） | the original / no original | 暫定 | shi__hue 訳出。「本体 = the original」（§7 act1-01 節・暫定）と同語で、印象の源泉として使用。実文は否定文脈の no original で出現 |
+| 空っぽの箱 | an empty box | 暫定 | shi__hue 訳出。知らないものを怖がる比喩の結び |
+| 答えの無い宿題 | homework with no answer | 暫定 | shi__hue 訳出。makiya 話の結び「怖さが宿題に変わった」= the fear has turned into homework も同語で統一 |
+| 法事 | a memorial service | 暫定 | shi__makiya 訳出。特定の宗派・儀礼名を足さない中立な一般形 |
+| 手本 | a model | 暫定 | shi__makiya 訳出。本話の核語。「手本にする」= take (someone) as a model / use (someone) as a model |
+| 範例 | an example | 暫定 | shi__makiya 訳出。「効く範例」= an example that works、「範例は人から人へ飛び移る」= An example leaps from person to person。手本 = a model と原文の語で書き分け |
+| グロリア | Gloria | 暫定 | shi__makiya 訳出。原文がカタカナで術語として提示する語をそのまま保持し、直後に原文どおり言い換え（後の人間が「あれは手本になる」と覚えていること）を置く。マキアヴェッリの gloria（名声）の含みを断定しすぎない |
+| 手（打った手／残る手） | moves | 暫定 | shi__makiya 訳出。「打った手を読む」= read the moves they made、「手が勝手に歩く」= the moves will walk on their own、「一手も足せん」= can't add a single move。行為の核語として統一 |
+| 終わりの線／始まりの線 | a line of ending / a line of beginning | 暫定 | shi__makiya 訳出。死の位置づけの対句。「死から立ち上がる」= rise up from death と対 |
+| 仁 | benevolence | 暫定 | shi__ou 訳出。「仁の働き」= the working of benevolence。陽明学・儒学の標準訳の一つとして採用（判断メモ参照） |
+| 天地万物 | heaven and earth and all things | 暫定 | shi__ou 訳出。「天地万物とひとつの体」の実文は "With heaven and earth and all things, you are originally one body." と語順を前に出す形 |
+| ひとつの体 | one body | 暫定 | shi__ou 訳出。本話の核。「自分を一個と数える」= counting yourself as one / a single one と対 |
+| 地続き | continuous (with) | 暫定 | shi__ou 訳出。既存カノン（おはこ節・free 第25バッチ netami__ou）の再出。「痛みが地続きで伝わる」= The pain comes through, continuous with you |
+| 井戸に落ちかける子ども | a child about to fall into a well | 暫定 | shi__ou 訳出。『孟子』の孺子入井の故事だが、原文は出典を名指さないため書名・術語を補わない |
+| 私（という一点）の手応え | the certain feel of "I" | 暫定 | shi__ou 訳出。終盤に残される問いの核。「まぎれもなく『この私』」= unmistakably "this I" と対 |
+| すっきりした（単独形） | I feel clear now. | 暫定 | shi__aristo 訳出。JA が「なんだか」を欠く単独形の場合の変形（確定定型 "Somehow, I feel clear now." から Somehow を落とす）。netami__dekaris に先例。本話では直前文に Somehow がある文脈で使用 |
