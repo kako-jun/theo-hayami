@@ -36,7 +36,7 @@ Then, one step deeper! Listen well, Theo. Words are not born from just one perso
 Talking to myself is not by myself alone… I see. I thought I was thinking on my own, but all along, I was thinking with words I had received from someone. Then, the inside of my head was not, from the start, mine alone…
 
 **Hegru** (hegru/firm, 右):
-Exactly! The "I" that you are was, from the day you were born, placed right in the midst of words and arrangements -- that is, of "we." "I" sprouts within "we," and "we" lives as each individual "I." Even words murmured on your own are words received from someone. You are, from the start, inside "we." --True isolation has never, not even once, happened to you.
+Exactly! The "I" that you are was, from the day you were born, placed right in the midst of words and shared structures -- that is, of "we." "I" sprouts within "we," and "we" lives as each individual "I." Even words murmured on your own are words received from someone. You are, from the start, inside "we." --True isolation has never, not even once, happened to you.
 
 **Theo** (theo/soften, 左):
 …Not even once. I always thought I was alone. But if the very word I murmur, lonely, is proof that I have already joined hands with someone… Somehow, I feel as if the warmth of people I do not know has slowly seeped into the inside of that cold film. The room where I am all alone suddenly feels a little wider.

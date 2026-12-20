@@ -36,7 +36,7 @@ That's right. In the Great Learning, there is a phrase: be close to the people. 
 But… if I let it out and it is pushed back as unwanted. If no one will draw from it. When I think of that, I am still afraid, after all.
 
 **Ou** (ou/explain, 右):
-It is natural to be afraid. But listen well. --The heart, too, stagnates if it is hoarded inside. Only when it is drawn from, and extends outward, does it come alive. Water you protected by closing the lid does not even moisten you. It is not letting it out that is the frightening thing. Not letting it out is what is withering you, far more.
+It is natural to be afraid. But listen well. --The heart, too, stagnates if it is hoarded inside. Only when it is drawn from, and extends outward, does it come alive. Water you protected by closing the lid does not even moisten you. It is not letting it out that is the frightening thing. Not letting it out is what is withering you more.
 
 **Theo** (theo/notice, 左):
 …Not letting it out is worse. I thought that if I stayed closed, I would be safe.

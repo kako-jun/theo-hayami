@@ -39,7 +39,7 @@ Mixed, and one… Then, the me who is thinking and the body that is here are not
 If they were separate, loneliness would not hurt. Listen, this is the crux. When you are lonely, where do you hurt? In the reasoning in your head? No. Your chest goes quietly cold, your throat catches, and the warmth pulls back even from your fingertips. --That is proof that your mind is mixed with your body. It hurts because the salt has dissolved completely into the water.
 
 **Theo** (theo/sad, 左):
-…It really does hurt. Deep in my chest has been cold all this time, as if I had drunk cold water…
+…It really does hurt. The depths of my chest have been cold all this time, as if I had drunk cold water…
 
 **Dekaris** (dekaris/explain, 右):
 You are understanding well. --So, listen. You are not an airborne "thinking point." That loneliness hurts is also proof that you are a single entity in which mind and body have mixed together. You are not a single point cut off from the world. Together with the body that feels pain, you are right here. The reason you are cold is that you are alive, and mixed in.
