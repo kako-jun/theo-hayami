@@ -1242,3 +1242,38 @@
 | 段取りを増やすほど、迷いは深まる | The more you add plans, the deeper the wavering becomes. | 暫定 | mayoi__ou 訳出。本話の核句。段取り = plans／procedures と文脈で受ける |
 | 動いていないなら、まだ分かっていない | if you have not moved, you simply have not understood yet | 暫定 | mayoi__ou 訳出。知行の核（既出「知って動かねば、知らぬのと同じ = To know and not act is the same as not knowing.」と同系）。実文は "you simply have not understood yet" |
 | 空論 | empty theory | 暫定 | mayoi__ou 訳出。「畳むべき一点は、空論の中ではなく、最初の一手の中で見えてくる」の受け皿 |
+
+### free/ 第21バッチ・見栄（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 見栄（主題語） | Vanity（見出し） | 暫定 | free 訳出（Issue #38）。title は "I want others to think well of me"（THEME_TITLES_EN・names.ts 正本）。台詞内も vanity で統一 |
+| 固有のはたらき | the function proper to it | 暫定 | mie__aristo 訳出。『ニコマコス倫理学』I.7 の ergon 論の標準的な言い方。「機能」と機械的にせず、そのものに固有のはたらきとして保持。imi 節の「働き = function」と同系 |
+| 音色／拍手（対） | tone / applause | 暫定 | mie__aristo 訳出。本話の核の対（よく奏でること／認められること）。拍手は認められることの象徴として一貫。音色は "sound" でなく tone で統一 |
+| 適法性 | legality | 暫定 | mie__kantia 訳出。カントの Legalität の標準訳。道徳性 = morality と対で使う |
+| 道徳性 | morality | 暫定 | mie__kantia 訳出。カントの Moralität の標準訳。適法性 = legality と対。行いの外形でなく動機の側 |
+| 表装（書物の比喩） | binding | 暫定 | mie__kantia 訳出。革の表装・金箔の書物の比喩の核語。「表紙」側の言及も cover と文脈で分け、比喩の軸は binding で統一 |
+| 仮象（ヘグル） | semblance | 暫定 | mie__hegru 訳出。『大論理学』本質論の Schein の標準訳寄り。既存の仮象 = illusion（kitai__kantia、カント Schein）とは話者・文脈が異なるため書き分け。再出ではなく別文脈として載せる |
+| 反省（ヘグル） | reflection | 暫定 | mie__hegru 訳出。視線を当のものへ折り返す運動としての Reflexion。既存の反省的判断力 = reflective judgment（mayoi__kantia）とは別語として、ヘグルの折り返しの意味で使用 |
+| 本体（ヘグルの水面の比喩） | the real you | 暫定 | mie__hegru 訳出。水たまりの像に対する立つ当人の側で、全箇所セオを指すため "the real you" で受けた。像 = image / reflection と対 |
+| 作りものの観念 | a fabricated idea | 暫定 | mie__dekaris 訳出。『省察』第三の idea ficta の標準的な言い方。「観念」はデカルト術語の一般語として idea で処理し、プラトン的イデアの要判断には当たらない（過去バッチの判定と同型） |
+| 理想の自分 | the ideal self | 暫定 | mie__dekaris 訳出。本話の核語。実在しない貼り合わせの像である含みは本文の Pegasus の比喩で運ぶ |
+| 貼り絵 | a collage | 暫定 | mie__dekaris 訳出。本物の部品を糊で貼り合わせた像の比喩。動詞側は pasted together で統一し、名詞の総称として collage を使用 |
+| 栄誉（グロリア） | honor -- gloria | 暫定 | mie__spino 訳出。『エチカ』III の gloria の定義（他者に認められていると想像するときに湧く喜び）として、英語の honor に原語 gloria を添える形。JA のラテン語表記は全角 ｇｌｏｒｉａ だが、en 脚本では通常のラテン文字表記に置いた（cupiditas 等の既出原語併記と同運用） |
+| 空しい栄誉（グロリア・イナニス） | empty honor -- gloria inanis | 暫定 | mie__spino 訳出。gloria inanis の標準的な英訳語に寄せ、直後の「空っぽの名誉」を "honor that is hollow" で受ける |
+| 舞台の照明／客席が灯す光 | the lighting on a stage / the lighting the seats keep lit | 暫定 | mie__spino 訳出。本話の核比喩。照明そのものは lighting、光の側は light で受ける |
+| 内側から点る光 | a light that lights up from inside you | 暫定 | mie__spino 訳出。舞台照明の比喩の内側版であり物理的・比喩的な light の用法として小文字 light で処理した。概念『灯』の確定済み運用（the light）には当たらない（過去バッチの先例どおり） |
+| 是認（ヒュー） | approval | 暫定 | mie__hue 訳出。「相手の是認が流れ込んでくる」= the other person's approval flows into you |
+| 人の気持ちの伝染 | people's feelings infect us | 暫定 | mie__hue 訳出。既出「共感（ヒュー）= sympathy／伝染の仕掛け = a mechanism by which feelings infect us」（ikari__hue）と同一訳の再出。本話の JA は sympathy の術語名を出さないため、en でも術語名は足さず infect の言い回しだけで処理した |
+| 借りものの熱／借りた火 | borrowed heat / a borrowed fire | 暫定 | mie__hue 訳出。本話の核比喩。焚き火 = a bonfire と一式 |
+| 自分の焚き火／自分で自分にうなずく | a bonfire of your own / nod to yourself | 暫定 | mie__hue 訳出。借りた火の対概念。「マッチ一本ぶん」= one match's worth |
+| 気前のよさ（マキヤ） | generosity | 暫定 | mie__makiya 訳出。『君主論』16章の文脈（liberality の是非）だが、JA は日常語で語るため術語化せず generosity で統一。デカリスの術語「高邁 = generosity」とは原文の語が異なる別項目 |
+| ケチ（と呼ばれる） | stingy / called "stingy" | 暫定 | mie__makiya 訳出。本話の反転の核語。「ケチと呼ばれても平気でいられるか」= "Can I be at ease even if I'm called stingy?" |
+| 無心（見栄の帰結） | begging (from someone) | 暫定 | mie__makiya 訳出。財布が空になった末の行為として |
+| 後から利子をつけて来る請求書 | a bill that arrives later, with interest added | 暫定 | mie__makiya 訳出。見栄の代償の比喩。増税 = raising taxes と一式 |
+| 誠意／意を誠にする | sincerity of intent / making your intent sincere | 暫定 | mie__ou 訳出。既出「意を誠にする = make your intent sincere」（mayoi__ou、『大学』四段）と同一訳の再出。本話では工夫の名として sincerity of intent と名詞形でも受ける |
+| 自ら欺くなかれ／毋自欺 | do not deceive yourself / wu zi qi | 暫定 | mie__ou 訳出。『大学』『大学問』の句。漢字表記 毋自欺 は読みを wu zi qi として原語形を残した |
+| 悪臭を悪むがごとく、好色を好むがごとし | as you hate a bad smell, so you love a lovely color | 暫定 | mie__ou 訳出。『大学』の誠意の喩え。JA 自身が「良い色／悪い臭い」と言い換えるため、en も lovely color / a bad smell の平易な対で受ける |
+| 内と外のずれ／割れ目 | the gap / the split (between the inside and the outside) | 暫定 | mie__ou 訳出。本話の見栄の定義（内と外がふたつに割れていること = the inside and the outside being split in two）。「割れ目を塞ぐ」= closing up that split |
+| こしらえた像 | an image someone made up | 暫定 | mie__ou 訳出。飾って好かれた自分を指す。fabricated 等の術語化はせず平易な形に留めた |
+| 知って、動かねば、知らぬのと同じだ | To know and not act is the same as not knowing. | 暫定 | mie__ou 訳出。既出の知行の核句（gouman__ou 等）と同一訳の再出 |
