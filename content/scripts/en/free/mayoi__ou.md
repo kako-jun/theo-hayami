@@ -11,7 +11,7 @@ title: "I dither and can't decide"
 [待機: 表示完了]
 
 **Vincia** (vincia/observe, 右):
-Hello, Ou. --Theo seems, again, to be building plans inside that head alone and breaking them down, building and breaking them down. Even when spoken to, the replies that come back are absent-minded. May I leave this to you? Adding procedures is what you hate most of all, after all.
+Hello, Ou. --Theo seems, again, to be building plans inside Theo's head alone and breaking them down, building and breaking them down. Even when spoken to, the replies that come back are absent-minded. May I leave this to you? Adding procedures is what you hate most of all, after all.
 
 **Theo** (theo/think, 左):
 My mother and my grandmother each asked me to do different things. I have to decide by today which one to do first, but I kept piling up plans in my head, finish this first, then this, and before that that one too, and in the end I ended up just standing stock-still in the middle of my room, unable to get my hands on anything.

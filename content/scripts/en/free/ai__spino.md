@@ -11,7 +11,7 @@ title: "It hurts to love"
 [待機: 表示完了]
 
 **Vincia** (vincia/notice, 右):
-Oh, Theo. You keep pressing your hand to your chest, then taking it away. Something about someone you like is making your heart flutter, then sink heavy. Ask Spino over there -- God or Nature is his ground. He will not make light of the feeling of liking someone. I will listen beside you, too.
+Oh, Theo. You keep pressing your hand to your chest, then taking it away. Something about someone you like is making your heart flutter, then sink heavy. Just the thing: ask the man of God or Nature over there. He will not make light of the feeling of liking someone. I will listen beside you, too.
 
 **Theo** (theo/akarame, 左):
 We're supposed to meet soon, and that alone keeps my feelings busy. There's someone I like. On a day when that person looks my way and smiles, my whole body is warm and I'm so happy my feet barely touch the ground. But on a day when they're distant, something deep in my chest shrinks cold and tight, and I can't settle to anything. I only like them, so why does it hurt this much?

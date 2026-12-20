@@ -17,7 +17,7 @@ Oh, Theo. Today you have the face of someone who can't trust anyone, or anything
 I always end up doubting whether what the kids in my class say is true. Once I start doubting, it doesn't stop. This might be a lie, that might be an act. Before I knew it, even the air in the classroom felt unsteady and cold. I can't trust anyone, or anything.
 
 **Dekaris** (dekaris/firm, 右):
-Hmph. Good. Doubt. Try breaking it down. --Doubting is not a bad thing. You are far closer to the truth than a fool who swallows things whole. But I'll ask you one thing. How far have you doubted?
+Hmph. Good. Doubt. Try breaking it down. --Doubting is not a bad thing. You are far closer to the truth than someone who swallows things whole. But I'll ask you one thing. How far have you doubted?
 
 **Theo** (theo/firm, 左):
 How far…? Everything. The words of the kids in my class, the things reflected in my eyes, all of it.

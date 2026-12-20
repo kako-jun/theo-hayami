@@ -23,7 +23,7 @@ Ou, will you listen…? Lately, even the sensations of my body don't feel as if 
 Backwards…? But what is real can't be known unless you check it properly. Checking means examining the outside, doesn't it? I can't tell which is an illusion and which is reality.
 
 **Ou** (ou/observe, 右):
-Picture one thing. A single jewel, covered in dust. Its surface is dulled grey, and it reflects nothing. --Right now, looking at that clouding, you have convinced yourself, "There is no luster anymore." But the luster has not been lost. Under the dust, it is there, just as it was. Your heart is the same.
+Picture one thing. A single jewel, covered in dust. Its surface is dulled gray, and it reflects nothing. --Right now, looking at that clouding, you have convinced yourself, "There is no luster anymore." But the luster has not been lost. Under the dust, it is there, just as it was. Your heart is the same.
 
 **Theo** (theo/sad, 左):
 But… is there really any luster left under that? It has been clouded for so long that maybe there was nothing there from the start, I feel…
