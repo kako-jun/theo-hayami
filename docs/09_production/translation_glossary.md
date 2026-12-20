@@ -1388,3 +1388,41 @@
 | 頭の中の文字 | letters inside your head | 暫定 | namake__ou 訳出。核比喩。本物の知 = true knowledge と対 |
 | 一番小さく動け | Move in the smallest way | 暫定 | namake__ou 訳出。第1バッチの既出カノンの再出・同形 |
 | 知って動かねば、知らぬのと同じだ | To know and not act is not to know. | 暫定 | namake__ou 訳出。§3 の blurb 確定形に一致 |
+
+### free/ 第25バッチ・妬み（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 妬み（主題語） | Envy（見出し） | 暫定 | free 訳出（Issue #38）。title は "I envy other people"（THEME_TITLES_EN・names.ts 正本） |
+| 妬み（フトノス） | envy (phthonos) | 暫定 | netami__aristo 訳出。アリストテレス『弁論術』のギリシア語術語を原語併記で保持 |
+| 義憤（ネメシス） | righteous indignation (nemesis) | 暫定 | netami__aristo 訳出。前者は毒、後者は正しい怒りという対比を保つ |
+| 競争心（ゼロス） | emulation (zelos) | 暫定 | netami__aristo 訳出。競争心はティータイム comiket-desire 節で emulation として既出。本話ではギリシア語 zelos を併記 |
+| ちりちり（胸の） | the prickling in my chest | 暫定 | hub 節の既出カノンの再出（netami では aristo・kantia・dekaris・hue・makiya で使用。hegru は原文が「重くなる」、spino・ou は原文に「ちりちり」自体が無い）。動詞形は my chest prickles、単独の名詞形は a prickling |
+| 価格（プライス） | price (Preis) | 暫定 | netami__kantia 訳出。カントの Preis の含みを括弧で保持。尊厳（dignity）と対 |
+| 尊厳 | dignity | 暫定 | netami__kantia 訳出。puberty-desire 節の dignity (Würde) と同語。本文では括弧原語なしの形 |
+| 自律 | autonomy | 暫定 | netami__kantia 訳出。ikari__kantia の既出形と一致 |
+| 目的の王国 | the kingdom of ends | 暫定 | netami__kantia 訳出。gouman__kantia の既出形と一致 |
+| 傾向（けいこう） | inclination | 暫定 | netami__kantia 訳出。カントの Neigung の標準訳 |
+| 人を手段として扱う／目的それ自体として扱う | treat a person merely as a means / treat them as an end in itself | 暫定 | netami__kantia 訳出。gouman__kantia の既出定式と同形 |
+| 主人／奴隷 | master / slave | 暫定 | netami__hegru 訳出。ティータイム PR-2 節の確定運用（日常比喩への転用では plain な形）と一致。本話は自己意識論の文脈だが、椅子の比喩として plain 形を採用 |
+| 承認 | recognition | 暫定 | netami__hegru 訳出。ティータイム PR-1 節の既出（Anerkennung の標準訳）と一致 |
+| 自己意識 | self-consciousness | 暫定 | netami__hegru 訳出。『精神現象学』B. 自己意識の標準語 |
+| 高邁 | generosity | 暫定 | netami__dekaris 訳出。ティータイム PR-3 節の既出確定運用（『情念論』の générosité の標準訳）と一致 |
+| 自由に処せる／自由にできる物の外 | (things) you can freely dispose of / lie outside the things you can freely dispose of | 暫定 | netami__dekaris 訳出。sage-time の既出 "the only thing you can truly dispose of freely" と同系 |
+| 天秤／皿（天秤の） | scales / pan | 暫定 | netami__dekaris 訳出。他人の持ち物は皿に載らない、という核比喩 |
+| SNS | social media | 暫定 | netami__dekaris 訳出。一般語として展開 |
+| 従兄弟 | cousin | 暫定 | netami__kantia 訳出。性別を決めない中立名詞。代名詞は they/their で受けた |
+| あの子（性別不明の第三者） | that child（代名詞は they/their） | 暫定 | netami 訳出。aristo・kantia・hegru・dekaris は that child、spino・hue・ou は that person、makiya は they のみ（相手の属性により使い分け、いずれも中立形）。一般者・性別不明の第三者は中立形で受ける |
+| 受け身の感情／能動（spino） | a passive affect / the active | 暫定 | netami__spino 訳出。『エチカ』の受動感情の標準語。ティータイム PR-2 の「受動／能動 = passive / active」と同系 |
+| 心の傾き（spino） | an inclination (of the heart) | 暫定 | netami__spino 訳出。「傾きがほどける」= the inclination comes undone で統一 |
+| 原因の鎖（spino） | the chain of causes | 暫定 | netami__spino 訳出 |
+| 比較の原理（hue） | the principle of comparison | 暫定 | netami__hue 訳出。『人間本性論』の比較論の一般形。術語として断定しすぎない |
+| 共感（hue） | sympathy | 暫定 | netami__hue 訳出。ヒュームの sympathy の標準語。「共感の影」= the shadow of sympathy |
+| 重ねる（自分を相手に・hue） | to overlay yourself on them | 暫定 | netami__hue 訳出。「重なり」= overlap（名詞）で統一 |
+| 目の錯覚（hue） | an optical illusion | 暫定 | netami__hue 訳出。「近さの錯覚」= an illusion of closeness |
+| 私欲（ou） | selfish desire | 暫定 | netami__ou 訳出。既訳 ai__ou / gensou__ou の用例と一致 |
+| 私欲が差す霧（ou） | a fog cast by selfish desire | 暫定 | netami__ou 訳出。本話の核比喩。「霧を払う」= clear the fog、「曇り」= clouding（koufuku__ou 用例と同系） |
+| 地続き（ou） | continuous (with) | 暫定 | netami__ou 訳出。おはこ節の既存カノン「地続き = continuous (with)」を踏襲 |
+| 天の理（ou） | the principle of Heaven | 暫定 | netami__ou 訳出。陽明学 tianli の一般形 |
+| 妬まれる側／羨む側（makiya） | the side that gets envied / the envying side | 暫定 | netami__makiya 訳出。本話の対句構造を保つ形 |
+| 薪（妬みの比喩・makiya） | firewood | 暫定 | netami__makiya 訳出。「毒にも薪にもなる」= becomes poison or firewood |
