@@ -1466,7 +1466,7 @@
 | 日本語 | English | 状態 | 根拠・備考 |
 |---|---|---|---|
 | 論破（主題語） | Argument（見出し） | 暫定 | free 訳出（Issue #38）。title は "I want to win the argument"（THEME_TITLES_EN・names.ts 正本）。en hub ronpa-menu と一致。台詞内は win the argument 系で受ける |
-| 言い負かす／論破する | win the argument / talk (someone) down / beat (someone) in an argument | 暫定 | ronpa 全話の核動詞。win the argument を全話の軸に、talk down（kantia/hegru/dekaris）と beat in an argument（spino/makiya/ou。hue は受動形 beaten in an argument）を使い分け |
+| 言い負かす／論破する | win the argument / talk (someone) down / beat (someone) in an argument | 暫定 | ronpa 全話の核動詞。win the argument を全話の軸に、talk down（kantia/hegru/dekaris）と beat in an argument（spino/hue/makiya/ou。hue は受動形 beaten in an argument も併用）を使い分け |
 | ぐうの音も出ない | cannot make a sound / cannot say a single word back / can't say a word back | 暫定 | ronpa 各話。cannot make a sound（aristo/kantia/hegru）、cannot say a single word back（kantia/dekaris）、can't say a word back（spino/hue/makiya）の3形 |
 | 対話（アリスト） | dialogue | 暫定 | ronpa__aristo 訳出。争論（eristic）との対概念 |
 | 争論（アリスト） | eristic | 暫定 | ronpa__aristo 訳出。『トピカ』の標準術語。対話 = dialogue と対 |
