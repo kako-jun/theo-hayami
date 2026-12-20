@@ -42,7 +42,7 @@ Yes. Fire heads up, a stone heads down. Each follows its own nature, advancing t
 …No. Because a stone goes down. It isn't aiming up at all.
 
 **Aristo** (aristo/firm, 右):
-Exactly. Lining up things with different destinations on the same single road, and comparing which is fast and which is slow -- that misses the mark to begin with. Fire to fire's place, a stone to a stone's place. This is a metaphor from old natural philosophy, but the error in how we compare is the same now. Because you try to measure both with the same measuring stick, one side always looks as if it is "losing." You and that junior are not necessarily competing on the same line, either. First, separate out and look at what each of you does well.
+Exactly. Lining up things with different destinations on the same single road, and comparing which is fast and which is slow -- that misses the mark to begin with. Fire to fire's place, a stone to a stone's place. This is a metaphor from old natural philosophy, but the error in how we compare is the same now. Because you try to measure both with the same measuring stick, one side always looks as if it is "losing." You and that junior are not necessarily competing on the same line, either. First, separate out and look at what in each of you is to be made to work well.
 
 **Theo** (theo/sad, 左):
 But… what if we are aiming for the same place? If my destination and that junior's really were the same…

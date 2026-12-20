@@ -39,7 +39,7 @@ Consider it. A jigsaw puzzle with no completed picture. On the lid of the box, n
 But… can I really reach it, with no completed picture? If I place one piece in the wrong place, the picture will become a mess.
 
 **Kantia** (kantia/soften, 右):
-Place it, remove it, try again. That is fine. Try fitting a piece, and if it does not mesh with its neighbour, rebuild it under another way of seeing. Each of those gropings, one by one, gradually gives shape to the picture --that is, to a standard of your own. Precisely, being undecided is not standing still. It is the name for the time in the very middle of turning a piece around in your hand.
+Place it, remove it, try again. That is fine. Try fitting a piece, and if it does not mesh with its neighbor, rebuild it under another way of seeing. Each of those gropings, one by one, gradually gives shape to the picture --that is, to a standard of your own. Precisely, being undecided is not standing still. It is the name for the time in the very middle of turning a piece around in your hand.
 
 **Kantia** (kantia/firm, 右):
 Listen well. Precisely because there is no rule first, you seek out the universal from a single particular. Being undecided is nothing more than the name of that work. You are not unable to decide. Right now, you are in the very middle of raising your own rule.

@@ -24,7 +24,7 @@ They do not change…? But people reflect, and turn over a new leaf, do they not
 
 [テロップ: "Discourses on Livy", Book I, Ch. 39, 種別=しおり]
 **Makiya** (makiya/explain, 右):
-That is naive. I have watched this thing called politics for a long time. People a thousand years ago, and people now, when cornered, they betray in the same way, and when gain is before them, they grow greedy in the same way. Passion, and the habits of behaviour, do not change across the ages. That is exactly why the past becomes a mirror for reading the future.
+That is naive. I have watched this thing called politics for a long time. People a thousand years ago, and people now, when cornered, they betray in the same way, and when gain is before them, they grow greedy in the same way. Passion, and the habits of behavior, do not change across the ages. That is exactly why the past becomes a mirror for reading the future.
 
 **Theo** (theo/notice, 左):
 The past… a mirror?

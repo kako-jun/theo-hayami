@@ -51,7 +51,7 @@ You were not wrong. Try checking once more. If it were at the same point and at 
 Yes. Then what you think about next changes, too. It is not "which is right?" It is "how can the view I like be kept?" and "what would need to change, so I can be there without being false?" Because you divided the points, the ways you can act have grown to two as well.
 
 **Theo** (theo/soften, 左):
-…Somehow, I feel clear now. I had thought it was one lump, and all that time I could not choose and it hurt. When I divided it, suddenly I can breathe. Thank you, Aristo. I will not think something is wrong with me anymore.
+…I feel clear now. I had thought it was one lump, and all that time I could not choose and it hurt. When I divided it, suddenly I can breathe. Thank you, Aristo. I will not think something is wrong with me anymore.
 
 [選択]
 - Ask another resident the same question → mujun-menu
