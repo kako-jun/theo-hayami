@@ -1191,3 +1191,54 @@
 | 立ち返りの合図 | a signal of return | 暫定 | koukai__makiya 訳出 |
 | 綯う／綯い上がる | to twist (strands) together / to be twisted up | 暫定 | koukai__ou 訳出。縄の核比喩 |
 | 一筋（縄の） | one strand | 暫定 | koukai__ou 訳出 |
+
+### free/ 第20バッチ・迷い（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 迷い（主題語） | Indecision（見出し） | 暫定 | free 訳出（Issue #38）。title は "I dither and can't decide"（THEME_TITLES_EN・names.ts 正本）。hub mayoi-menu 独白 "how they untie indecision" と一致。台詞内は indecision／waver／can't decide 等で文脈により受ける |
+| 三段論法 | syllogism | 暫定 | mayoi__aristo 訳出。核語。hegru の推論（Schluss）も同語 syllogism で受ける（下記推論行参照）。原文の設計どおり両話で同語になる |
+| 中間項／中名辞 | the middle term | 暫定 | mayoi__aristo 訳出。JA の「中間項--中名辞」の言い換えは実文 "the middle term --the term in the middle" で保持。前提 = premises、帰結する = follows (of necessity) と一式 |
+| いくつかのことが置かれると、それとは別のことが、必然的に帰結する | When some things are placed, something other than them follows of necessity | 暫定 | mayoi__aristo 訳出。『分析論前書』の三段論法定義句。話中盤の反復形（「いくつかが置かれれば、別のことが、そこから必然的に従う」）も follows … of necessity で同系に揃えた |
+| 岸／橋（アリストの比喩） | shore / a bridge | 暫定 | mayoi__aristo 訳出。岸 = the shore は act2-02 節の既出カノンの再出。橋は「大切なもの」と「選ぶべき道」の両岸をつなぐ中間項の核比喩として保持 |
+| 規定的判断力 | determinant judgment | 暫定 | mayoi__kantia 訳出。カント Urteilskraft の標準区分（bestimmende Urteilskraft）。能力名としての判断力 = judgment（ティータイム PR-1 節の既出カノン）の複合形。書題『判断力批判』= "Critique of the Power of Judgment"（citations.ts 正本）とは書き分ける |
+| 反省的判断力 | reflective judgment | 暫定 | mayoi__kantia 訳出。規定的判断力と対（reflektierende Urteilskraft の標準訳）。向きが正反対の対比構造をそのまま保持 |
+| 普遍／個別（カンティア） | the universal / the particular | 暫定 | mayoi__kantia 訳出。規則・基準としての普遍と、手元の個別の一つ一つとの対。hegru 話の三項（次行）とは原文の語の範囲で書き分ける |
+| 普遍／特殊／個（ヘグル） | the universal / the particular / the individual | 暫定 | mayoi__hegru 訳出。概念の三契機の標準訳。特殊 = particular、個 = individual（kantia の個別 = the particular とは原文の語で区別） |
+| 未成年 | minority | 暫定 | mayoi__kantia 訳出。『啓蒙とは何か』の Unmündigkeit の標準訳。対応表に既出なし（grep 確認済み）のため新規登録。実文は "remain in minority" |
+| 完成図のないジグソーパズル | a jigsaw puzzle with no completed picture | 暫定 | mayoi__kantia 訳出。反省的判断力の核比喩。一片 = a piece、噛み合う = mesh と一式 |
+| 判断（Urteil の語源説明） | judgment / "to divide, from the origin" | 暫定 | mayoi__hegru 訳出。「判じて、断つ」「根源的に、分ける」の語源ほぐしを実文 "To judge, and to sever" / "to divide, from the origin" で保持。主語／述語／判断 = subject／predicate／judgment（fushin__hegru 節既出）とは別文脈の語源説明として |
+| 肢 | limbs | 暫定 | mayoi__hegru 訳出。もとは一つの全体が分け出した二つの肢。分けられた肢を媒介する = mediate the divided limbs と一式 |
+| 契機（足りない契機・ヘグル） | moment | 暫定 | mayoi__hegru 訳出。ヘーゲルの技術的 Moment として moment。一般語の契機 = occasion（ティータイム PR-2 節）とは文脈で分ける既出カノン（ai__hegru 節・gensou 節）の再出適用。「どちらも一面の真理を持ちながら、そのままでは足りない契機」= "each is a moment that is lacking something" |
+| 一面の真理／一面性 | a one-sided truth / one-sidedness | 暫定 | mayoi__hegru 訳出。「両方の一面性を否定し、その本質を保ったまま、新しい全体に組み替える」は止揚の語を出さず原文の記述のまま "Negate the one-sidedness of both, and, while preserving their essence, recombine them into a new whole" とし、止揚 = sublation（jikan__hegru 節既出）の術語化はしていない |
+| 割符 | a split tally | 暫定 | mayoi__hegru 訳出。核比喩。一枚を二つに割って片方ずつ持つ形状説明をそのまま保持。合わせ目 = the join と一式 |
+| 媒介する（動詞） | to mediate | 暫定 | mayoi__hegru 訳出。媒介される = be mediated（aseri__hegru 節・gensou__hegru 節既出カノン）の能動動詞形としての再出 |
+| 推論（ヘグルの Schluss） | syllogism | 暫定 | mayoi__hegru 訳出。Schluss の標準訳。aristo の三段論法と同語になるのは原文の設計どおり（意図的な一致として記録）。atarimae__dekaris 節の推論 = inference（デカリスの手順文脈）とは話・文脈で書き分ける |
+| 難問／一つの塊 | a hard problem / one lump | 暫定 | mayoi__dekaris 訳出。塊 = one lump はおはこ節（ohako-aristo「一つの塊 = one lump」）既出カノンの再出 |
+| 一口大 | bite-sized | 暫定 | mayoi__dekaris 訳出。『方法序説』第二部の規則（困難を小さな片に切り分ける）の核比喩。噛んで飲み込む = bite and swallow、小さな問いの束 = a bundle of small questions と一式 |
+| 足踏み | standing in place | 暫定 | mayoi__aristo 訳出（ヴィンチア冒頭）。hub 節既出（henka／mayoi の足踏み = standing in place）の再出 |
+| 判断力（能力名） | judgment | 暫定 | mayoi__kantia 訳出。ティータイム PR-1 節の既出カノンと同一訳の再出。書題の長い形 "Critique of the Power of Judgment" とは書き分ける（既出注記のとおり） |
+| 切れ切れの認識（想像） | disconnected knowledge／knowledge that rises up in disconnected pieces | 暫定 | mayoi__spino 訳出。『エチカ』II p40s2 の第一種の認識。原文の言い回し（感じたまま、聞いたまま、切れ切れに浮かぶだけ）のまま術語化を避ける |
+| 印象 | impressions | 暫定 | mayoi__spino 訳出。「ばらばらの印象」= separate impressions |
+| 想像（第一種の認識の高さ） | imagination | 暫定 | mayoi__spino 訳出。既出「想像／思い描く = imagination／picture」（fuan__spino）と同一訳の再出。「迷いは、想像の高さで起きる」= "Indecision happens at the height of imagination" |
+| 理（ことわり） | reason | 暫定 | mayoi__spino 訳出。既出「理（ことわり）= reason」（jikan__spino）と同一訳の再出。第二種の認識としての理を指す |
+| 筋道（ものとものを結ぶ） | a line of reasoning (that joins one thing to another)／the line of causes | 暫定 | mayoi__spino 訳出。認識側は line of reasoning、原因側は the line of causes と文脈で受ける |
+| 段（認識の） | a level | 暫定 | mayoi__spino 訳出。「いちばん下の段」= the lowest level、「一段上がる」= go up one level。階段一般の step と書き分け |
+| 分かれ道が一本に結ばれる | (the roads) are joined into one | 暫定 | mayoi__spino 訳出。本話の核比喩。爪先立ちの結びも保持: 「爪先立ちをやめて、足の裏を地につける」= stop standing on tiptoe and set the soles of my feet on the ground |
+| 窓の明かり／灯りをつけては消して（spino 冒頭） | the light in the window／turning the light on and off | 暫定 | mayoi__spino 訳出。物理的な明かりであり light で処理（既出「灯り／明かり（物理的な光）= light」と同一）。概念としての『灯』（確定済み the light の運用）には当たらない |
+| 証明（迷いを断ち切る） | proof | 暫定 | mayoi__hue 訳出。「動かぬ証し」も proof で受ける |
+| 目利き | true judges | 暫定 | mayoi__hue 訳出。『趣味の標準について』の Hume 標準語彙 true judges を採用。「目利きの見分け方」= how to tell a true judge |
+| 場数を踏んだ（目利きの条件） | who have gained experience | 暫定 | mayoi__hue 訳出。目利きの条件列挙（細やかに感じ取れる／何度も触れて目を鍛えた／山ほど見比べた／好き嫌いに引きずられない／分別がある）を原文どおりに保持 |
+| 分別（地に足のついた） | good sense | 暫定 | mayoi__hue 訳出。既出「良識 = good sense」（gouman__dekaris、bon sens）と同語。実文は "down-to-earth good sense" |
+| 合議／一致（目利きの） | consensus／agreement | 暫定 | mayoi__hue 訳出。「事実上の基準」= the standard in practice、「信頼できる落としどころ」= a trustworthy place to settle と一式 |
+| 明日も太陽が昇る（証明できない例） | the sun will rise again tomorrow | 暫定 | mayoi__hue 訳出。Hume の帰納の例として原文どおり保持 |
+| 隊形 | formation | 暫定 | mayoi__makiya 訳出。本話の核語。「隊形を組む」= form a formation |
+| 秩序（あらかじめ定めた） | order (settled in advance) | 暫定 | mayoi__makiya 訳出。本話の核語。「勝つのはあらかじめ定めた秩序のほう」= "What wins is the order settled in advance" |
+| 規律 | discipline | 暫定 | mayoi__makiya 訳出。「定めた手順を守り抜くこと」の名詞形。結び「規律ある歩兵」= disciplined infantry、「勢いだけの騎兵」= cavalry that has only momentum と一式 |
+| 決め方を決める | decide how to decide | 暫定 | mayoi__makiya 訳出。本話の核句。「選び方そのものを先に組んでおく」は form the way of choosing itself in advance で受ける |
+| 優柔不断（ヴィンチアの紹介） | indecision | 暫定 | mayoi__makiya 訳出。「優柔不断を、いちばん損だと斬る男」= the man who cuts indecision down as the greatest loss of all |
+| 事を正す／知を尽くす／意を誠にする／心を正す（『大学』の四段） | set affairs right／carry knowledge through to the end／make your intent sincere／set your heart right | 暫定 | mayoi__ou 訳出。格物・致知・誠意・正心に当たる原文の言い回しを、書名化・術語化せず平易に訳す（ou の先例と同方針） |
+| 四段の階段を一点に畳む | fold the four-step staircase into a single point | 暫定 | mayoi__ou 訳出。本話の核句。「四つに見えて、芯は一つ」= They look like four, but the core is one |
+| 段取りを増やすほど、迷いは深まる | The more you add plans, the deeper the wavering becomes. | 暫定 | mayoi__ou 訳出。本話の核句。段取り = plans／procedures と文脈で受ける |
+| 動いていないなら、まだ分かっていない | if you have not moved, you simply have not understood yet | 暫定 | mayoi__ou 訳出。知行の核（既出「知って動かねば、知らぬのと同じ = To know and not act is the same as not knowing.」と同系）。実文は "you simply have not understood yet" |
+| 空論 | empty theory | 暫定 | mayoi__ou 訳出。「畳むべき一点は、空論の中ではなく、最初の一手の中で見えてくる」の受け皿 |
