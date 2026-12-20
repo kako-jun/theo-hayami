@@ -1779,3 +1779,51 @@
 | 自前の武器 | arms of one's own | 暫定 | wakattete__makiya 訳出。ティータイム ai-job 節「自前の武器 = your own arms」の既出カノンと同系の再出。話内は arms / weapon を数え方で分ける（武器一般・比喩の核は arms、明日できる一手がなる「最初の武器」は first weapon） |
 | 段取り | arrangements | 暫定 | wakattete__makiya 訳出。本話の核語。「最初の一手の段取り」= arrangements for the first single move |
 | 一手 | a (single) move | 暫定 | wakattete__makiya 訳出。「最初の一手」= the first single move、「一手を握れ」= take hold of one move |
+
+### free/ 第36バッチ・分けること（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 分けること（主題語） | Pigeonholing（見出し） | 暫定 | free/ 第36バッチ・分けること 訳出（Issue #38）。title は "I keep pigeonholing people"（THEME_TITLES_EN・names.ts 正本）。hub wakeru-menu 独白 "the true nature of pigeonholing" と一致。台詞内も pigeonhole / pigeonholing で統一 |
+| 人を決めつけてしまう | pigeonhole (people) | 暫定 | wakeru 7話共通の核動詞。title 正本 "I keep pigeonholing people" の動詞形 |
+| 値札 | price tag | 暫定 | wakeru__kantia / wakeru__makiya 訳出。再出（shuuchaku__ou 節の確定カノン「値札 = price tag」と同形）。kantia ではヴィンチアの比喩の札だが、セオ自身が価格札として受ける文脈のため price tag。比喩の札 = a label、デカリス話の物理的な札 = a tag と原文の語で書き分け |
+| 規定的判断力 | determinant judgment | 暫定 | wakeru__kantia 訳出。再出（mayoi__kantia 節の既出カノンと同形、カント bestimmende Urteilskraft の標準訳）。本話の核語。対の反省的判断力は本話では名指しされず、向きの言い換え（個が先にあって普遍を探す向き）のみ |
+| 普遍／個 | the universal / the individual | 暫定 | wakeru__kantia 訳出。mayoi 節カノン「普遍／個別（カンティア）= the universal / the particular」の系。本話の原文は「個」のため the individual とし、包摂の対語として保持 |
+| 包摂（する） | subsume | 暫定 | wakeru__kantia 訳出。再出（mayoi__kantia の既出カノン「包摂 = subsume」と同形） |
+| 出来合いの規則 | a ready-made rule | 暫定 | wakeru__kantia 訳出。先に握っている規則の既製品性として |
+| 見本（一枚） | a (single sheet of a) specimen | 暫定 | wakeru__kantia 訳出。規則の下に並べた見本の比喩。棚へ放り込む対象・分類を埋める材料と一貫 |
+| 宛名（小包の） | an address label | 暫定 | wakeru__kantia 訳出。小包の仕分け比喩。act1-02 節の比喩の札 = a label と同系だが、本話は物理的な宛名ラベルのため address label |
+| 値下げする（人を） | mark (a person) down | 暫定 | wakeru__kantia 訳出。見本に値下げする＝価格比喩の継続として |
+| 同一性 | identity | 暫定 | wakeru__hegru 訳出。区別と切り離せない対語（ヘーゲル『大論理学』本質論の文脈） |
+| 区別 | distinction | 暫定 | wakeru__hegru 訳出。本話の核語。線を引く行為と対で保持 |
+| 下じき | an underlay | 暫定 | wakeru__hegru 訳出。ヴィンチアの補助線の比喩。線を乗せている何かとして |
+| 補助線 | an auxiliary line | 暫定 | wakeru__hegru 訳出。ヴィンチアの幾何の比喩 |
+| 地続き | continuous with each other | 暫定 | wakeru__hegru 訳出。再出（おはこ spino 節「地続き = continuous (with)」の既出カノンと同系。本話は線の両側の相互関係として continuous with each other。独立レビューで ground の含みを再導入しない形に統一） |
+| 折り目 | a crease | 暫定 | wakeru__hegru 訳出。一枚の紙の比喩の核。折る = fold、開く = open と一貫 |
+| 考えるもの | a thinking thing | 暫定 | wakeru__dekaris 訳出。再出（henka__dekaris 節の既出カノン「考えるもの = a thinking thing」、res cogitans の標準訳と同形） |
+| 延長 | extension | 暫定 | wakeru__dekaris 訳出。再出（namake__dekaris 節・shihai__dekaris 節の既出カノンと同形、デカルト用語の標準訳） |
+| ラベル／札（名前の比喩） | a label | 暫定 | wakeru__dekaris / wakeru__spino / wakeru__hue / wakeru__ou 訳出。再出（act1-02 節「札（名前の比喩）= a label」の既出カノンと同形）。値札 = price tag、デカリス話の物理的な札 = a tag と書き分け |
+| 札（デカリスの物理的な札） | a tag | 暫定 | wakeru__dekaris 訳出。貼る対象の物理的な札。kantia 話の値札 = price tag、比喩のラベル = a label と三者書き分け |
+| 本体（人の） | substance | 暫定 | wakeru__dekaris 訳出。人を人たらしめる本体として。§1 の「本体 = the original」（写し身との対）は別用法で、本話は形／中身の対における実体側のため substance |
+| 本質 | essence | 暫定 | wakeru__dekaris 訳出。「考えるもの」が本質であるという規定文として |
+| 当て推量 | guesswork | 暫定 | wakeru__dekaris 訳出。推して当てた推量。事実の棚に並べる対象として |
+| お前（デカリス→セオ） | 直接的で荒い you の用法 | 暫定 | wakeru__dekaris 訳出。再出（§3 デカリス専有ルールの既出カノン）。命令形・短い詰問のレジスタで表現し、方言は使わない |
+| 種類の箱 | a box | 暫定 | wakeru__spino 訳出。本話の核比喩。「箱に入れる／出してあげられない」も box で通した |
+| 境い目 | a boundary | 暫定 | wakeru__spino 訳出。本話の核語。虹の色の境い目と人の種類の境い目で同語。再出（act3-01 節「境界 = a boundary」） |
+| 様態 | a mode | 暫定 | wakeru__spino 訳出。『エチカ』I def5 の標準術語（mode）。henka 節「様態 = modes」の既出カノンの単数形での再出 |
+| 単純な知覚 | simple perceptions | 暫定 | wakeru__hue 訳出。『人間本性論』I.i.1 の標準区分（simple / complex perceptions） |
+| 複合 | complex / a composite（名詞用法） | 暫定 | wakeru__hue 訳出。同上。単純な知覚と対。名詞用法（「数えきれない知覚の複合」）は a composite |
+| 複合体 | a composite | 暫定 | wakeru__hue 訳出。「数えきれない単純なかけらの複合体」を a composite of simple fragments とした |
+| かけら | fragments | 暫定 | wakeru__hue 訳出。本話の核語。知覚の最小単位として fragment で統一 |
+| 想像力 | imagination | 暫定 | wakeru__hue 訳出。再出（既出カノン imagination）。黄金の山の合成の働き |
+| 黄金の山 | a golden mountain | 暫定 | wakeru__hue 訳出。『人間本性論』I.i.1 の標準例（a golden mountain） |
+| 像（束ねた像） | an image | 暫定 | wakeru__hue 訳出。かけらを束ねた像。再出（gensou 節「像 = image」） |
+| 党派（徒党） | a faction | 暫定 | wakeru__makiya 訳出。本話の核語。「党派の始まり」= the beginning of a faction |
+| グエルフィ／ギベリーニ | Guelphs / Ghibellines | 暫定 | wakeru__makiya 訳出。『フィレンツェ史』の標準英字表記 |
+| 教皇派／皇帝派 | the papal party / the imperial party | 暫定 | wakeru__makiya 訳出。グエルフィ／ギベリーニの言い換え部 |
+| 味方／敵 | ally / enemy | 暫定 | wakeru__makiya 訳出。二分の核語。一般語 |
+| 型紙 | a paper pattern | 暫定 | wakeru__ou 訳出。本話の核比喩。布を裁つ型紙として paper pattern で通し、「型に嵌める」= fit into a pattern |
+| 出来合いの型紙 | a ready-made paper pattern | 暫定 | wakeru__ou 訳出。「出来合い」= ready-made と複合 |
+| よし・あしを判ずる心（是非の心） | the heart of right and wrong | 暫定 | wakeru__ou 訳出。『孟子』是非の心の標準的な言い回しに寄せた。話内で2回同形で反復 |
+| はみ出す | stick out | 暫定 | wakeru__ou 訳出。型紙に収まらない部分の動詞 |
+| 棚に貼った札 | labels stuck on shelves | 暫定 | wakeru__ou 訳出。棚 = shelves、札は比喩の a label 系（act1-03 節「棚の札 = shelf tags」は物理札で、本話は比喩側） |
