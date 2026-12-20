@@ -961,3 +961,38 @@
 | 地平 | horizon | 暫定 | imi__ou 訳出。意味を探す遠方の比喩。地面 = the ground under your feet と対で統一。既出（fuan 節の複合行「蜃気楼／水たまり／地平／日盛り」）と同一訳の単独再出記録 |
 | 本質 | essence | 暫定 | imi__spino 訳出。「在ること、それ自体が、もうきみの本質」= "is already your essence」。スピノザ文脈の術語寄りの語として記録 |
 | 啓示 | revelation | 暫定 | imi__aristo 訳出。「外から降る啓示ではない」= "not a revelation that falls from outside" |
+
+### free/ 第13バッチ・依存（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 依存（主題語） | Dependence（見出し） | 暫定 | free 訳出（Issue #38）。title は "I want to quit but can't"（THEME_TITLES_EN） |
+| 性向 | disposition | 暫定 | izon__aristo 訳出。既出「性向 \| disposition」と同一訳の再出記録。轍の比喩と対をなす核語（ヘクシスの標準訳） |
+| 轍 | rut | 暫定 | izon__aristo 訳出。新しい轍 = a new rut |
+| （薄い）筋 | a thin groove | 暫定 | izon__aristo 訳出。轍と書き分け groove で統一 |
+| 正しい行為を重ねて正しい人になる | We become just by doing just acts | 暫定 | izon__aristo 訳出。『ニコマコス倫理学』II.1 の標準英訳として引用 |
+| 意志の弱さ | weakness of will | 暫定 | izon__aristo 訳出。本バッチ全話に通じる対比語 |
+| 型／鋳型 | mold | 暫定 | izon__kantia 訳出。流し込む比喩一式の核 |
+| 法則 | law | 暫定 | izon__kantia 訳出。習慣との対比軸 |
+| 習慣は必然を装う | Habit masquerades as necessity | 暫定 | izon__kantia 訳出。本話の核句 |
+| 罅 | a crack | 暫定 | izon__kantia 訳出。型に罅を入れる = put a crack in the mold |
+| 繰り返し／必然 | repetition / necessity | 暫定 | izon__kantia 訳出。切り分けの対 |
+| 偽物の無限 | spurious infinity | 暫定 | izon__hegru 訳出。ヘーゲル標準訳 |
+| 本物の無限 | true infinity | 暫定 | izon__hegru 訳出。偽物の無限との対 |
+| 還る | return | 暫定 | izon__hegru 訳出。線がぐるりと向きを変えて還ってくる |
+| 松果腺 | the pineal gland | 暫定 | izon__dekaris 訳出。デカルト標準訳 |
+| 精気 | animal spirits | 暫定 | izon__dekaris 訳出。既出「精気 \| animal spirits」と同一訳の再出記録。デカルト標準訳 |
+| 傾ける（一点を） | tilt | 暫定 | izon__dekaris 訳出。一点を傾ける = tilt the single point |
+| 堰き止める | dam up | 暫定 | izon__dekaris 訳出。流れを堰き止める側の語 |
+| 本性（スピノ） | nature | 暫定 | izon__spino 訳出。既出「本性 | nature」と同一訳の再出記録 |
+| 石（近い感情）／山（遠くの理解） | the stone (a feeling close at hand) / the mountain (distant understanding) | 暫定 | izon__spino 訳出。本話の核比喩。遠近のしくみ = how nearness and distance work |
+| 直接情念 | direct passion | 暫定 | izon__hue 訳出。『人間本性論』第2巻の標準術語 |
+| フライング | a false start / false-starter | 暫定 | izon__hue 訳出。競走比喩で統一（実文 "a habitual false-starter" / "it false-started again"） |
+| 走路／コース | course | 暫定 | izon__hue 訳出。「速さじゃなくてコース」の結論語 |
+| 凪 | a calm | 暫定 | izon__makiya 訳出。本話の核比喩 |
+| 鞭（痛みの） | a whip | 暫定 | izon__makiya 訳出。「痛みは人を動かし続ける鞭」 |
+| 楽になった国ほど腐る | The easier a country has it, the more it rots | 暫定 | izon__makiya 訳出。本話の結論の核句 |
+| 火種 | spark | 暫定 | izon__ou 訳出。gouman__ou の確定チェーンと同語の再出記録 |
+| 一念発動する処、便ち是れ行なり | The moment a single thought stirs into motion, that is already action | 暫定 | izon__ou 訳出。『伝習録』の引用句として型を保持 |
+| 観念（オウ） | a mere notion | 暫定 | izon__ou 訳出。ai__ou の既出 a mere notion（同句「観念で終わらせるな」）の再出記録。一般語であり、プラトン的イデアの要判断とは別物 |
+| 灯る（火種が） | light / catch | 暫定 | izon__ou 訳出。マッチの火の物理的用法であり、概念『灯』の "the light" は使わない |
