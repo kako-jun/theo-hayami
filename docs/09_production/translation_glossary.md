@@ -1057,3 +1057,30 @@
 | 最後の現場 | the very end of the act | 暫定 | jiyuu__ou 訳出。書道比喩（一画を引ききる）との接続を優先 |
 | 是非 | right and wrong | 暫定 | jiyuu__ou 訳出。よし・あしを判ずる心の対象 |
 | 一画／字／墨の点 | a stroke / a character / a dot of ink | 暫定 | jiyuu__ou 訳出。選ぶことの書道比喩の構成要素 |
+
+### free/ 第16バッチ・期待（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 期待（主題語） | Expectation（見出し） | 暫定 | free 訳出（Issue #38）。title は "I can't help getting my hopes up"（THEME_TITLES_EN）。hub kitai-menu 独白 "how they see expectation" と一致 |
+| 真実味 | verisimilitude | 暫定 | kitai__aristo 訳出。『詩学』の「ありそうだ」と感じさせる力の核語。本話の反復も同形 |
+| 構成的な使用 | constitutive use | 暫定 | kitai__kantia 訳出。カント標準語。統制的な使用と対で使う |
+| 統制的な使用 | regulative use | 暫定 | kitai__kantia 訳出。カント標準語。理念（an idea、既出）の使い方の区別 |
+| 仮象 | illusion | 暫定 | kitai__kantia 訳出。カント Schein の標準訳。初出は引用符付き "illusion" |
+| 北極星 | the North Star | 暫定 | kitai__kantia 訳出。進路の比喩の核。到着点ではなく導きとして扱う |
+| 導きの星 | a guiding star | 暫定 | kitai__kantia 訳出。北極星の言い換え側。約束された到着点 = a promised point of arrival と対 |
+| 予告編 | a trailer | 暫定 | kitai__hegru 訳出。映画の比喩。本編 = the main feature と対で使う |
+| 本編 | the main feature | 暫定 | kitai__hegru 訳出。予告編と対。生きた現実側 |
+| 頭に浮かぶ像は、真理を、イメージの形で先取りしているだけだ | "The image that rises in the mind merely anticipates the truth, in the form of an image" | 暫定 | kitai__hegru 訳出。ヘグルの「像」は Vorstellung（イメージの形での先取り）として処理し、イデアとは扱わない |
+| 欲望（デカリス） | desire | 暫定 | kitai__dekaris 訳出。デカルトの désir。スピノザの欲望 = desire (cupiditas)（既出）とは原文の語で書き分け。六つの大本の情念 = the six root passions（既出）の一つ |
+| 希望（スピノの定義） | hope | 暫定 | kitai__spino 訳出。『エチカ』III の定義（確かでないものへの喜び）が核。恐れと対で統一 |
+| 恐れ（スピノの定義） | fear | 暫定 | kitai__spino 訳出。希望と「同じ振り子の両端」の対 |
+| 振り子 | pendulum | 暫定 | kitai__spino 訳出。本話の核比喩。「同じ振り子の両端」= the two ends of the same pendulum |
+| 霧の橋 | a bridge over a river on a foggy morning | 暫定 | kitai__hue 訳出。本話の核比喩。過去 = こっち岸（this bank）／未来 = 霧の向こう岸（the bank beyond the fog）とセット |
+| 習慣は人生の案内人 | "Habit is the guide of life" | 暫定 | kitai__hue 訳出。原文は「古い人が言っててさ」の伝聞形のため、Hume 原文（Enquiry V）の引用として格上げせず作中の言い回しのまま。習慣 = habit（ohako-hue 先例） |
+| 過去（という）鏡 | the mirror of the past | 暫定 | kitai__makiya 訳出。本話の核比喩として統一。「過去は未来を読む鏡になる」も同系 |
+| 絵空事 | a fantasy picture | 暫定 | kitai__makiya 訳出。「見たいものを未来に描く絵空事」。ou 話の「絵」とは原文の語が異なるため別形 |
+| 実績 | track record | 暫定 | kitai__makiya 訳出。「願望でなく実績で計れ」の効用の語として統一 |
+| 絵に描いた餅 | a rice cake drawn in a picture | 暫定 | kitai__ou 訳出。比喩のまま保持。「紙の餅」= paper rice cake と対。餅 = rice cake |
+| 真の知 | true knowledge | 暫定 | kitai__ou 訳出。「聞いた話・描いた未来はまだ真の知ではない」。良知 = innate knowledge（既出）とは原文の語で書き分け |
+| 本物の知 | real knowledge | 暫定 | kitai__ou 訳出。真の知 = true knowledge と原文の語（真／本物）で書き分け |
