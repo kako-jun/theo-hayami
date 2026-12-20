@@ -1334,3 +1334,28 @@
 | 胸のつかえが取れた | the lump in my chest has cleared | 暫定 | moke__ou 訳出。結尾。原文が定型「すっきりした」と別表現のため、定型文は使わず体の感覚の表現で対応 |
 | 天秤 | a balance | 暫定 | moke__ou 訳出。fushin 節の既出カノンの再出。「頭の中の天秤」 |
 | すっきりした（せおの定型） | Somehow, I feel clear now. | 確定 | moke__aristo／moke__hue 訳出。§4 の確定定型を使用（hue は単独形で完全一致、aristo は ja の文構造に沿い文中埋め込み形＝小文字開始）。kantia 話のヴィンチアの「すっきり、というより」は定型ではなく通常訳 |
+
+### free/ 第23バッチ・矛盾（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 矛盾（主題語） | Contradiction（見出し） | 暫定 | free 訳出（Issue #38）。title は "I can't choose between the two"（THEME_TITLES_EN・names.ts 正本）。台詞内は contradiction（ohako 節の既出カノンと一致）。本テーマは hegru 話が無く7話 |
+| 同じ点（において） | at the same point / the same point | 暫定 | mujun__aristo 訳出。話を通し point で一貫（標準英訳の respect に寄せず、原文の「点」の語に合わせる） |
+| 矛盾の原理の引用（『形而上学』Γ） | "It is impossible for the same thing, at the same point, at the same time, to belong and not belong to something." | 暫定 | mujun__aristo 訳出。同上、point で受ける |
+| 自分を偽る | be false to myself | 暫定 | mujun__aristo 訳出。pretend to be someone else は別人への仮装を含意しすぎるため不採用 |
+| 二律背反（アンチノミー） | antinomy | 暫定 | mujun__kantia 訳出。核語 |
+| 足場（問いの） | footing | 暫定 | mujun__kantia 訳出。土俵 = ring と書き分け、話を通し一貫 |
+| 土俵 | ring | 暫定 | mujun__kantia 訳出。「同じ土俵」= the same ring。結尾の「土俵を畳む／リングの床板を剥がす」と一貫させる |
+| 同意（デカルト術語） | assent | 暫定 | mujun__dekaris 訳出。一般動詞の consent（ikari 節既出）とは術語として書き分け |
+| 意志のフライング | a false start by the will | 暫定 | mujun__dekaris 訳出。デカリスの造語。フライング = a false start（izon 節）の系。jumping the gun は口語に寄るため不採用 |
+| はっきり見える | see clearly | 暫定 | mujun__dekaris 訳出。話を通し一貫 |
+| 二つの必然 | two necessities | 暫定 | mujun__spino 訳出。必然 = necessity（既出カノン） |
+| 引き（押す力） | pull / force | 暫定 | mujun__spino 訳出。文脈で使い分け |
+| 理（ことわり） | reason | 暫定 | mujun__spino 訳出。「ひとすじの理に変わる」は a single line of reason とし、問いの引用句で意味を開く |
+| 静かな願い／荒ぶる願い | a calm desire / a violent desire | 暫定 | mujun__hue 訳出。Hume の calm / violent passions の対に倣いつつ、原文が一貫して「願い」のため desire で統一。静かな本気／荒ぶる本気 = a calm earnestness / a violent earnestness |
+| 板挟み | being caught in between | 暫定 | mujun__makiya／mujun__ou 訳出 |
+| 矛盾は道具箱だ | a contradiction is a toolbox | 暫定 | mujun__makiya 訳出。核句 |
+| 害の少ない方 | the side of lesser harm | 暫定 | mujun__makiya 訳出。『君主論』21章テロップ対応箇所 |
+| 組み手（の相手） | sparring (partner) | 暫定 | mujun__ou 訳出。型 = forms、半歩 = half a step と一式 |
+| 稽古の場 | a place of training | 暫定 | mujun__ou 訳出。「矛盾こそが稽古の場」 |
+| 揉まれる | be worked over | 暫定 | mujun__ou 訳出。話を通し統一 |
