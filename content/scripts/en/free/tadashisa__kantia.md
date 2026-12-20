@@ -46,7 +46,7 @@ Then… the cases I was desperately gathering were not rightness itself, but…
 Traces where rightness appeared. However many traces you line up, you will not reach the thing itself that left the traces. What you should look for is outside the cases. --No, precisely, it is not outside. It is before experience, where you have not yet taken a single step to measure. I place the moral law there too. It is not right because someone said so. Nor is it right because we gathered experience and took a majority vote. It is not your inner mood; I ask whether you yourself can set it up as a maxim that holds for anyone.
 
 **Theo** (theo/notice, 左):
-…I see. I had been going to look for rightness only outside, desperately counting what I saw. But it was natural that what I counted wobbled. The ground of rightness is not a collection of things that happened outside. Like a theorem of geometry, before I go to measure, it is already settled inside me. --So perhaps it is not that "I don't know," but only that I was looking only outside, and not looking at what lies before.
+…I see. I had been going to look for rightness only outside, desperately counting what I saw. But it was natural that what I counted wobbled. The ground of rightness is not a collection of things that happened outside. Like a theorem of geometry, before I go to measure, it is already settled inside me. --So perhaps it is not that "I don't know," but only that I was looking only outside, and not looking at what was there before experience.
 
 [選択]
 - Ask another resident the same question → tadashisa-menu

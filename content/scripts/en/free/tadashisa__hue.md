@@ -24,7 +24,7 @@ Truth or falsehood…? What do you mean?
 
 [テロップ: "An Enquiry concerning Human Understanding", Sections IV and XII, 種別=しおり]
 **Hue** (hue/explain, 右):
-Yeah. What logic -- reason, can measure is, in the end, only two kinds. One is relations of ideas, like "two plus two is four." The other is matters of fact, like "it is raining outside." With both, truth or falsehood is clear, right? But an act itself, like "helping a person," is -- neither true, nor false. An act either happens or does not happen, and whether it is right or not is not written inside that "being."
+Yeah. Logic, or reason -- what it can measure is, in the end, only two kinds. One is relations of ideas, like "two plus two is four." The other is matters of fact, like "it is raining outside." With both, truth or falsehood is clear, right? But an act itself, like "helping a person," is -- neither true, nor false. An act either happens or does not happen, and whether it is right or not is not written inside that "being."
 
 **Theo** (theo/notice, 左):
 …True. The fact "I helped a person," I can say whether it happened or not. But whether it is "therefore right"… however much I search inside the fact, it does not seem to come out.
@@ -45,7 +45,7 @@ A feeling in my chest… But that is my mood, isn't it? If I measure by mood, it
 
 [テロップ: "A Treatise of Human Nature", Book III, Part iii, Section 1, 種別=しおり]
 **Hue** (hue/explain, 右):
-See, there you jump to "anything goes." Everyone fears that part. But it's strange, you know -- even though we measure by feeling, when you try it, people mostly settle in similar places. You too, step back a little from the gain and loss right in front of you, and try looking from a place where, whoever looked, it would be the same. Setting aside favoritism toward your own people and the mood of the day, strangely, everyone's chests lean the same way. So it does not end with "my mood." Rightness begins from feeling, but it does not become "anything goes."
+See, there you jump to "anything goes." Everyone fears that part. But it's strange, you know -- even though we measure by feeling, when you try it, people mostly settle in similar places. You too, step back a little from the gain and loss right in front of you, and try looking from a standpoint anyone would share. Setting aside favoritism toward your own people and the mood of the day, strangely, everyone's chests lean the same way. So it does not end with "my mood." Rightness begins from feeling, but it does not become "anything goes."
 
 **Theo** (theo/notice, 左):
 …I see. Because I can't prove it by logic, I was about to think there is no such thing as rightness. But it wasn't that it doesn't exist -- just that the tool for measuring it was not logic. I should have put down the ruler and brought out the scale.

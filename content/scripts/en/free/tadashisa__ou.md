@@ -30,14 +30,14 @@ Ou, you walked that path too.
 
 [テロップ: "Instructions for Practical Living", 種別=しおり]
 **Ou** (ou/think, 右):
-I did. If I investigated things outside, one, and another, someday I would arrive at rightness itself -- believing so. Earnestly, step by step. But however much I investigated the outside, "rightness" itself never appeared from inside things, in the end. At some point, it finally settled in me. That I had sought principle only outside myself -- that itself had been the mistake from the start.
+I did. If I investigated things outside, one, and another, someday I would arrive at rightness itself -- believing so. Earnestly, step by step. But however much I investigated the outside, "rightness" itself never appeared from inside things, in the end. At some point, it finally settled in me. That I had sought the principle only outside myself -- that itself had been the mistake from the start.
 
 **Theo** (theo/think, 左):
 A mistake…? Then where is rightness?
 
 [テロップ: "Instructions for Practical Living", 種別=しおり]
 **Ou** (ou/firm, 右):
-Here the path divides into two. One is the path that goes outward and outward, investigating all things, to gather principle. The other is the path that shines on your own heart, working now. --Listen, Theo. Do not outsource rightness to books or to the world. But do not call a mood that floated up in your heart rightness, just as it is. When you have cleared away the clouding of selfish desire, principle appears in your heart, working now.
+Here the path divides into two. One is the path that goes outward and outward, investigating all things, to gather the principle. The other is the path of turning the light on your own heart as it works now. --Listen, Theo. Do not outsource rightness to books or to the world. But do not call a mood that floated up in your heart rightness, just as it is. When you have cleared away the clouding of selfish desire, principle appears in your heart as it works now.
 
 **Theo** (theo/notice, 左):
 Outsource… I had always thought rightness was something a fine person held, and that I would borrow it. My own heart, I had not counted it in from the start, thinking it unreliable.

@@ -36,13 +36,13 @@ Then… who connects between them?
 
 [テロップ: "Nicomachean Ethics", Book VI, 種別=しおり]
 **Aristo** (aristo/firm, 右):
-The pilot. Holding the chart in one hand, reading the sea before his eyes anew each time, and turning the rudder. --Listen, Theo. Rightness is not on a table of rules. Reading a general principle over into the here and now, into this place --that steering is practical wisdom.
+The pilot. Holding the chart in one hand, reading the sea before them anew each time, and turning the rudder. --Listen, Theo. Rightness is not on a table of rules. Reading a general principle over into the here and now, into this place --that steering is practical wisdom.
 
 **Theo** (theo/notice, 左):
 Practical wisdom… Is that the true nature of the "rightness" I was looking for?
 
 **Aristo** (aristo/explain, 右):
-Close. Practical wisdom is the practical wisdom of deliberating well about "what should be done" in a particular situation. It applies a general principle to the concrete thing before your eyes and sets it to work. And moreover, it is not a matter of the head alone. It is also a steering that sets to work, just right, the goodness of character inside you --kindness and courage and such. Kindness too, if you mistake where to direct it and to what degree, becomes mere meddling, you see.
+Close. Practical wisdom means deliberating well about "what should be done" in a particular situation; it is wisdom put into practice. It applies a general principle to the concrete thing before your eyes and sets it to work. And moreover, it is not a matter of the head alone. It is also a steering that sets to work, just right, the goodness of character inside you --kindness and courage and such. Kindness too, if you mistake where to direct it and to what degree, becomes mere meddling, you see.
 
 **Theo** (theo/sad, 左):
 But… I cannot read that sea. I have never learned how to turn the rudder. Because I am not a wise person…
