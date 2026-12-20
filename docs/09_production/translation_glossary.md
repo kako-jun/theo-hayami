@@ -1658,3 +1658,45 @@
 | 事（目の前の一つの事） | an affair | 暫定 | soushitsu__ou 訳出。「一つの事へ戻る」= return to one affair。ティータイム PR-2 節「事上磨錬 = polishing yourself on actual affairs」の affairs と同系 |
 | 心を養う | to nourish the heart | 暫定 | soushitsu__ou 訳出。静坐の目的として |
 | 部活 | the club | 暫定 | soushitsu__ou 訳出。セオの文脈（大怪我で続けられなくなった活動）。学校の club activity の含みを保ちつつ短形にした |
+
+### free/ 第32バッチ・正しさ（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 正しさ（主題語） | Rightness（見出し） | 暫定 | free/ 第32バッチ・正しさ 訳出（Issue #38）。title は "I don't know what is right"（THEME_TITLES_EN・names.ts 正本）。台詞内は rightness で統一（おはこ節の既出カノンの再出） |
+| 思慮 | practical wisdom | 暫定 | tadashisa__aristo 訳出。再出（ティータイム confession 節の既出カノン）。『ニコマコス倫理学』VI の phronesis の標準訳。本話の核語 |
+| 一般の原則／個別の状況 | a general principle / the particular situation | 暫定 | tadashisa__aristo 訳出。本話の二分法の核 |
+| 海図／水先案内人 | a nautical chart / the pilot | 暫定 | tadashisa__aristo 訳出。核比喩一式（舵を切る = turn the rudder） |
+| 賢慮ある人 | a person of practical wisdom | 暫定 | tadashisa__aristo 訳出。思慮の基準の担い手 |
+| 性格の良さ | goodness of character | 暫定 | tadashisa__aristo 訳出 |
+| ア・プリオリ／ア・ポステリオリ | a priori / a posteriori | 暫定 | tadashisa__kantia 訳出。カント標準語 |
+| 普遍に妥当する | valid universally | 暫定 | tadashisa__kantia 訳出 |
+| 道徳の法則 | the moral law | 暫定 | tadashisa__kantia 訳出。moke__kantia の既出形と同形の再出 |
+| 格率 | maxim | 暫定 | tadashisa__kantia 訳出。再出（fukushuu 節等の既出カノン、カント標準訳） |
+| 現実的（ヘグル） | actual | 暫定 | tadashisa__hegru 訳出。Wirklichkeit の標準訳。「ただ在る = merely existing」と対 |
+| 理性的 | rational | 暫定 | tadashisa__hegru 訳出。核句「理性的なものは現実的であり、現実的なものは理性的である」= "What is rational is actual, and what is actual is rational" |
+| 体制の犬／抜け殻 | a dog of the establishment / a hollow shell | 暫定 | tadashisa__hegru 訳出 |
+| 本質 | essence | 暫定 | tadashisa__hegru / dekaris 訳出。再出（imi 節の既出カノン） |
+| 完全性／最も完全な存在者 | perfection / the most perfect being | 暫定 | tadashisa__dekaris 訳出。存在論的論証の文脈 |
+| 本性 | nature | 暫定 | tadashisa__dekaris 訳出。再出（aseri 節の既出カノン） |
+| 必然 | necessity | 暫定 | tadashisa__dekaris 訳出。再出（jiyuu 節の既出カノン）。本話の核語 |
+| 惰性 | inertia | 暫定 | tadashisa__dekaris 訳出。結論部の列挙（気分・多数・惰性）。namake 節の 慣性 = inertia と同訳 |
+| 理（ことわり） | reason | 暫定 | tadashisa__spino 訳出。再出（jikan__spino／mayoi__spino の既出カノン）。本話の核語 |
+| 共通概念 | common notions | 暫定 | tadashisa__spino 訳出。本話の核語。『エチカ』II の標準訳語 |
+| 地盤 | bedrock | 暫定 | tadashisa__spino 訳出。核比喩。「床（floor）をめくると下に一枚の地盤」という層構造のため、礎の節の base / ground の文脈別運用でなく floor と混線しない bedrock を採り話内統一 |
+| 床 | floor | 暫定 | tadashisa__spino 訳出。地盤（bedrock）と書き分け |
+| 広がり | extension | 暫定 | tadashisa__spino 訳出。『エチカ』の延長（extensio）の標準訳 |
+| 理性 | reason | 暫定 | tadashisa__spino 訳出。結論語（「それを、私は理性と呼んでいる」= that, I call reason） |
+| 是認／否認 | approval / disapproval | 暫定 | tadashisa__hue 訳出。是認は mie__hue の既出カノンの再出、否認は対として新規。胸に湧く快・不快の対 |
+| 秤 | the scale | 暫定 | tadashisa__hue 訳出。再出（fukushuu 節の既出カノン）。定規 = a ruler と対の核比喩 |
+| 観念の関係／事実 | relations of ideas / matters of fact | 暫定 | tadashisa__hue 訳出。ヒュームのフォークの標準対語 |
+| 身内びいき | favoritism toward your own people | 暫定 | tadashisa__hue 訳出。一般的立場の条件として |
+| 貴族／平民 | the nobles / the plebeians | 暫定 | tadashisa__makiya 訳出。『ディスコルシ』I.4 のローマの二勢力 |
+| 軋み | grating | 暫定 | tadashisa__makiya 訳出。核比喩。噛み合う対立が法・制度を削り出す比喩を話内統一 |
+| 角を突き合わせる | lock horns | 暫定 | tadashisa__makiya 訳出。貴族と平民の対立の描写 |
+| 放縦 | license | 暫定 | tadashisa__makiya 訳出。出口のない不和の帰結（自由 = freedom と対比） |
+| 理（陽明学の理） | principle | 暫定 | tadashisa__ou 訳出。万物に宿り心に現れる理（li）。spino 話の理（ことわり）= reason とは原文の語の系譜が異なるため書き分け |
+| 私欲 | selfish desire | 暫定 | tadashisa__ou 訳出。再出（ai 節等の既出カノン）。「私欲の曇り」と対で再出 |
+| 曇り | clouding | 暫定 | tadashisa__ou 訳出。再出（netami 節の霧／曇り系） |
+| 外注する | outsource | 暫定 | tadashisa__ou 訳出。「正しさを、書物や世間に外注するな」 |
+| 針（心の針） | needle | 暫定 | tadashisa__ou 訳出。結びの比喩（「はじめて自分の針を見た」） |
