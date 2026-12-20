@@ -1839,7 +1839,7 @@
 | 浄化（悲劇の） | purification | 暫定 | yurushi__aristo 訳出。原文がカタルシスと名指しせず平易に「浄化だ」と言う構造のため、catharsis と術語化せず平易形。悲劇の働き = the working of tragedy |
 | 標本 | a specimen | 暫定 | yurushi__aristo 訳出。「痛い標本」= a painful specimen。観察家の比喩 |
 | 航跡 | a wake | 暫定 | yurushi__kantia 訳出。船底との比喩対 |
-| 船底 | the hull | 暫定 | yurushi__kantia 訳出。水面下で見えない動機側の比喩核。"the bottom of the boat" の直訳でなく航海比喩の標準語 |
+| 船底 | the hull | 暫定 | yurushi__kantia 訳出。水面下で見えない動機側の比喩核として航海比喩の標準語。原文が「船の底」に語を変える Theo の受けは "the bottom of the boat" と書き分け、原文の語の変化を保持 |
 | 領分（理性の） | domain | 暫定 | yurushi__kantia 訳出。「理性が領分を踏み越える」= reason overstepping its domain |
 | 判決を保留にする | keep the verdict on hold | 暫定 | yurushi__kantia 訳出。本話の結論語。許す／許さないの二分への対 |
 | 余白 | margin | 暫定 | yurushi__kantia 訳出。結びのヴィンチア「その余白」= that margin |
@@ -1848,7 +1848,7 @@
 | 職場の先輩 | a senior at work | 暫定 | yurushi__hegru 訳出 |
 | 意志 | the will | 暫定 | yurushi__dekaris 訳出。『省察』第四省察の標準訳。知 = knowledge と対 |
 | 明晰判明 | clear and distinct | 暫定 | yurushi__dekaris 訳出。同上。「まだ明晰判明じゃない」= not yet clear and distinct |
-| 掴み損なう | grab wrong | 暫定 | yurushi__dekaris 訳出。「暗がりで掴み損なった」= grabbed wrong in the darkness。光の輪の比喩の核動詞 |
+| 掴み損なう | grab wrong | 暫定 | yurushi__dekaris 訳出。実文形は grabbing wrong in the darkness / may have grabbed wrong outside the light / The grab goes wrong（名詞形は a wrong grab）。光の輪の比喩の核動詞 |
 | 憎しみ（スピノの定義） | hatred — sadness with a cause from outside attached to it | 暫定 | yurushi__spino 訳出。『エチカ』III の憎しみ定義（悲しみに外的原因の観念が伴ったもの）の原文平易な言い換えを保持。「あの人のせいだ」という思いを連れた悲しみ = "Sadness accompanied by the thought, 'It is that person's fault.'" |
 | 生きる力 | power to live | 暫定 | yurushi__spino 訳出。活動力 = power to act（fuan__spino 節の既出カノン）とは原文の語が異なるため書き分け。単独の「力」は power |
 | 荷（憎しみの比喩） | a (heavy) load | 暫定 | yurushi__spino 訳出。本話の核比喩。下ろす = set (it) down、地面に置く = place that weight on the ground |
