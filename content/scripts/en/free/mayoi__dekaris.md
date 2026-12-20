@@ -26,7 +26,7 @@ Divide…? I had never even thought of it. It just feels as if one big problem i
 There it is. You are carrying it as one whole lump. As a lump it is too big, and will not even go into your mouth. You cannot see where to bite from, either. Of course. It is not that you cannot decide because your head is dull. The problem is simply too big.
 
 **Theo** (theo/notice, 左):
-Too big… Then, what should I do.
+Too big… Then, what should I do?
 
 [テロップ: "Discourse on the Method", Part II, 種別=しおり]
 **Dekaris** (dekaris/firm, 右):

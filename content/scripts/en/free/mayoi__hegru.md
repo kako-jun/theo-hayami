@@ -16,7 +16,7 @@ title: "I dither and can't decide"
 …You know. I am always like this. Whether to go with that, or with this. I line the two up, glare at them, and can never decide. One of them should be right, and the other wrong --and in front of that boundary, my feet stop.
 
 **Hegru** (hegru/firm, 右):
---That "boundary"! You have put your eye on a good place. …Ah, excuse me. My mouth ran ahead of me, as it does. You are now splitting the world cleanly in two with "that or this," and stiffening right in front of the crack. But listen --that crack is exactly the most interesting place.
+--That "boundary"! You have put your eye on a good place. …Ah, excuse me. My mouth ran ahead of me. You are now splitting the world cleanly in two with "that or this," and stiffening right in front of the crack. But listen --that crack is exactly the most interesting place.
 
 **Theo** (theo/akarame, 左):
 Interesting…? I am just troubled because I cannot choose. Because they look divided into two, I have to choose one of them…
@@ -31,7 +31,7 @@ Originally, one…? But that and this are complete opposites. Lined up, they cla
 They clash. Good! I do not dislike that opposition --rather, I welcome it. Listen. Trace those things that look split in two back to just before the split. Were there two from the start? The source is one, surely. A concept, you see, is always a single living whole in which the universal, the particular, and the individual --those three have melted together. Your "that or this" is the same. The two limbs are only one thing that was originally one, opening itself into two and showing itself. That is what is now glaring at each other before your eyes.
 
 **Vincia** (vincia/observe, 右):
---Hmm. Sorry to interrupt, Hegru. Listening to you for a while now, your spirit alone is fine. "Originally one," "only divided." But what troubles Theo is what comes after that, surely? Whether the source was one or whatever, before Theo's eyes there are, in fact, two. If you ask me, left just divided, it is merely a falling-out. --So, to join those two back together, concretely, how do you do it?
+--Hmm. Sorry to interrupt, Hegru. Listening to you for a while now, you've got the bluster down, I'll give you that. "Originally one," "only divided." But what troubles Theo is what comes after that, surely? Whether the source was one or whatever, before Theo's eyes there are, in fact, two. If you ask me, left just divided, it is merely a falling-out. --So, to join those two back together, concretely, how do you do it?
 
 **Hegru** (hegru/explain, 右):
 A good question, Vincia. I was waiting for you to ask that. --Theo. Listen well. That choice of two is not a pair of halves that would be settled by putting them back as they were. Each bears a one-sided truth, and as they are, each is a moment that is lacking something. --Picture a split tally.

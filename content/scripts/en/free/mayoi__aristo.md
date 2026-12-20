@@ -29,7 +29,7 @@ One is what you hold dear. The other is what each road before your eyes will bri
 I should know… and yet they do not connect. Even knowing that, I still can't choose.
 
 **Aristo** (aristo/observe, 右):
-Yes, there it is. I once wrote this: "When some things are placed, something other than them follows of necessity." For example, let us place two. "A life at peace is good." And "This road is one of peace." --Now, the moment you place the two side by side, what happens?
+Yes, there it is. I once wrote this: "When some things are placed, something other than them follows of necessity." For example, let us place two. "A life at peace is good." And "This road is at peace." --Now, the moment you place the two side by side, what happens?
 
 **Theo** (theo/notice, 左):
 …Ah. This road is good… it came out all on its own.
@@ -51,7 +51,7 @@ A bridge… I had been comparing shore to shore all this time, trying and trying
 Yes. So deciding is not forcing yourself to leap. It is to observe well, and find, the single word that joins both --the middle term that can stand on both shores. Once the bridge is stretched, all that remains is to walk across to the far shore. No, rather than walking across, the conclusion will carry you there all on its own.
 
 **Theo** (theo/soften, 左):
-…I still do not know what that single word is. But I feel as if I can think now that I do not have to look for a place to leap from, but for a word that will become a bridge.
+…I still do not know what that single word is. But I've come to feel that what I should look for is not a place to leap from, but a word that will become a bridge.
 
 **Aristo** (aristo/close, 右):
 That is enough. For today, take just that home with you. --Now, at the end, let me leave one thing with you. For that thing you are most undecided about now, what single word stands, with the same face, on both shores? Will you try starting by looking for that?
