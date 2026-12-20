@@ -48,13 +48,13 @@ Then I shall say it. Enjoy the trailer as a trailer. And then, once you take you
 …The trailer, and the main feature. All this time, I thought the trailer was the real thing, and kept comparing the main feature against it. The reason I went cold every time it differed was that I was clinging to the image…. Ah. I may let go. My fingertips were stiff because I was gripping the image so tightly.
 
 **Hegru** (hegru/firm, 右):
-Yes! That's it. You need not stop expecting. The pleasure of watching the trailer is yours. Only, before the door, once, open the hand you have clenched. If you take your seat for the main feature that way -- you can be not a scorekeeper, but a member of the audience. A today that was not in the trailer, you can watch together with it. One step higher! Turn expectation into welcoming.
+Yes! That's it. You need not stop expecting. The pleasure of watching the trailer is yours. Only, before the door, once, open the hand you have clenched. If you take your seat for the main feature that way -- you can be not a scorekeeper, but a member of the audience. A today that was not in the trailer, you can watch together with them. One step higher! Turn expectation into welcoming.
 
 **Theo** (theo/notice, 左):
 …Open the clenched hand. Yeah. Before I meet someone next time, I will surely watch a trailer inside my head. That's fine. But before the door, I will open my hand once, and then go in. Even if it differs from what I thought… that is proof that today is properly alive and moving. The coldness in my chest, where I had been gripping so tight, has warmed, just a little.
 
 **Vincia** (vincia/normal, 右):
-Hmm. The face that was glaring at a trailer until just now has become, now, very much the eyes of someone going to watch the main feature. The image in the head, and the living today, are different things, hm. …Perhaps I should have Theo accompany me to the next screening soon, too.
+Hmm. The face that was glaring at a trailer until just now has become, now, very much the eyes of someone going to watch the main feature. The image in the head, and the living today, are different things, hm. …Maybe I should have someone accompany me to the next screening soon, too.
 
 [選択]
 - Ask another resident the same question → kitai-menu

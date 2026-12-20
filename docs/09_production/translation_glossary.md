@@ -1076,7 +1076,7 @@
 | 希望（スピノの定義） | hope | 暫定 | kitai__spino 訳出。『エチカ』III の定義（確かでないものへの喜び）が核。恐れと対で統一 |
 | 恐れ（スピノの定義） | fear | 暫定 | kitai__spino 訳出。希望と「同じ振り子の両端」の対 |
 | 振り子 | pendulum | 暫定 | kitai__spino 訳出。本話の核比喩。「同じ振り子の両端」= the two ends of the same pendulum |
-| 霧の橋 | the bridge (over the fog) | 暫定 | kitai__hue 訳出。本話の核比喩。過去 = こっち岸／未来 = 霧の向こう岸（the far bank）とセット |
+| 霧の橋 | a bridge over a river on a foggy morning | 暫定 | kitai__hue 訳出。本話の核比喩。過去 = こっち岸（this bank）／未来 = 霧の向こう岸（the bank beyond the fog）とセット |
 | 習慣は人生の案内人 | "Habit is the guide of life" | 暫定 | kitai__hue 訳出。原文は「古い人が言っててさ」の伝聞形のため、Hume 原文（Enquiry V）の引用として格上げせず作中の言い回しのまま。習慣 = habit（ohako-hue 先例） |
 | 過去（という）鏡 | the mirror of the past | 暫定 | kitai__makiya 訳出。本話の核比喩として統一。「過去は未来を読む鏡になる」も同系 |
 | 絵空事 | a fantasy picture | 暫定 | kitai__makiya 訳出。「見たいものを未来に描く絵空事」。ou 話の「絵」とは原文の語が異なるため別形 |

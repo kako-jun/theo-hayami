@@ -23,7 +23,7 @@ Wait. First, let us make clear what is inside the words. Mistake this point, and
 Constitutive and regulative…? Sorry, that's hard. How are they different?
 
 **Kantia** (kantia/observe, 右):
-Let us form one image. --Picture a ship crossing the night sea. The sailor fixes his course by looking at the North Star. That star teaches the direction in which he should advance, correctly. Now I ask. Will that ship "arrive" at the North Star?
+Let us form one image. --Picture a ship crossing the night sea. A sailor fixes their course by looking at the North Star. That star teaches, correctly, the direction in which to advance. Now I ask. Will that ship "arrive" at the North Star?
 
 **Theo** (theo/notice, 左):
 …No. I don't think it arrives. Because the star… stays far away the whole time.

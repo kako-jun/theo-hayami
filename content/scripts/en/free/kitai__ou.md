@@ -11,7 +11,7 @@ title: "I can't help getting my hopes up"
 [待機: 表示完了]
 
 **Vincia** (vincia/observe, 右):
-Ou, your turn again. --Theo is already letting a chest swell and shrink over things that have not even happened yet. What is about to be begun, Theo seems to draw ahead, in the head, ever so sweetly. I thought this was a job for you, who count this thing called knowing so strictly.
+Ou, your turn again. --Theo's chest already swells and shrinks over things that have not even happened yet. What is about to be begun, Theo seems to draw ahead, in the head, ever so sweetly. I thought this was a job for you, who count this thing called knowing so strictly.
 
 **Theo** (theo/akarame, 左):
 Before starting a new diet, I always fill my head full of expectation. With stories I have heard, and imagining it going well, "it will surely turn out like this." And yet, when I actually start, it is different from what I thought, and I feel let down all on my own. No one promised me anything, and yet I feel betrayed.
