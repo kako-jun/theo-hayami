@@ -1588,3 +1588,30 @@
 | 意の歪み | the distortion in (your) intent | 暫定 | shihai__ou 訳出。本話の核。「伸ばした手が歪んでいる」= That outstretched hand is already distorted、「歪んだ手」= a distorted hand と一式 |
 | 型（自分の型に押し込む） | (one's own) mold | 暫定 | shihai__ou 訳出。型 = mold（izon__kantia 既出）と同系。「ボクの型に押し込もうとしていないか」= "Am I, right now, trying to press this person into my mold?" |
 | 観念で終わらせるな | Do not end with a mere notion. | 暫定 | 既出カノン（ai__ou 同句先例）の再出。shihai__ou 訳出。核句 a mere notion は ai__ou と同形（本話では文中のため "So do not end with a mere notion." と小文字で継続） |
+
+### free/ 第30バッチ・執着（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 執着（主題語） | Attachment（見出し） | 暫定 | free/ 第30バッチ・執着 訳出（Issue #38）。title は "I can't let go"（THEME_TITLES_EN・names.ts 正本） |
+| 付帯性 | accident | 暫定 | shuuchaku__aristo 訳出。本質 = essence（既出）と対。アリストテレス標準語 |
+| 縁飾り | trim | 暫定 | shuuchaku__aristo 訳出。芯 = the core（既出カノン）と対。縁＝edge の位置感を保つ形として trim を採用。「縁飾りを芯と取り違えた握力」= the grip of someone who has mistaken trim for the core |
+| 利害 | interest | 暫定 | shuuchaku__kantia 訳出。対象の存在に自分の損得が結びつくこと |
+| 利害を離れた満足 | disinterested satisfaction | 暫定 | shuuchaku__kantia 訳出。カント『判断力批判』の標準術語 |
+| 在ってほしい | wanting it to be there | 暫定 | shuuchaku__kantia 訳出。「美しい」と対になる欲。引用部は "that it should be there" の形 |
+| 終わりの線 | the line of ending | 暫定 | shuuchaku__hegru 訳出。本話の核語。輪郭 = outline（既出）と書き分け |
+| 或るもの | something | 暫定 | shuuchaku__hegru 訳出。『大論理学』有論の術語 Etwas の標準訳。台詞内では引用符付き "something" |
+| 地と図 | ground and figure | 暫定 | shuuchaku__hegru 訳出。終わりの線が分ける二項 |
+| 品（デカリス） | item | 暫定 | shuuchaku__dekaris 訳出。物一般の議論語 thing と書き分け。塊 = lump（既出カノン）と一式 |
+| 活動の力 | power to act | 暫定 | shuuchaku__spino 訳出。活動力 = power to act（fuan__spino 既出カノン）と同形に統一 |
+| こわばり | stiffness | 暫定 | shuuchaku__spino 訳出。安心と対比される握りの硬さ |
+| 受け取れる手 | a hand that can receive | 暫定 | shuuchaku__spino 訳出。「開いた手は、失う手じゃなく、受け取れる手」= An open hand is not a hand that loses; it is a hand that can receive |
+| 近さ／似てる／因果（連合の三原理） | closeness / being alike / cause and effect | 暫定 | shuuchaku__hue 訳出。ヒュームの観念連合の三原理。JA が平易な語で語るため術語 contiguity / resemblance には寄せず平易形に揃えた（因果のみ標準形） |
+| 芋づるに引っぱられる | pulled along as if by a vine | 暫定 | shuuchaku__hue 訳出。近さの比喩 |
+| 窪み／へこんだ道 | a hollow / a sunken path | 暫定 | shuuchaku__hue 訳出。心の癖の比喩一式。坂 = a slope |
+| 固執 | clinging | 暫定 | shuuchaku__makiya 訳出。城・石壁の比喩の核語 |
+| 最良の砦 | the best fortress | 暫定 | shuuchaku__makiya 訳出。『君主論』20章。「分厚い石じゃない。中にいる者に、憎まれていないことだ」= It is not thick stone. It is not being hated by the one inside |
+| 内側の者の機嫌を取る | win the favor of the one inside | 暫定 | shuuchaku__makiya 訳出。固執の向きを変える先 |
+| 値札 | price tag | 暫定 | shuuchaku__ou 訳出。私的な札 = a private label（ronpa__ou 先例）は勝敗の札で、本話はセオ自身が「値段のふだ」と受ける価格札のため price tag と書き分け。札一般は tag で統一 |
+| 四句教 第一句「無善無悪是心之体」 | No good, no evil: that is the substance of the heart | 暫定 | shuuchaku__ou 訳出。原句の転写は入れず英訳文で受け、直後の JA の言い換え（心の本体には、善悪の名はない）をそのまま続ける |
+| 私欲の値札 | the price tag of selfish desire | 暫定 | shuuchaku__ou 訳出。外す対象。私欲 = selfish desire・良知 = innate knowledge（いずれも既出カノン）と一式 |
