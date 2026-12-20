@@ -23,7 +23,7 @@ I see, you are reading loneliness as a sign of a "lack." --Theo, before we reach
 Enough, or not enough… But there are people who can be complete on their own, aren't there? They do not flock together with anyone, and they wear an untroubled face. I wish I could become like that.
 
 **Aristo** (aristo/explain, 右):
-That is the point, Theo. Then let me ask. What on earth do you think a thing that can truly be complete on its own -- needing no one else, and enough by itself, could be? It is something I have long thought about, watching animals. The answer is that there are only two kinds.
+That is the point, Theo. Then let me ask. What do you think could truly be complete on its own -- needing no one else, sufficient all by itself? It is something I have long thought about, watching animals. The answer is that there are only two kinds.
 
 **Theo** (theo/akarame, 左):
 Two kinds…? I cannot think of even one.
@@ -42,19 +42,19 @@ A human being. Below is the beast, above is a god, and it is right in the middle
 Wanting someone to direct them toward, from the very start… Then, am I lonely because there are words inside me, and I want to hand them to someone?
 
 **Aristo** (aristo/firm, 右):
-That is how I see it. So I can say this. Only a beast or a god can be complete on its own. Loneliness is the surest proof that you are human. --It is not that you are lonely because something is lacking. You become lonely because you are neither beast nor god, and you have a nature to live well with others. That is not a breakdown. It is a working.
+That is how I see it. So I can say this. Only a beast or a god can be complete on its own. Loneliness is the surest proof that you are human. --It is not that you are lonely because something is lacking. You become lonely because you are neither beast nor god, and you have a nature to live well with others. That is not a breakdown. It is a function at work.
 
 **Theo** (theo/soften, 左):
-A working… I had always thought that I had to repair myself for feeling lonely. But this is not broken; it is made in that shape from the start.
+A function… I had always thought that I had to repair myself for feeling lonely. But this is not broken; it is made in that shape from the start.
 
 **Aristo** (aristo/soften, 右):
-That is fine. Rather than struggling to erase your loneliness, look at where it is pointing. Loneliness is always a compass pointing toward someone. --Well, even I, with all these specimens lined up on shelves, become desperate to say to someone, "Come and look." There is no scholar anywhere who is enough just looking on their own.
+That is fine. Rather than struggling to erase your loneliness, look at where it is pointing. Loneliness is always a compass pointing toward someone. --Well, even I, with all these specimens lined up on shelves, become desperate to say to someone, "Come and look." There is no scholar anywhere who is content just to look on their own.
 
 **Theo** (theo/normal, 左):
-A compass… Being lonely on my own means that there is properly a place for me to head toward. From today, instead of enduring the cold, I will try walking a little toward where that needle points.
+A compass… Being lonely on my own means that there really is a place for me to head toward. From today, instead of enduring the cold, I will try walking a little toward where that needle points.
 
 **Vincia** (vincia/soften, 右):
-Neither beast nor god, huh. --Good, Theo. Just one thing from me. When you rush to fill your loneliness, you usually choose the wrong person. But a person who slowly follows where the needle points properly arrives at a good person to reach. Rather than hurriedly plugging a hole, first, trust that needle of yours.
+Neither beast nor god, huh. --Good, Theo. Just one thing from me. When you rush to fill your loneliness, you usually choose the wrong person. But someone who slowly follows where the needle points will reliably reach the right person. Rather than hurriedly plugging a hole, first, trust that needle of yours.
 
 [選択]
 - Ask another resident the same question → kodoku-menu

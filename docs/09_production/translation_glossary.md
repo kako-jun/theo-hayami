@@ -1093,7 +1093,7 @@
 | 棚（アリスト） | a shelf | 暫定 | kodoku__aristo 訳出。「棚を作ろう」= make a shelf |
 | 獣か、神か | a beast, or a god | 暫定 | kodoku__aristo 訳出。『政治学』I の核句 |
 | 他者と善く生きる本性 | a nature to live well with others | 暫定 | kodoku__aristo 訳出。本性 = nature（aseri 節既出）の再出 |
-| 働き（故障の対） | a working | 暫定 | kodoku__aristo 訳出。"That is not a breakdown. It is a working." |
+| 働き（故障の対） | a function at work | 暫定 | kodoku__aristo 訳出。imi 節カノン「働き（アリスト）= function」の同語再出。本話では故障（breakdown）との対で at work の形。"That is not a breakdown. It is a function at work." |
 | 羅針盤 | a compass | 暫定 | kodoku__aristo 訳出 |
 | 非社交的社交性 | unsocial sociability | 暫定 | kodoku__kantia 訳出。カント標準訳（『普遍史の理念』の文脈） |
 | 磁石／引力／斥力／N極 | a magnet / attraction / repulsion / the N pole | 暫定 | kodoku__kantia 訳出。距離の比喩一式 |
@@ -1107,8 +1107,8 @@
 | 腑分けする | dissect | 暫定 | kodoku__kantia 訳出。fushin 節の take apart と同系 |
 | 考える点 | a "thinking point" | 暫定 | kodoku__dekaris 訳出 |
 | 船の操縦士 | the pilot of a ship | 暫定 | kodoku__dekaris 訳出 |
-| 心と体が混ざって一個（体） | a single entity in which heart and body have mixed together | 暫定 | kodoku__dekaris 訳出。塩が水に溶ける比喩一式（salt dissolved into water） |
-| 胸がしんと冷える | one's chest goes quietly cold | 暫定 | kodoku__dekaris 訳出 |
+| 心と体が混ざって一個（体） | a single entity in which mind and body have mixed together | 暫定 | kodoku__dekaris 訳出。塩が水に溶ける比喩一式（salt dissolved into water）。教義文脈の「心」は既訳デカリス話のカノンどおり mind（胸の奥 = chest は対象外） |
+| 胸がしんと冷える | my chest goes quietly cold, deep inside | 暫定 | kodoku__dekaris 訳出。実文の形に一致 |
 | 崩す（デカリス） | break down | 暫定 | kodoku__dekaris 訳出。aseri__dekaris 節既出の再出 |
 | 一枚の布／糸 | one piece of cloth / a single thread | 暫定 | kodoku__spino 訳出。本話の核比喩 |
 | 縦糸／横糸 | warp / weft | 暫定 | kodoku__spino 訳出 |

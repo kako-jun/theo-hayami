@@ -24,7 +24,7 @@ A good subject! …Hey, Theo. You just murmured in your chest, "I am alone," did
 
 [テロップ: "Phenomenology of Spirit", 種別=しおり]
 **Hegru** (hegru/firm, 右):
-Yes! If you have noticed that, you are already halfway there. The words you use when you think on your own -- every single one of them is something you received from someone. At the very moment you murmur, "I am alone," you are already holding hands with the countless people who gave you those words. I call this "we," who live between people as words and arrangements, "spirit."
+Yes! If you have noticed that, you are already halfway there. The words you use when you think on your own -- every single one of them is something you received from someone. At the very moment you murmur, "I am alone," you are already holding hands with the countless people who gave you those words. I call this "we," who live between people as words and in shared structures, "spirit."
 
 **Theo** (theo/sad, 左):
 But… even if the words are borrowed, the loneliness is real. At this very moment, beside me, there is no one. Inside the film, it is still cold…

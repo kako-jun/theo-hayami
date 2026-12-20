@@ -36,7 +36,7 @@ You are that, too. The attraction that turns you toward people and the repulsion
 It cannot be shaved off… Then, will I stay like this forever…?
 
 **Kantia** (kantia/firm, 右):
-Staying like this is fine. Listen well. If there were only attraction, you would melt into the crowd and cease to be you. If there were only repulsion, you would touch no one, and you would never stretch yourself either. Attract, pull back, and attract again. Because there is that repulsion, people rub against each other, compete with each other, and train themselves. Loneliness is proof that you have attraction. Breathlessness is proof that you have a core in you.
+Staying like this is fine. Listen well. If there were only attraction, you would melt into the crowd and cease to be you. If there were only repulsion, you would touch no one, and you would never grow either. Attract, pull back, and attract again. Because there is that repulsion, people rub against each other, compete with each other, and train themselves. Loneliness is proof that you have attraction. Breathlessness is proof that you have a core in you.
 
 **Theo** (theo/notice, 左):
 Repulsion… trains me… Being lonely, and my breath catching, neither of them is because I am broken…
@@ -48,7 +48,7 @@ That is right. Only with both together is it finally a single magnet. --What you
 I do not have to erase one side… Draw near, and when it becomes hard to breathe, move a little away, and again… Somehow, the two things I had always thought were defects have come to seem like a single thing that makes me me. The tightness in my chest has loosened, smoothly.
 
 **Vincia** (vincia/soften, 右):
-That is a good way for the strength to leave you. …Attract, pull back. That repetition is what getting along with people is. There is no need to melt together perfectly, and no need to separate perfectly either. Now, that clumsy magnet -- where, and to whom, will you draw near next, and go to pull away again?
+That is a good way to let the tension out. …Attract, pull back. That repetition is what getting along with people is. There is no need to melt together perfectly, and no need to separate perfectly either. Now, that clumsy magnet -- where, and to whom, will you draw near next, and go to pull away again?
 
 [選択]
 - Ask another resident the same question → kodoku-menu
