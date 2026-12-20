@@ -1539,3 +1539,52 @@
 | 井戸に落ちかける子ども | a child about to fall into a well | 暫定 | shi__ou 訳出。『孟子』の孺子入井の故事だが、原文は出典を名指さないため書名・術語を補わない |
 | 私（という一点）の手応え | the certain feel of "I" | 暫定 | shi__ou 訳出。終盤に残される問いの核。「まぎれもなく『この私』」= unmistakably "this I" と対 |
 | すっきりした（単独形） | I feel clear now. | 暫定 | shi__aristo 訳出。JA が「なんだか」を欠く単独形の場合の変形（確定定型 "Somehow, I feel clear now." から Somehow を落とす）。netami__dekaris に先例。本話では直前文に Somehow がある文脈で使用 |
+
+### free/ 第29バッチ・支配（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 支配（主題語） | Domination（見出し） | 暫定 | free/ 第29バッチ・支配 訳出（Issue #38）。title は "I want things my way"（THEME_TITLES_EN・names.ts 正本）。台詞内の「支配」は domination／動詞 dominate、「支配欲」は a desire to dominate / the desire to dominate。非支配 = non-domination（jiyuu__makiya 既出）と対になる語として統一 |
+| 慕われる力 | the power to be longed for | 暫定 | shihai__aristo 訳出。本話の核語。押す力 = the power to push と対。慕われる的 = a target that is longed for と一式 |
+| 目的（アリスト） | the end | 暫定 | shihai__aristo 訳出。「目的が、手の代わりに人を動かす」= The end moves people in place of the hand |
+| 軌道（を描く） | (draw) an orbit | 暫定 | shihai__aristo 訳出。憧れた者が自分から軌道を描いて寄ってくる像を保持 |
+| 法の普遍的原理 | the universal principle of law | 暫定 | shihai__kantia 訳出。普遍的な法則 = a single universal law と同系 |
+| 両立（自由の） | stand together | 暫定 | shihai__kantia 訳出。両立できる形 = that compatible form。自由が他者の自由を呑み込めば支配、の前提概念 |
+| 歯車 | gears | 暫定 | 再出カノン（ikari__dekaris の一式）。shihai__kantia 訳出。本話では噛み合う = mesh、歯 = teeth、軸 = axle と一式で使用 |
+| 軸（歯車の） | axle | 暫定 | shihai__kantia 訳出。「自分の軸で回っているか」= turning on their own axle が境目の核句 |
+| 呑み込む | swallow up | 暫定 | shihai__kantia 訳出。「君の自由が他者の自由を呑み込めば、それはもう自由でなく支配だ」= If your freedom swallows another's freedom, it is no longer freedom. It is domination |
+| 重り | a weight | 暫定 | shihai__kantia 訳出。呑み込んだ歯車の帰結。「支配する者は、支配した分だけ、重くなる」= One who dominates grows heavier by exactly as much as they dominate |
+| 砂（ヘグル） | sand / a single grain (of sand) | 暫定 | shihai__hegru 訳出。握るほどこぼれる砂の比喩の核語。掌に残るひと粒 = a single grain |
+| 承認（ヘグル） | recognition | 暫定 | 再出カノン（netami__hegru 等）。shihai__hegru 訳出。本話では「片側だけの承認」= one-sided recognition、「認められて、はじめて僕は僕になる」= Only when I am recognized do I become myself |
+| 手放して満ちる | It fills not by grasping, but by letting go | 暫定 | shihai__hegru 訳出。「掴んで満ちるんじゃない、手放して満ちる」の対句を保持 |
+| 痩せない自由 | a freedom that does not waste away | 暫定 | shihai__hegru 訳出。相手を自由なまま隣に置く境地を指す |
+| 空白（デカリス） | void | 暫定 | shihai__dekaris 訳出。「世界に空白は無い」= There is no void in the world。隙間 = gap と使い分け |
+| 延長 | extension | 暫定 | shihai__dekaris 訳出。デカルト用語の標準訳（namake 節「延長（を持つ物）」と同系）。「延長のあるところには、必ず物がある」= Wherever there is extension, there is always matter |
+| 一点 | a single point | 暫定 | shihai__dekaris 訳出。摘んで動かせる対象としての一点。余白 = margin と一式 |
+| 玉突き | like billiards | 暫定 | shihai__dekaris 訳出。原文の像を保持し、押し返しの連鎖は pushes back in a chain と補って訳出 |
+| 満ちた世界 | the full world | 暫定 | shihai__dekaris 訳出。「世界は満ちている」= The world is full と同系。詰まった部屋 = a packed room と一式 |
+| 本性 | nature | 暫定 | 既出カノンの再出。shihai__spino 訳出。「本人の本性から生まれる」= born from a person's own nature、「花の本性が決める」= the flower's nature decides |
+| 観念（スピノ） | idea / ideas | 暫定 | shihai__spino 訳出。スピノザの一般術語としての観念であり、プラトン的イデアの要判断には当たらない（第9バッチ hue・第12バッチ dekaris・第28バッチ hue の判定と同型）。「観念は本人の本性から生まれる」= Ideas are born from a person's own nature |
+| 内側からしか開かない扉 | a door that opens only from the inside | 暫定 | shihai__spino 訳出。本話の核比喩。閂 = the bolt（"lift the bolt"）と一式で保持。引き手（こっち側に無い）= has no handle on this side |
+| 空っぽの抜け殻 | the empty husk (that obeys) | 暫定 | shihai__spino 訳出。怖さで従うだけの相手を指す結びの像 |
+| 庭師 | a gardener | 暫定 | shihai__spino 訳出。花の咲き方を命令しない庭師の比喩。土をほぐす = loosen the soil、差し出す土 = the soil you offer と一式 |
+| 誘い（命令に対して） | an invitation | 暫定 | shihai__spino 訳出。命令 = an order と対で保持 |
+| 好きな人（スピノ話） | they / them（名詞反復併用） | 暫定 | shihai__spino 訳出。性別不明のため they/them で受け、she/her は残さない（代名詞処理の記録として記載） |
+| 意見（ヒュー） | opinion | 暫定 | shihai__hue 訳出。『統治の原理について』の核（支配は意見の上に立つ）として全話で opinion に統一。「相手が自分で意見した」= they themselves formed the opinion |
+| 下から持ち上げる手／手のひら | hands below / palms offered up from below | 暫定 | shihai__hue 訳出。本話の核比喩。「下の手がいっせいに引っ込む」= the hands below all withdraw、「手のひらの上に浮く」= floats on palms offered up from below |
+| 重し（支配の見かけ） | a weight (pressing down from above) | 暫定 | shihai__hue 訳出。浮いている実態と対で保持 |
+| 預かりもの／許可の上に乗る | something on loan / riding on permission | 暫定 | shihai__hue 訳出。「貸しといてあげる」= "lending it to you" と一式 |
+| 手綱 | reins | 暫定 | 既出カノン（aseri__makiya）の再出。shihai__makiya 訳出。本話の核（暴れ馬と手綱）。「手綱を付ける」= put reins on、「手綱を放す」= let go of the reins、「緩める・任せるまで含めて手綱」= Knowing where to loosen them and leave things to people is part of the reins too |
+| 暴れ馬 | a wild horse | 暫定 | shihai__makiya 訳出。支配欲の比喩の核。厩 = the stable、鞍 = a saddle、蹄を鳴らす = stamps its hooves と一式 |
+| 支配欲 | a desire to dominate / the desire to dominate | 暫定 | shihai__makiya 訳出。「制御できている支配欲」= a desire to dominate, under control |
+| 燃料（支配欲の位置づけ） | fuel | 暫定 | shihai__makiya 訳出。火薬 = gunpowder、引き金 = the trigger と一式。「善でも悪でもない、ただの燃料」= neither good nor evil, just fuel |
+| 版図 | territory | 暫定 | shihai__makiya 訳出。「国でいやあ、版図が伸びる」= In a country, the territory stretches |
+| 格物 | the rectification of things | 暫定 | shihai__ou 訳出。原文自体が語を名指し、朱子の読み（物に至り理を窮める）とオウの読み（格す＝正す）を対比させる構造のため、語として訳出。一般的な英訳 "the investigation of things" は朱子側の解釈に寄り、オウの再解釈（格＝正す）を語形に残せないため、オウの読みを体現する rectification を採用。朱子の読みは引用句側（"Go to things, and fathom their principle to the end"）で対比を保持 |
+| 格す | to rectify | 暫定 | shihai__ou 訳出。オウの造語的動詞。「外は格せない」= the outside cannot be rectified、「格せるのは…手だけ」= What can be rectified is only that hand of yours。格物 = the rectification of things と語根を揃える |
+| 正す | to set right / correct | 暫定 | shihai__ou 訳出。「其の不正を正して、正に帰す」= Correct what is not right, and return it to rightness |
+| 朱子 | Zhu Xi | 暫定 | 既出カノン（fushin__ou）の再出。shihai__ou 訳出 |
+| 『大学』（台詞内） | the Great Learning | 暫定 | 既出カノン（kodoku__ou）の再出。shihai__ou 訳出。台詞内言及のためテロップ化しない（原文どおり） |
+| 理／窮める | principle / fathom … to the end | 暫定 | 既出カノン（atarimae__ou）の再出。shihai__ou 訳出。「物に至り、その理を窮めよ」= "Go to things, and fathom their principle to the end" |
+| 意の歪み | the distortion in (your) intent | 暫定 | shihai__ou 訳出。本話の核。「伸ばした手が歪んでいる」= That outstretched hand is already distorted、「歪んだ手」= a distorted hand と一式 |
+| 型（自分の型に押し込む） | (one's own) mold | 暫定 | shihai__ou 訳出。型 = mold（izon__kantia 既出）と同系。「ボクの型に押し込もうとしていないか」= "Am I, right now, trying to press this person into my mold?" |
+| 観念で終わらせるな | Do not end with a mere notion. | 暫定 | 既出カノン（ai__ou 同句先例）の再出。shihai__ou 訳出。核句 a mere notion は ai__ou と同形（本話では文中のため "So do not end with a mere notion." と小文字で継続） |
