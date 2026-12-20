@@ -1128,3 +1128,41 @@
 | 知行家 | the man of Knowledge and Action | 暫定 | kodoku__ou 訳出。douchou 節既出の再出 |
 | 観念で終わらせるな | do not let it end as a mere notion | 暫定 | kodoku__ou 訳出。ai__ou 既出の同句再出。一般語 notion でイデア要判断には当たらない |
 | 『大学』（台詞内） | the Great Learning | 暫定 | kodoku__ou 訳出。citations.ts WORKS_EN の確定形。テロップの『大学問』= "Inquiry on the Great Learning" とは原文の語で書き分け |
+
+### free/ 第18バッチ・幸福（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 幸福（主題語） | Happiness（見出し） | 暫定 | free 訳出（Issue #38）。title は "What is happiness?"（THEME_TITLES_EN）。hub koufuku-menu 独白 "how they see happiness" と一致 |
+| エウダイモニア | eudaimonia | 暫定 | koufuku__aristo 訳出。術語としてそのまま提示。快（pleasure）とは別の棚に置く |
+| 快 | pleasure | 暫定 | koufuku__aristo 訳出。幸福（happiness）・eudaimonia と区別される一過性の楽しさ |
+| 竪琴弾き | a lyre player | 暫定 | koufuku__aristo 訳出。「生涯よく弾き続ける者」の比喩 |
+| 一羽の燕が飛んできても、それで春になりはしない。一日で春になるわけでもない | One swallow does not make a spring, nor does one day | 暫定 | koufuku__aristo 訳出。『ニコマコス倫理学』I.7 の定型に寄せつつ原文の言い回しを保持 |
+| 今年ひらいた花／咲き続けている木／消える花弁 | a flower that opened this year / the tree that keeps blooming / falling petals | 暫定 | koufuku__aristo 訳出。徳の習慣の核比喩 |
+| 善意志／善い意志 | the good will | 暫定 | koufuku__kantia 訳出。無条件に善い唯一のもの |
+| 刃 | a blade | 暫定 | koufuku__kantia 訳出。医師／暴漢の対。善悪は振るう者の意志が決める |
+| 徳にふさわしい幸福 | happiness worthy of virtue | 暫定 | koufuku__kantia 訳出。善い意志に導かれた幸福 |
+| 理念（ヘーゲル術語 Idee） | the Idea | 暫定 | koufuku__hegru 訳出。『美学講義』の術語としての標準訳。**プラトン的イデアの要判断とは別物**（第2バッチのカント「理念＝an idea」と同種の術語処理） |
+| 感性的な形 | a sensuous form | 暫定 | koufuku__hegru 訳出。美の定義文で使用 |
+| 雲間から差す陽 | the sun shining through a gap in the clouds | 暫定 | koufuku__hegru 訳出。現れの核比喩 |
+| 喜び | joy | 暫定 | koufuku__dekaris 訳出。情念の一つとしての幸福 |
+| 満足（自分の意志を善く使ったという） | satisfaction | 暫定 | koufuku__dekaris 訳出。誰にも取り上げられないもの |
+| 地の底から湧く泉／井戸 | a spring welling up from the bottom of the earth / a well | 暫定 | koufuku__dekaris 訳出。源が内にある幸福の核比喩。器（vessel）と対比 |
+| 至福 | blessedness | 暫定 | koufuku__spino 訳出。『エチカ』V p42 の定訳。JA 原文の構造（「善く生きたことへの褒美ではない」）をそのまま保持し、徳の含意は持ち込まない |
+| 善く生きること | living well | 暫定 | koufuku__spino 訳出 |
+| よく在ること | being well | 暫定 | koufuku__spino 訳出。「善く生きること（living well）」と原文の語の違いを保持して区別 |
+| 足の軽さ | the lightness in the feet | 暫定 | koufuku__spino 訳出。坂を登る最中の軽さ＝歩行そのものに宿る幸福の比喩 |
+| 宝箱 | a treasure chest | 暫定 | koufuku__spino 訳出。到達点に置かれた褒美の比喩 |
+| 自分に役立つ／他者に役立つ／自分に心地よい／他者に心地よい | useful to oneself / useful to others / agreeable to oneself / agreeable to others | 暫定 | koufuku__hue 訳出。ヒューム自身の語の四分法 |
+| 四つの引き出し | the four drawers | 暫定 | koufuku__hue 訳出 |
+| 隣の子 | the kid next to you | 暫定 | koufuku__hue 訳出 |
+| 混合政体 | mixed government | 暫定 | koufuku__makiya 訳出。『ディスコルシ』I.2 の定訳 |
+| 王／重臣／民 | a king / the nobles / the people | 暫定 | koufuku__makiya 訳出。三つの勢力 |
+| 単一政体 | a government of a single form | 暫定 | koufuku__makiya 訳出。monarchy とすると「君主制」に狭まるため、原文「単一の形」を保持 |
+| 自分の中の議会 | the assembly inside you | 暫定 | koufuku__makiya 訳出 |
+| 政変 | a coup | 暫定 | koufuku__makiya 訳出 |
+| 本心 | one's original heart | 暫定 | koufuku__ou 訳出。本文では "your original heart" |
+| 円満（もとから満ちている） | whole from the start / already full | 暫定 | koufuku__ou 訳出。「欠けがない」側面は whole、器の比喩では full で受ける |
+| 器 | a vessel | 暫定 | koufuku__ou 訳出 |
+| 濁り | clouding | 暫定 | koufuku__ou 訳出。水面の比喩。除く動作は clear away |
+| 渇き | thirst | 暫定 | koufuku__ou 訳出。満ちているのに注ぎ足して溢れさせる状態の名 |
