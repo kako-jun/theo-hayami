@@ -1277,3 +1277,60 @@
 | 内と外のずれ／割れ目 | the gap / the split (between the inside and the outside) | 暫定 | mie__ou 訳出。本話の見栄の定義（内と外がふたつに割れていること = the inside and the outside being split in two）。「割れ目を塞ぐ」= closing up that split |
 | こしらえた像 | an image someone made up | 暫定 | mie__ou 訳出。飾って好かれた自分を指す。fabricated 等の術語化はせず平易な形に留めた |
 | 知って、動かねば、知らぬのと同じだ | To know and not act is the same as not knowing. | 暫定 | mie__ou 訳出。既出の知行の核句（gouman__ou 等）と同一訳の再出 |
+
+### free/ 第22バッチ・儲け（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 儲け（主題語） | Profit（見出し） | 暫定 | free 訳出（Issue #38）。title は "I keep acting based on what I stand to gain or lose"（THEME_TITLES_EN・names.ts 正本）。台詞内の「儲け」は profit／stand to gain 等で文脈により受ける |
+| 損得 | gain and loss | 暫定 | moke 7話訳出。既出カノンの再出。本バッチの核語として全話で統一 |
+| 損得勘定 | a reckoning of gain and loss | 暫定 | ai__makiya 節の既出カノンの再出。会計用語（profit and loss）に寄せない |
+| 勘定（損得の計算一般） | reckoning | 暫定 | moke 訳出。勘定ぐせ = the habit of keeping accounts（hub 節）と同系。「勘定に書き込む／入れ忘れる」は write into the reckoning／leave out of the reckoning |
+| 算盤／そろばん | abacus | 暫定 | moke__aristo／hegru／dekaris／hue 訳出。「算盤を弾く」= work an abacus（hue は flicking an abacus とも）、「そろばんの音」= the sound of the abacus |
+| いやしい | base | 暫定 | moke__aristo 訳出。「自分がいやしく思える」= I start to seem base to myself。卑しさ（spino 話の対概念）とも同系 |
+| 徳の真ん中 | the middle of virtue | 暫定 | moke__aristo 訳出。核語。中庸を術語 mean で固定せず、原文の「真ん中」のまま middle で保持。「真ん中が動く」= the middle moves、「ちょうどの真ん中」= the exact middle |
+| 行きすぎ／足りなすぎ | goes too far / does not go far enough | 暫定 | moke__aristo 訳出。過剰／不足（excess/deficiency）の術語化をせず、原文の言い回しのまま対で保持 |
+| 理想のぶん | the ideal's share | 暫定 | moke__aristo 訳出。核語。「理想のぶんも同じ勘定に書き込め」が本話の結論 |
+| 見栄で配る | hand out for show | 暫定 | moke__aristo 訳出。mie 主題語 Vanity とは別文脈の日常語として for show |
+| 胸算用 | mental arithmetic | 暫定 | moke__kantia 訳出（ヴィンチア冒頭）。帳簿 = ledger と対 |
+| 帳簿 | a ledger | 暫定 | moke__kantia 訳出。核比喩。「見返りの欄」= the column of return、「帳消し」= written off と一式 |
+| 打算的 | calculating | 暫定 | moke__kantia 訳出。「こんなの打算的で、いやになる」= It feels so calculating, I hate it |
+| 仮言命法 | hypothetical imperative | 暫定 | moke__kantia 訳出。カント標準訳。本話の核語。「条件つきの命令」= a command with a condition attached と一式 |
+| 定言命法 | categorical imperative | 暫定 | moke__kantia 訳出。カント標準訳。仮言命法と対。「無条件の形式」= that unconditional form |
+| 格率 | maxim | 暫定 | moke__kantia 訳出。fukushuu 節の既出カノン（カント標準訳）の再出 |
+| 道徳法則 | the moral law | 暫定 | moke__kantia 訳出。カント標準訳 |
+| 賢さの規則 | a rule of prudence | 暫定 | moke__kantia 訳出。仮言命法の位置づけ |
+| 見返り | return | 暫定 | moke__kantia 訳出。「礼も、評判も、貸しも」= thanks, reputation, favors owed と一式。貸し = favors owed |
+| 帳消しになる | be written off | 暫定 | moke__kantia 訳出。「道徳がまるごと帳消しになる」= morality is written off entirely |
+| きれいごと | fine-sounding words | 暫定 | moke__hegru／hue／ou 訳出。おはこ節の既出カノンの再出。本バッチでは損得との対概念 |
+| 理性の狡知 | the cunning of reason | 暫定 | moke__hegru 訳出。ヘーゲル標準訳（List der Vernunft）。本話の核語。セオの受け「理性が……ずるいの？」のみ sly? として温度差を残す |
+| 私益 | private interest | 暫定 | moke__hegru 訳出。「人の私益もまた、強い力として働く」 |
+| 媒介される／媒介する | be mediated / mediate | 暫定 | moke__hegru 訳出。aseri／gensou 節の既出カノンの再出 |
+| くべる | stoke | 暫定 | moke__hegru 訳出。燃料の核比喩。燃料 = fuel、歯車 = a gear と一式 |
+| 勘定高さ | reckoning-mindedness | 暫定 | moke__hegru 訳出。「きみのその勘定高さは、ただの汚れではない」 |
+| 間に合わせの道徳 | a makeshift morality | 暫定 | moke__dekaris 訳出。『方法序説』第三部の暫定道徳（morale provisoire）。術語 provisional morality で固定せず、原文が一貫して「間に合わせ／その場しのぎ」で言い換える構成のため makeshift で統一 |
+| 間に合わせの指針 | a guideline for the meantime | 暫定 | moke__dekaris 訳出。間に合わせの道徳と一式。本文中では a makeshift guideline とも受ける |
+| 本宅／小屋 | the main house / a hut | 暫定 | moke__dekaris 訳出。核比喩。理想の道徳 = 建て直す本宅、間に合わせ = 住む小屋。「雨風がしのげる」= keeps out the wind and rain |
+| 一番ましな道 | the least bad road | 暫定 | moke__dekaris 訳出。「まし」の相対的で控えめな含意を保持する（the best road は絶対的最善に寄り断定が強まるため不採用、レビュー should）。「最善を尽くす」= doing the best you can と一式 |
+| 得（スピノ・核） | gain | 暫定 | moke__spino 訳出。徳 = virtue（henka 節）との核の対。目先の得／深い得も gain 側で一貫 |
+| 益（スピノ） | benefit | 暫定 | moke__spino 訳出。自分の益 = your own benefit。得 = gain と文脈で使い分け |
+| 有用なもの（スピノの善） | a thing useful to you / the most useful thing | 暫定 | moke__spino 訳出。『エチカ』IV の有用性による善の定義。useful で統一 |
+| 善／悪（スピノ） | good / bad | 暫定 | moke__spino 訳出。「きみを生かすもの」が善という定義文脈のため good and evil の重い対には寄せない |
+| 自分を生かす力／努め（コナトゥス） | the power to keep yourself alive / striving | 暫定 | moke__spino 訳出。術語 conatus は出さず、原文の平易な言い換えに沿う。『エチカ』III p6 テロップ対応箇所 |
+| 目先の得／深い得 | a gain right in front of you / a deep gain | 暫定 | moke__spino 訳出。本話の核の対 |
+| 理性で繋がった人どうし | people joined by reason | 暫定 | moke__spino 訳出。相互有用性の文脈 |
+| 他人の夜の上に立てる | be built on top of another person's night | 暫定 | moke__spino 訳出。原文の比喩をそのまま保持 |
+| である／べき（ヒュー） | is / ought | 暫定 | moke__hue 訳出。本話の核の対。段差 = a step（between "is" and "ought"）で保持 |
+| 経験家（ヒュー） | empiricist | 暫定 | moke__hue 訳出。ティータイム節の既出カノンの再出 |
+| 蛇口（ヒューの比喩） | a faucet | 暫定 | moke__hue 訳出。駄洒落は再現せず比喩構造を保持。別の蛇口 = a different faucet、「べき」の水 = water from the "ought"、一滴 = a single drop と一式 |
+| 板を架ける（ヒューの比喩） | laying down one more board | 暫定 | moke__hue 訳出。「である」から「べき」へ渡る比喩 |
+| 儲け勘定 | a reckoning of profit | 暫定 | moke__hue 訳出。テーマ語 Profit と対応。損得勘定（a reckoning of gain and loss）とは原文の語（儲け／損得）で使い分け |
+| 打算だけの人間 | a person of nothing but calculation | 暫定 | moke__hue 訳出。打算 = calculation |
+| 志（オウ） | a resolve | 暫定 | moke__ou 訳出。本話の核語。志を立てる = set a resolve。大げさな aspiration／ambition には寄せない |
+| 一点（を立てる／据える） | a single point (to set / plant firmly) | 暫定 | moke__ou 訳出。志と対の核語。地に据える・植えるは plant in the ground |
+| 下僕／主人（損得の） | servant / master | 暫定 | moke__ou 訳出。本話の核の対。損得が下僕になる = gain and loss become your servant |
+| 舵 | the rudder | 暫定 | moke__ou 訳出。船・風・帆（a ship / the wind / sails）の比喩系で統一 |
+| 目盛り | markings | 暫定 | moke__ou／moke__aristo 訳出。gouman 節 目方行の既出カノン（目盛り・刻み = marks／graduations）の再出。秤 = scale（既出 hegru）と原文の語で書き分けるため the scale は使わない（レビュー should） |
+| 胸のつかえが取れた | the lump in my chest has cleared | 暫定 | moke__ou 訳出。結尾。原文が定型「すっきりした」と別表現のため、定型文は使わず体の感覚の表現で対応 |
+| 天秤 | a balance | 暫定 | moke__ou 訳出。fushin 節の既出カノンの再出。「頭の中の天秤」 |
+| すっきりした（せおの定型） | Somehow, I feel clear now. | 確定 | moke__aristo／moke__hue 訳出。§4 の確定定型を使用（hue は単独形で完全一致、aristo は ja の文構造に沿い文中埋め込み形＝小文字開始）。kantia 話のヴィンチアの「すっきり、というより」は定型ではなく通常訳 |
