@@ -1718,3 +1718,28 @@
 | 今この世 | this world here and now | 暫定 | taikutsu__makiya 訳出。反復語（変形 "this present world here and now"）。「ここではない、いつかどこか」への対置が核のため here and now を保持 |
 | ふいご | bellows | 暫定 | taikutsu__makiya 訳出。結びの比喩（活力に息を入れる）。一般語 |
 | 心の参与 | the participation of your heart | 暫定 | taikutsu__ou 訳出。花の色の立ち現れの条件として直訳保持 |
+
+### free/ 第34バッチ・嘘（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 嘘（主題語） | Lies（見出し） | 暫定 | free/ 第34バッチ・嘘 訳出（Issue #38）。title は "I don't know my true self"（THEME_TITLES_EN・names.ts 正本）。hub uso-menu 独白 "how they separate the real from the false" の文脈 |
+| 模倣 | imitation | 暫定 | uso__aristo 訳出。『詩学』mimesis の標準訳。スピノザ文脈の emulation（既出）とは原文の語が違うため分けた |
+| 靄（もや） | a haze | 暫定 | uso__hegru 訳出。形になる前の未分化な状態の比喩として中立な語 |
+| 外なる自分 | your outer self | 暫定 | uso__hegru 訳出。胸の奥の自分との対比を保持 |
+| 皮／嘘の皮 | a skin / a skin of lies | 暫定 | 皮は uso__dekaris、嘘の皮は uso__hegru 訳出。着脱の比喩の核語 |
+| 取っ手 | a handle | 暫定 | uso__dekaris 訳出。「掴んで脱がせる取っ手が無い」の比喩をそのまま保持 |
+| アバター | avatar | 暫定 | uso__dekaris 訳出。原文がカタカナで直接使うため直訳。ohako の「絵の自分 = a pictured version」とは原文の語が違う |
+| 自画像の下描き | sketches for a self-portrait | 暫定 | uso__aristo 訳出。ヴィンチアの締めの比喩 |
+| 嘘くさい | smell(s) like a lie | 暫定 | uso__dekaris 訳出。嗅覚形で話内統一 |
+| 束（知覚の束） | a bundle | 暫定 | uso__hue 訳出。ヒュームの bundle theory の標準語。本話の核語 |
+| 本体（dekaris・脱げない本体） | the true self | 暫定 | uso__dekaris 訳出。「本当の自分」そのものを指す用法。act1 節の写し身との対の the original、mie__hegru の the real you 等とは文脈で分ける既存の運用に倣う |
+| 仮面 | mask | 暫定 | uso__spino / hue / makiya 訳出。本バッチの核語。3話共通の中心比喩として統一（ou は顔／像で通し仮面は使わない） |
+| 観念（スピノ術語） | idea | 暫定 | uso__spino 訳出。『エチカ』II の術語用法（"idea of the body" は英語圏標準訳）。ai__ou の a mere notion は「観念で終わらせるな」の日常文脈の判定であり、術語用法とは分ける |
+| 事物（オウ） | things | 暫定 | uso__ou 訳出。atarimae__ou の "Principle dwells in things outside us" の things と同語で統一 |
+| 取り繕う／取り繕った姿 | patch over / a patched-over figure | 暫定 | uso__ou 訳出。「繕う」の縫い直しの含意を保持 |
+| 心（オウ・選んでいる心） | the heart | 暫定 | uso__ou 訳出。本話の核。スピノ話の精神（mind）と混線させない |
+| 作り笑い | forced smiles | 暫定 | uso__hue 訳出。ヴィンチア冒頭の勘定の対象 |
+| 持って見える | appear to have | 暫定 | uso__makiya 訳出。『君主論』18章の含意（持つことより持って見えること）に寄せた |
+| 主（知覚を持つ主） | owner | 暫定 | uso__hue 訳出。master は主奴の含意が強く、lord は大仰なため |
+| 二枚目 | a second face | 暫定 | uso__makiya 訳出。「二枚舌／第二の顔」の含意と解し、看板／仮面の比喩系に寄せた |
