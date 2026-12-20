@@ -36,7 +36,7 @@ Dazzling? Fine. Then let me turn the question around. Right now, you envy someon
 Huh… me, envied? …Probably not. Not once, I think.
 
 **Makiya** (makiya/firm, 右):
-As I thought. But that's exactly where the opening is. Envy only flies from a low place to a high place. If you're going to envy someone, climb instead, all the way to the side that gets envied. To be envied is the best proof there is that you have power. Don't burn up your chest on the envying side and waste yourself. Advance your feet toward the side that is envied.
+As I thought. But that's exactly where the opening is. Envy only flies from a low place to a high place. If you're going to envy someone, climb instead, all the way to the side that gets envied. To be envied is the best proof there is that you have power. Don't burn up your chest on the envying side and waste yourself. Move your feet toward the side that gets envied.
 
 **Theo** (theo/notice, 左):
 …The side that gets envied. Instead of shrinking, envying, until I myself am someone envied… Somehow, the prickling in my chest has started to seem not like mere frustration, but like firewood.
@@ -48,7 +48,7 @@ That's fine. Envy becomes poison or firewood. If you only envy, poison; if you f
 Eh…?
 
 **Makiya** (makiya/firm, 右):
-One who stands on the envied side does not sleep soundly at night. Envy, you know, left alone, rots into hatred. And when it rots, out come those who approach with a smile and turn a blade around to your back. The higher you climb, the colder the wind, the narrower the foothold. --Even so, will you climb? Then, once you've climbed to the top, add one more lock to your door. That's what it means to be resolved to be envied.
+One who stands on the envied side does not sleep soundly at night. Other people's envy, you know, left alone, rots into hatred. And when it rots, out come those who approach with a smile and turn a blade around to your back. The higher you climb, the colder the wind, the narrower the foothold. --Even so, will you climb? Then, once you've climbed to the top, add one more lock to your door. That's what it means to be resolved to be envied.
 
 [選択]
 - Ask another resident the same question → netami-menu

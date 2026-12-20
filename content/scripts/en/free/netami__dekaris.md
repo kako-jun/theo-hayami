@@ -23,7 +23,7 @@ A prickling, hm. Doubt one thing first. That "talent" and that "name" you envy -
 Huh… but, it is that child's talent. Because it is something that child has…
 
 **Dekaris** (dekaris/observe, 右):
-Is it? Talent was dealt out by birth. A name is a reputation that other people speak aloud. The crowd around them, too, may leave tomorrow. Every one of them vanishes depending on which way the wind blows. Is there a single one among them that you can move with one finger?
+Is it? Talent was dealt out by birth. A name is a reputation that other people speak aloud. The crowd around them, too, will leave tomorrow. Every one of them vanishes depending on which way the wind blows. Is there a single one among them that you can move with one finger?
 
 **Theo** (theo/sad, 左):
 …I cannot move them. However much I wish for it, that child's talent will not become mine… and a reputation is something other people decide, too.

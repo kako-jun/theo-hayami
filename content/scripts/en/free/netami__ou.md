@@ -14,7 +14,7 @@ title: "I envy other people"
 Oh, Theo. That luggage of yours, you still haven't opened it. You were wanting the same thing as someone, and yet your heart still hasn't cleared. The man of Knowledge and Action, seated in the back, is quietly looking this way.
 
 **Theo** (theo/sad, 左):
-The thing I'd wanted for so long, that person was able to buy it first. We should have lined up at the shop on the same day, and yet only that person got it, and looks so happy. Every time I see it, deep in my chest grows dark and murky. When that person is happy, it's as if I'm the one being worn away…
+The thing I'd wanted for so long, that person was able to buy it first. We should have lined up at the shop on the same day, and yet only that person got it, and looks so happy. Every time I see it, something deep in my chest grows dark and murky. When that person is happy, it's as if I'm the one being worn away…
 
 **Ou** (ou/firm, 右):
 You are not being worn away. You have lost nothing at all. --Look closely. This is how I see it. Envy is a fog cast by selfish desire. Your heart is bright from the start. Only selfish desire, counting nothing but my gain or my loss, casts across like a cloud, and makes people's joy look like an enemy.
@@ -33,10 +33,10 @@ There is a difference. But it is selfish desire that reads that difference as "l
 That stirring is the fog. The joy itself is properly moving, deep inside. Only the cloud of selfish desire changes it into murk. It is not that you cannot rejoice. You are only clouded.
 
 **Theo** (theo/think, 左):
-…Deep inside, it's properly… moving?
+…Deep inside, it's properly moving?
 
 **Ou** (ou/explain, 右):
-It is moving. A heart that aches at people's pain cannot fail to ache at people's joy. --Envy is a fog cast by selfish desire. If you clear the fog, people's joy becomes continuous with your joy. The person you envy disappears. Because there is no longer an enemy.
+It is moving. A heart that stirs at people's pain cannot fail to stir at people's joy. --Envy is a fog cast by selfish desire. If you clear the fog, people's joy becomes continuous with your joy. The person you envy disappears. Because there is no longer an enemy.
 
 **Theo** (theo/notice, 左):
 …People's joy, continuous with my joy. I see. If I no longer had to think of that person laughing as an enemy… there'd be no reason to envy. I see…

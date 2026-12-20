@@ -24,7 +24,7 @@ Envious… and angry…? Are they not the same? Either way, the murky feeling is
 
 [テロップ: "Rhetoric", Book II, Ch. 9–11, 種別=しおり]
 **Aristo** (aristo/explain, 右):
-They look alike. But what is inside them is different. --There are old names for them. One is simply, "That person is having all the good fortune, and I envy it." This is called envy (phthonos). The other is the anger that says, "That child does not deserve it, and yet they are having all the good fortune. I cannot allow it." This is righteous indignation (nemesis). The former is a poison, the latter a rightful anger. They are not things to be lined up on the same shelf.
+They look alike. But what is inside them is different. --There are old names for them. One is simply, "That person is having the good fortune, and I envy it." This is called envy (phthonos). The other is the anger that says, "That child does not deserve it, and yet they are having the good fortune. I cannot allow it." This is righteous indignation (nemesis). The former is a poison, the latter a rightful anger. They are not things to be lined up on the same shelf.
 
 **Theo** (theo/observe, 左):
 A poison, and a rightful anger… But can they really be told apart? To me, they both look as if they have the same face.
@@ -37,7 +37,7 @@ That is why we observe. The more tangled the thread, the more I first separate i
 
 [テロップ: "Nicomachean Ethics", Book V, 種別=しおり]
 **Aristo** (aristo/firm, 右):
-You looked well. Then it is clear. That child is someone who deserves it. When someone who deserves a reward receives one, that is a just share --to be angry there would be beside the point, would it not? Then your "prickling" is not righteous indignation. What remains is that the other person is having all the good fortune, and you envy it. It is the envy (phthonos) side. This, Theo, is a poison that has swung toward excess. In terms of an archer, it has missed the target by a wide margin.
+You looked well. Then it is clear. That child is someone who deserves it. When someone who deserves a reward receives one, that is a just share --to be angry there would be beside the point, would it not? Then your "prickling" is not righteous indignation. What remains is that the other person is having the good fortune, and you envy it. It is the envy (phthonos) side. This, Theo, is a poison that has swung toward excess. In terms of an archer, it has missed the target by a wide margin.
 
 **Theo** (theo/sad, 左):
 …A poison. Then this feeling of mine is just a bad thing.
@@ -49,7 +49,7 @@ Do not be so hasty. When you separate things out, one more thing comes into view
 The hearth it is fed into is reversed… I do not want to take anything away from that child. It is just… I wanted to work hard like that, too.
 
 **Aristo** (aristo/soften, 右):
-If that is so, then what is in your chest is not only poison. You need only feed the firewood of envy into the hearth of emulation instead. Not "that child cheated," but "that child did well, so I will too" --change only the direction, and the same heat becomes fuel that carries you forward. Keep righteous indignation for injustice. Envy, turn it into emulation. That is the right way to line them up on the shelf.
+If that is so, then what is in your chest is not only poison. You need only feed the firewood of envy into the hearth of emulation instead. Not "that child is sly," but "that child did well, so I will too" --change only the direction, and the same heat becomes fuel that carries you forward. Keep righteous indignation for injustice. Envy, turn it into emulation. That is the right way to line them up on the shelf.
 
 **Theo** (theo/soften, 左):
 …I see. I had been gripping it all jumbled together, so it hurt. Envy, righteous indignation, and emulation. When I separated them out, mine was… not wanting to take anything away, just wanting to catch up. Somehow, I feel clear now.

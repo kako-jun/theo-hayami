@@ -17,7 +17,7 @@ Oh, Theo. There you are again, looking up at someone's back as if dazzled. That 
 When my relatives gather, it always turns into talk about my cousin. That child is recognized for their grades and their lessons and everything. I feel as if I have nothing at all. Just sitting side by side, I look terribly cheap myself. Deep in my chest there is a prickling…
 
 **Kantia** (kantia/firm, 右):
-I see. First, let us fix our words. Confusion is the mother of error. --You just said, "I look cheap." Cheap, dear. Those are words of price. Words for a price (Preis), put on things at a market.
+I see. First, let us fix our words. Confusion is the mother of error. --You just said, "I look cheap." Cheap, expensive. Those are words of price. Words for a price (Preis), put on things at a market.
 
 **Theo** (theo/think, 左):
 Price…? But I would never measure a person by money.

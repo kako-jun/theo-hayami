@@ -1397,7 +1397,7 @@
 | 妬み（フトノス） | envy (phthonos) | 暫定 | netami__aristo 訳出。アリストテレス『弁論術』のギリシア語術語を原語併記で保持 |
 | 義憤（ネメシス） | righteous indignation (nemesis) | 暫定 | netami__aristo 訳出。前者は毒、後者は正しい怒りという対比を保つ |
 | 競争心（ゼロス） | emulation (zelos) | 暫定 | netami__aristo 訳出。競争心はティータイム comiket-desire 節で emulation として既出。本話ではギリシア語 zelos を併記 |
-| ちりちり（胸の） | the prickling in my chest | 暫定 | hub 節の既出カノンの再出（netami 全話で使用）。動詞形は my chest prickles、単独の名詞形は a prickling |
+| ちりちり（胸の） | the prickling in my chest | 暫定 | hub 節の既出カノンの再出（netami では aristo・kantia・dekaris・hue・makiya で使用。hegru は原文が「重くなる」、spino・ou は原文に「ちりちり」自体が無い）。動詞形は my chest prickles、単独の名詞形は a prickling |
 | 価格（プライス） | price (Preis) | 暫定 | netami__kantia 訳出。カントの Preis の含みを括弧で保持。尊厳（dignity）と対 |
 | 尊厳 | dignity | 暫定 | netami__kantia 訳出。puberty-desire 節の dignity (Würde) と同語。本文では括弧原語なしの形 |
 | 自律 | autonomy | 暫定 | netami__kantia 訳出。ikari__kantia の既出形と一致 |
@@ -1412,7 +1412,7 @@
 | 天秤／皿（天秤の） | scales / pan | 暫定 | netami__dekaris 訳出。他人の持ち物は皿に載らない、という核比喩 |
 | SNS | social media | 暫定 | netami__dekaris 訳出。一般語として展開 |
 | 従兄弟 | cousin | 暫定 | netami__kantia 訳出。性別を決めない中立名詞。代名詞は they/their で受けた |
-| あの子（性別不明の第三者） | that child（代名詞は they/their） | 暫定 | netami 全話。一般者・性別不明の第三者は中立形で受ける |
+| あの子（性別不明の第三者） | that child（代名詞は they/their） | 暫定 | netami 訳出。aristo・kantia・hegru・dekaris は that child、spino・hue・ou は that person、makiya は they のみ（相手の属性により使い分け、いずれも中立形）。一般者・性別不明の第三者は中立形で受ける |
 | 受け身の感情／能動（spino） | a passive affect / the active | 暫定 | netami__spino 訳出。『エチカ』の受動感情の標準語。ティータイム PR-2 の「受動／能動 = passive / active」と同系 |
 | 心の傾き（spino） | an inclination (of the heart) | 暫定 | netami__spino 訳出。「傾きがほどける」= the inclination comes undone で統一 |
 | 原因の鎖（spino） | the chain of causes | 暫定 | netami__spino 訳出 |

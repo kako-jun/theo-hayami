@@ -11,7 +11,7 @@ title: "I envy other people"
 [待機: 表示完了]
 
 **Vincia** (vincia/notice, 右):
-Oh, Theo. Your voice has far less strength in it than usual. At night, you seem to have been remembering something, and sinking. The quiet gardener has just stopped his hands and is waiting.
+Oh, Theo. Your voice has far less strength in it than usual. At night, you seem to have been remembering something, and sinking. The quiet gardener has just paused in his work and is waiting.
 
 **Theo** (theo/sad, 左):
 At night, alone in my room, I end up remembering that person's happy voice. We should have started from the same place, and yet they alone keep getting good things, one after another, and being smiled at. Every time I remember, deep in my chest, something sinks, suddenly cold.
@@ -55,7 +55,7 @@ That is fine. It is not that someone orders you not to envy because it is right,
 Yes… I don't have to trade their flower for my night, do I.
 
 **Spino** (spino/close, 右):
-…Just one thing, let me say. Seeing the reasons does not mean the image will never light up again. On some sudden morning, their smile may shine in dazzlingly again, and your chest may sink coldly for an instant. That is fine. Each time, just follow the threads again. An inclination is not something you erase in a single time --it is something that, each time you gaze at it, quietly comes undone.
+…Just one thing, let me say. Seeing the reasons does not mean the image will never light up again. On some sudden morning, their smile may come shining in, dazzling, again, and your chest may sink coldly for an instant. That is fine. Each time, just follow the threads again. An inclination is not something you erase in a single time --it is something that, each time you gaze at it, quietly comes undone.
 
 [選択]
 - Ask another resident the same question → netami-menu
