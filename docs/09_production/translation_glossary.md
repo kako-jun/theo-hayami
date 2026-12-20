@@ -1460,3 +1460,41 @@
 | 殻 | a shell | 暫定 | oi__ou 訳出。henka__hegru の殻 = a shell（既出）と同語。本話の核比喩 |
 | 見栄（ou） | vanity | 暫定 | oi__ou 訳出。主題語見出しの Vanity（第21バッチ）と同語の台詞内使用 |
 | 鏡の枠／映す働き | the frame of a mirror / the working of reflecting | 暫定 | oi__ou 訳出。本話の核比喩一式 |
+
+### free/ 第27バッチ・論破（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 論破（主題語） | Argument（見出し） | 暫定 | free 訳出（Issue #38）。title は "I want to win the argument"（THEME_TITLES_EN・names.ts 正本）。en hub ronpa-menu と一致。台詞内は win the argument 系で受ける |
+| 言い負かす／論破する | win the argument / talk (someone) down / beat (someone) in an argument | 暫定 | ronpa 全話の核動詞。win the argument を軸に、talk down（aristo/kantia/hegru/dekaris）と beat in an argument（spino/hue/makiya/ou）を使い分け |
+| ぐうの音も出ない | cannot make a sound / can't say a word back | 暫定 | ronpa 全話。aristo 側は cannot make a sound、spino 側は can't say a word back |
+| 対話（アリスト） | dialogue | 暫定 | ronpa__aristo 訳出。争論（eristic）との対概念 |
+| 争論（アリスト） | eristic | 暫定 | ronpa__aristo 訳出。『トピカ』の標準術語。対話 = dialogue と対 |
+| 真理は全体だ | the truth is the whole | 暫定 | ronpa__hegru 訳出。"Das Wahre ist das Ganze" を直後に併置する原文構造を保持（全角ラテン語は通常のラテン文字に置換） |
+| 断片（正しさの） | a "fragment" | 暫定 | ronpa__hegru 訳出。後段の「かけら」= a shard と原文の語で書き分け |
+| かけら | a shard | 暫定 | ronpa__hegru 訳出 |
+| 呑み込む（相手の言い分を） | swallow (the other person's side) whole | 暫定 | ronpa__hegru 訳出。本話の核比喩。止揚の術語は JA が出していないため術語化せず記述のまま（mayoi__hegru 先例） |
+| ぎゃふんと言わせる | make them cry uncle | 暫定 | ronpa__hegru 訳出。セオの口語表現 |
+| 敢えて賢かれ | Dare to be wise | 暫定 | ronpa__kantia 訳出。Sapere aude の標準英訳 |
+| 理性の公共的使用 | the public use of reason | 暫定 | ronpa__kantia 訳出。カント標準訳 |
+| 啓蒙（カンティア） | enlightenment | 暫定 | ronpa__kantia 訳出 |
+| 平角 | a straight angle | 暫定 | ronpa__dekaris 訳出。内角の和 = the sum of the interior angles と一式 |
+| 明晰に、判明に | clearly and distinctly | 暫定 | ronpa__dekaris 訳出。デカルト標準訳の副詞形 |
+| 硝子（スピノの比喩） | the glass | 暫定 | ronpa__spino 訳出。曇る硝子 = 理解の曇りの核比喩 |
+| 静かな満ち足り | a quiet fullness | 暫定 | ronpa__spino 訳出。勝利の昂り（the elation of victory）と対 |
+| 事の筋 | the thread of the matter | 暫定 | ronpa__spino 訳出。「ほどけて見える筋」と対で thread に統一 |
+| 信念（ヒュー） | belief | 暫定 | ronpa__hue 訳出。習慣で形成されるものとして |
+| 理性は道具 | Reason is a tool | 暫定 | ronpa__hue 訳出。ヒュームの理性奴隷論を断定しすぎない平易形 |
+| 意固地になる | grow stubborn | 暫定 | ronpa__hue 訳出。論破された側の反応 |
+| 何も変えない花火 | fireworks that change nothing | 暫定 | ronpa__hue 訳出。論破批判の比喩 |
+| 勝ち負けの土俵 | the ring of winning and losing | 暫定 | ronpa__hue / ronpa__makiya 訳出。両話共通。「降りる」= step down from the ring と対 |
+| 花を持たせる | let them have the credit | 暫定 | ronpa__makiya 訳出。セオの受けは save face で書き分け |
+| 本命（マキヤ） | the real prize | 暫定 | ronpa__makiya 訳出。「裏で本命だけかっさらう」の対象 |
+| 帳尻 | the final balance | 暫定 | ronpa__makiya 訳出。釣り銭（change）／帳簿（ledger）の会計比喩系と整合 |
+| 利子つき（恨み） | with interest | 暫定 | ronpa__makiya 訳出。恨みの増殖の比喩 |
+| 鼻を明かす | show (someone) up | 暫定 | ronpa__makiya 訳出 |
+| 掲示板 | a message board | 暫定 | ronpa__ou 訳出。ネットの言い合いの場 |
+| 言葉に詰まる | be at a loss for words | 暫定 | ronpa__ou 訳出 |
+| 口が回る／回らない | whose tongue turns well / does not turn | 暫定 | ronpa__ou 訳出。「口の巧拙 ≠ 是非」の核 |
+| 後味（の悪さ） | a bad aftertaste | 暫定 | ronpa__ou 訳出。良知の入口として反復使用 |
+| 私的な札 | a private label | 暫定 | ronpa__ou 訳出。良知を勝敗の代わりに掲げる札。札の比喩用法（label、mayoi__aristo 先例）に倣う |
