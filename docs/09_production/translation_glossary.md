@@ -1359,3 +1359,31 @@
 | 組み手（の相手） | sparring (partner) | 暫定 | mujun__ou 訳出。型 = forms、半歩 = half a step と一式 |
 | 稽古の場 | a place of training | 暫定 | mujun__ou 訳出。「矛盾こそが稽古の場」 |
 | 揉まれる | be worked over | 暫定 | mujun__ou 訳出。話を通し統一 |
+
+### free/ 第24バッチ・怠け（Issue #38）
+
+| 日本語 | English | 状態 | 根拠・備考 |
+|---|---|---|---|
+| 怠け（主題語） | Laziness（見出し） | 暫定 | free 訳出（Issue #38）。title は "I keep putting things off"（THEME_TITLES_EN・names.ts 正本）。怠け = laziness は第5バッチ fuan__hegru の既出カノンの再出 |
+| 欲求 | desire | 暫定 | namake__aristo 訳出。本話の核語（アリストテレスの orexis）。指さす知に対置され、足を押す内側の傾き |
+| 指さす知 | the knowledge that points | 暫定 | namake__aristo 訳出。欲求との対で反復 |
+| やる気 | "motivation" | 暫定 | namake__aristo 訳出。ヴィンチア結び、引用符付き |
+| 自由に自らを作る存在 | one that freely makes itself | 暫定 | namake__kantia 訳出。人間の定義（本能で出来上がった獣との対） |
+| 鑿／一打ち | chisel / one strike | 暫定 | namake__kantia 訳出。本話の核比喩一式（彫像を彫る） |
+| 荒削り | rough-hewn | 暫定 | namake__kantia 訳出。彫りかけの像の状態、反復核語 |
+| 度を超える | "passing beyond the measure" | 暫定 | namake__hegru 訳出。本話の核語（量が一点で別の質へひっくり返る）。量／質 = quantity / quality、転化 = transformation も同話 |
+| 慣性 | inertia | 暫定 | namake__dekaris 訳出。本話の核語。デカルトの法則として |
+| 延長（を持つ物） | extension (a thing that has extension) | 暫定 | namake__dekaris 訳出。体の物としての規定 |
+| 外力 | an external force | 暫定 | namake__dekaris 訳出。最初のひと押しの同定 |
+| 最初のひと押し | the first push | 暫定 | namake__dekaris 訳出。本話の結論語、反復統一 |
+| 気合い | spirit | 暫定 | namake__dekaris 訳出。「気合いさえあれば」「気合いを込める」を spirit で受ける |
+| 力の満ち欠け | the waxing and waning of power | 暫定 | namake__spino 訳出。核比喩。月が満ちる／欠ける = wax / wane と一式 |
+| 生き生きしている（考えの）／生気 | vivid / alive and vivid | 暫定 | namake__hue 訳出。核語。ヒュームの vivacity を術語化せず平易形に。本話の「観念」はヒューム自身の ideas の話として idea を使用（ai__ou の a mere notion はオウ文脈の先例で、本話には適用しない） |
+| 音量（遠い目標の） | the volume (of the far one) | 暫定 | namake__hue 訳出。核比喩。近い楽しさ = loud volume と対 |
+| 平時／戦（マキヤ） | peacetime / war | 暫定 | namake__makiya 訳出。核比喩。弓の稽古 = peacetime practice と一式 |
+| 弓を引く／弦 | draw a bow / the string | 暫定 | namake__makiya 訳出。「一回だけ引いておく」= draw just once |
+| 現実家 | realist | 暫定 | namake__makiya 訳出。ヴィンチアの紹介。第3バッチの既出カノンの再出・同形 |
+| 知は行の始め、行は知の成なり | "Knowledge is the beginning of action, action is the completion of knowledge" | 暫定 | namake__ou 訳出。『伝習録』引用部 |
+| 頭の中の文字 | letters inside your head | 暫定 | namake__ou 訳出。核比喩。本物の知 = true knowledge と対 |
+| 一番小さく動け | Move in the smallest way | 暫定 | namake__ou 訳出。第1バッチの既出カノンの再出・同形 |
+| 知って動かねば、知らぬのと同じだ | To know and not act is not to know. | 暫定 | namake__ou 訳出。§3 の blurb 確定形に一致 |
