@@ -2858,12 +2858,32 @@
       "id": "spino-名誉虚栄"
     },
     {
+      "block": 5,
+      "id": "hue-統治は世論に立つ"
+    },
+    {
+      "block": 7,
+      "id": "hue-習慣慣れ"
+    },
+    {
       "block": 9,
       "id": "hue-趣味の標準"
     },
     {
+      "block": 12,
+      "id": "spino-必然性決定論"
+    },
+    {
       "block": 13,
       "id": "makiya-原点回帰"
+    },
+    {
+      "block": 18,
+      "id": "makiya-ネチェシタ"
+    },
+    {
+      "block": 24,
+      "id": "spino-笑わず嘆かず理解する"
     }
   ],
   "current-drafts/family-anger.md": [

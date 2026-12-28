@@ -23,12 +23,14 @@ I've seen one too. I won't give the title. It's the sort of film whose title ask
 **Spino** (spino/soften, 右):
 You've very nearly said it. Well, let's look inside the maker's heart. We're glad when we imagine others praising something we've done. That's a natural joy. But a joy grown fat on nothing but the crowd's opinion wastes away unless you feed it every day. So the anxiety sets in: another sold-out house, more applause, bigger talk. The one who looks most pleased with himself may be kicking hard just to stay afloat.
 
+[テロップ: "Of the First Principles of Government", 種別=しおり]
 **Hue** (hue/explain, 右):
 But there are people doing the feeding. Even a king has only two arms. He can't hold down a whole country by himself. Even the cockiest government stands, in the end, on everybody's opinion that they might as well go along. Films are kind of like that. The people around the maker praise it. The person in the next seat cries. Crying's catching. Pretty soon even the maker goes, "Huh, maybe it didn't flop?"
 
 **Makiya** (makiya/notice, 右):
 But if it really did pack the house, you can insist it was no failure. You've got the numbers.
 
+[テロップ: "An Enquiry concerning Human Understanding", Section V, 種別=しおり]
 **Hue** (hue/think, 右):
 ...No, hang on. You buy the ticket before you see the thing. That number isn't a vote on how good it was. "I had fun last time," "everyone's going," "so this time too." That's habit doing the buying. And the more people sit through something lousy, the more of them learn, "Oh, so that's what this brand tastes like." The bill for bad work gets delivered to the next one.
 
@@ -45,6 +47,7 @@ The clever ones know it, so they drop the numbers. Number them one, two, three, 
 **Hue** (hue/soften, 右):
 But hey, I'm not sticking up for them... okay, I am. With no number, whoever makes the next one doesn't have to carry the old wounds. Someone new gets to start clean.
 
+[テロップ: "Ethics", Part I, Proposition 29, 種別=しおり]
 **Spino** (spino/soften, 右):
 You can cut away a name, but not a cause. If the same people make things the same way and turn away bad news the same way, the same wave will rise. A wave without a number still wears down the shore.
 
@@ -64,8 +67,9 @@ Pull it, and everyone who rowed that boat is shamed along with it. Letting it st
 **Spino** (spino/firm, 右):
 And a company can go under that way, debt piled on debt. That's no laughing matter. I don't want to call such a person merely foolish. Anyone who feared there was no place left to live for a self that had sunk would cling to a world where nothing sank.
 
+[テロップ: "The Prince", 種別=しおり]
 **Makiya** (makiya/explain, 右):
-Still, I'll take the side of the people releasing it. A lot of wages ride on one picture. Say "it failed" on opening morning, and today's ticket buyers vanish, and someone doesn't get paid tomorrow. Keeping the flag up isn't only vanity.
+Still, I'll take the side of the people releasing it. A lot of wages ride on one picture. Say "it failed" on opening morning, and today's ticket buyers vanish, and someone doesn't get paid tomorrow. Keeping the flag up isn't only vanity. Cornered, a man tells lies he'd never tell otherwise. Circumstances that force your hand: that's what I call necessity. But necessity can be reshaped in advance, if you don't bet everything on one picture.
 
 **Hue** (hue/soften, 右):
 ...Hey. All three of us are fudging the titles. Isn't that its own don't-say-it mood? Honestly, that tube town? Everyone was crying, so I cried a bit too. Even though on the way home I thought it was boring.
@@ -82,8 +86,9 @@ So you'll defend everyone. Then where's your conclusion? Some makers lose their 
 **Hue** (hue/think, 右):
 If you're telling the bored ones to shut up too, that's less mercy than a gag order, isn't it?
 
+[テロップ: "Political Treatise", Ch. 1, Sec. 4, 種別=しおり]
 **Spino** (spino/firm, 右):
-Sinking a person and marking where the hole is are not the same thing. Don't mock the maker, but do speak of the work. And keep a seat for them next time. It's having a seat to come back to that lets a person admit there's a leak.
+Not to laugh, not to lament, not to curse, but to understand: that is how I wish to look at what people do. Sinking a person and marking where the hole is are not the same thing. Don't mock the maker, but do speak of the work. And keep a seat for them next time. It's having a seat to come back to that lets a person admit there's a leak.
 
 **Spino** (spino/explain, 右):
 Then let's give everyone something to take home, wherever they stand. If you made it, say once, in your own voice, "That one failed." Your work may sink without you sinking with it. Only someone who can say where the water got in can mend the next boat.
