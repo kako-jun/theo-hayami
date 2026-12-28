@@ -2318,24 +2318,10 @@ a {
   text-decoration-color: var(--color-th-gold-bright);
 }
 
-/* 読むページの「英訳準備中」案内（Issue #2・en の読むページだけ）。脚本本文は日本語のまま。 */
-.th-reader__notice {
-  margin: 0.7rem 0 0;
-  font-size: 0.78rem;
-  line-height: 1.7;
-  letter-spacing: 0.04em;
-  color: var(--color-th-ivory-dim);
-  text-align: center;
-}
-.th-reader__notice strong {
-  color: var(--color-th-gold-bright);
-  font-weight: normal;
-}
-
 /* 言語の切替（Issue #4）。全ページは同じ HTML に ja と en を両方持ち、public/lang.js が描画前に
    <html data-lang> を決める。既定は英語（JS なしも英語。idle-agent-hub と同じ）。
    .l-ja/.l-en は文字、.i-ja/.i-en は画像のラッパー（display:contents でレイアウトに影響しない）、
-   .only-en は英語表示のときだけ出す案内（脚本は日本語のままという注記）。 */
+   .only-en は英語表示のときだけ出す注記（栞のリンク先が日本語版であることなど）。 */
 .l-ja,
 .i-ja {
   display: none;

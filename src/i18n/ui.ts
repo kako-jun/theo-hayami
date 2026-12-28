@@ -39,9 +39,6 @@ const ja = {
   readerFullscreenSub: "タップして没入する",
   shioriTitle: "登場する哲学",
   readerToggleAria: "全体表示を切り替える",
-  // 英訳準備中（en の読むページのみ。ja では使わない）
-  scriptJaOnlyTitle: "",
-  scriptJaOnlyBody: "",
   // トップ
   homeTitle: "せおはやみ ── 叡智の星海",
   homeDescription:
@@ -225,9 +222,6 @@ const en: UiDict = {
   readerFullscreenSub: "Tap to immerse yourself",
   shioriTitle: "Philosophies in this dialogue",
   readerToggleAria: "Toggle fullscreen",
-  scriptJaOnlyTitle: "English translation in preparation",
-  scriptJaOnlyBody:
-    "The dialogue itself is currently available in Japanese only. The English translation is in preparation.",
   homeTitle: "Theo Hayami ── The Starsea of Wisdom",
   homeDescription:
     "In the Starsea of Wisdom, explore the human condition through short dialogues with residents who embody different philosophies. Read one between train stops.",

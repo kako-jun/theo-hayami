@@ -33,7 +33,6 @@ describe("UI 辞書", () => {
     const vars = (s: string) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
     for (const key of Object.keys(UI.ja) as (keyof typeof UI.ja)[]) {
       expect(UI.en[key], key).toBeDefined();
-      if (key.startsWith("scriptJaOnly")) continue; // ja では使わない
       expect(vars(UI.en[key]), key).toEqual(vars(UI.ja[key]));
     }
   });

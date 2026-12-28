@@ -99,7 +99,7 @@
 | `[登場:]`・話者行の位置語 `左`/`右` | 日本語のまま据え置く（act1-01 で採用。エンジン構文の一部として無訳。parity の skeleton でも position として比較される） | 暫定 | Issue #10（act1-01） |
 | hub の `protagonist` 値 | en hub は `"Theo"`（キャラ名の英訳と同時に揃える。上行参照） | 確定 | en hub は Issue #24 で作成。name-name #1254（PR #1257）のマージ後、Issue #28 でキャラ名の一斉切替と同時に `"Theo"` へ変更した |
 | parity | en/ は ja/ と構成一致（ファイル単位）。en に無いファイルは ja fallback で可、en だけの孤立ファイルは不可 | 確定 | name-name #1249 script-parity |
-| 読むページの言語受け渡し | ReaderFrame が iframe 生成時に現在の表示言語（`documentLocale()`）を `?lang=` で name-name に渡す。英訳済み脚本のあるページでは「英訳準備中」案内を出さない（`hasEnglishScript` 判定は `content/scripts/en/` の同相対パスの実在） | 確定 | Issue #10 |
+| 読むページの言語受け渡し | ReaderFrame が iframe 生成時に現在の表示言語（`documentLocale()`）を `?lang=` で name-name に渡す。公開しているページの脚本（main・free・公開済みティータイム）はすべて `content/scripts/en/` に同相対パスの英訳を置く（テストが検査。未公開の下書きは対象外） | 確定 | Issue #10 |
 | しおりテロップ（`[テロップ: 『著作名（よみがな）』章節, 種別=しおり]`） | 英語脚本では著作名を**サイト既存の標準英語題名**（`src/i18n/citations.ts` の対応）で書き、よみがなは付けない。章節表記は §4 の英語標準形（`Part I` / `Book I, Ch. 7` 式）に合わせる。テロップ行は `scripts/apply-citations.mjs` が日本語脚本（`content/scripts/ja`）にだけ自動挿入する仕組みで英語脚本は対象外のため、英訳バッチでは対応する日本語脚本のテロップの位置と内容を確認し、英語脚本側へ手で反映する（act1-01 にはテロップ無し。本編では act3 から出現）。今後の全バッチ、特に act3 以降に適用する | 確定 | kako-jun 判断 2026-12-19 / apply-citations.mjs（ja のみ対象） |
 
 ## 6. 訳し方の一般則（Issue #8 レビューから）

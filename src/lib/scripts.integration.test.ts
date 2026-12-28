@@ -1,12 +1,12 @@
-import { readdirSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { RESIDENTS } from "../data/residents.ts";
+import { publishedTeaTimeQuestions } from "../data/teaTime.ts";
 import type { StoryButtonEntry, ThemeSummary } from "./scripts.ts";
 import {
   findEpisode,
   findOhako,
-  hasEnglishScript,
   groupStoryButtonsByAct,
   groupThemesByCategory,
   loadCharacterThemes,
@@ -17,6 +17,7 @@ import {
   loadThemeCategories,
   loadThemes,
   mainStoryActLabel,
+  parseSceneId,
   THEME_CATEGORIES,
   sortByHubOrder,
   themeSymbolImage,
@@ -468,18 +469,28 @@ describe("ハブ順序（script.md の [選択] 正本）", () => {
   });
 });
 
-describe("hasEnglishScript: 実データの安全網（Issue #10）", () => {
-  it("英訳済みの本筋セルは true", () => {
-    expect(hasEnglishScript("main/act1-01.md")).toBe(true);
-  });
+describe("公開ページの脚本はすべて英訳がある（Issue #83）", () => {
+  const jaDir = (dir: string) => fileURLToPath(new URL(`../../content/scripts/ja/${dir}/`, import.meta.url));
+  const enPath = (file: string) => fileURLToPath(new URL(`../../content/scripts/en/${file}`, import.meta.url));
+  const scripts = (dir: string) => readdirSync(jaDir(dir)).filter((f) => f.endsWith(".md"));
 
-  it("未訳のセルは false", () => {
-    // 本編（main）は全章英訳済み（Issue #19）、free も全296話が英訳済み（Issue #38 第1〜第38バッチで完了）のため、未訳セルの実例は翻訳対象外の current-drafts から取る。
-    expect(hasEnglishScript("current-drafts/adhd.md")).toBe(false);
-  });
+  it("main・free・公開済みティータイムの脚本に en/ の対応ファイルがある（未公開の下書きは対象外）", () => {
+    const main = scripts("main").map((f) => `main/${f}`);
+    const free = scripts("free").map((f) => `free/${f}`);
+    // ティータイムはファイル名と公開 slug が一致しないことがあるので sceneId で引く。
+    const currentByScene = new Map(
+      scripts("current").map((f) => [parseSceneId(readFileSync(jaDir("current") + f, "utf-8")), `current/${f}`]),
+    );
+    const teaTime = publishedTeaTimeQuestions.map((q) => {
+      const file = currentByScene.get(q.sceneId ?? `tea-${q.slug}`);
+      expect(file, `${q.slug} の ja 脚本`).toBeDefined();
+      return file as string;
+    });
 
-  it("英訳済みの free セルは true", () => {
-    expect(hasEnglishScript("free/zaiakukan__aristo.md")).toBe(true);
+    expect(main.length).toBeGreaterThan(0);
+    expect(free.length).toBeGreaterThan(0);
+    expect(teaTime.length).toBeGreaterThan(0);
+    expect([...main, ...free, ...teaTime].filter((f) => !existsSync(enPath(f)))).toEqual([]);
   });
 });
 
