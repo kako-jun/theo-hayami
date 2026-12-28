@@ -82,7 +82,7 @@
 | すっきりした（せおの定型） | Somehow, I feel clear now. | 確定 | character_bible 感情アーク / act1-01 訳出（Issue #10） | 決め台詞級の定型。2026-12-19 kako-jun 確定（暫定訳をそのまま格上げ）。変形は主語（セオ自身）と体の感覚を保つ: 感嘆形は "I feel clear!"、否定形は "I don't feel clear."。不採用: "Somehow, it all feels clearer now."（clearer が視覚比喩寄り）/ "That clears things up."（体の軽さが消える） |
 | 題の副題区切り `〜副題〜` | `Title: Subtitle`（コロン） | 確定 | PR #9 / STORY_TITLES_EN | 本編28題は names.ts に確定訳あり（脚本 frontmatter の title もこれに一致させる） |
 | 業の題 | `I …` の一人称文 | 確定 | Issue #8 / THEME_TITLES_EN（38題確定） | ハブの選択肢テキストもこれを使う |
-| ティータイムの題・相談文 | TEA_TIME_EN の各行 | 確定 | names.ts（公開17題＋待機分） | 新規公開時はここへ先に訳を足す運用 |
+| ティータイムの題・相談文 | TEA_TIME_EN の各行 | 確定 | names.ts（公開済み・待機中の正本） | 新規公開時はここへ先に訳を足す運用 |
 | 栞テロップ『書名』章節 | 標準英題＋ `Part I` / `Book I, Ch. 7` 式 | 確定 | citations.ts（302件）＋ PR #9 | 創作しない。訳せない章節は日本語表記＋ `(Japanese)` |
 
 ## 5. 記法・形式（脚本フォーマット）

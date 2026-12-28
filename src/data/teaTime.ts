@@ -15,6 +15,15 @@ export interface TeaTimeQuestion {
 
 export const publishedTeaTimeQuestions: TeaTimeQuestion[] = [
   {
+    slug: "failed-work",
+    title: "失敗した作品",
+    question: "失敗した作品を、失敗していないことにする空気をどう受け止めればよいでしょうか。",
+    number: 18,
+    publishedAt: "2026-12-28",
+    sceneId: "tea-failed-work",
+    residents: ["aristo", "hegru", "dekaris"],
+  },
+  {
     slug: "aging-parents-remote",
     title: "遠くの親の老い",
     question: "遠くに住む親の老いを画面越しに見守るしかないとき、どう向き合えばよいでしょうか。",
@@ -233,12 +242,6 @@ export const teaTimeQuestions: TeaTimeQuestion[] = [
     question: "滅ばない国は作れるのでしょうか。独裁国家が残り続けるのはなぜでしょうか。",
   },
   { slug: "political-hack", title: "制度を読み替える", question: "政治や制度を読み替えて使うとは、どういうことでしょうか。" },
-  {
-    slug: "failed-work",
-    title: "失敗した作品",
-    question:
-      "失敗した作品を、失敗していないことにする空気をどう受け止めればよいでしょうか。",
-  },
   { slug: "discrimination", title: "差別された経験", question: "差別された経験を、これからどう抱えていけばよいでしょうか。" },
   { slug: "competition", title: "商売や試験で勝つ", question: "商売や試験で勝ちたい気持ちを、どう鍛えればよいでしょうか。" },
   { slug: "child-lies", title: "子どもの嘘", question: "子どもが嘘をつくようになったとき、親はどう向き合えばよいでしょうか。" },
