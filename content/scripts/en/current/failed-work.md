@@ -1,6 +1,6 @@
 ---
 engine: name-name
-title: "How should I respond to the pressure to pretend a failed work wasn't a failure?"
+title: "How should I respond when everyone seems to act as if a failed work succeeded?"
 ---
 
 ## tea-failed-work: Today's Tea Time / A Failed Work
@@ -12,43 +12,44 @@ title: "How should I respond to the pressure to pretend a failed work wasn't a f
 
 [テロップ: "Nicomachean Ethics", Book VI, 種別=しおり]
 **Aristo** (aristo/observe, 右):
-The question is, "How should I respond to the pressure to pretend a failed work wasn't a failure?" I'd start by looking separately at what the work set out to do, how it was made, and what it actually achieved. Once we start judging the creator's character, we can no longer establish anything about the work itself.
+Here's the question we received. "How should I respond when everyone seems to act as if a failed work succeeded?" Imagine a screening of a short film. The person beside me says, "Wasn't that good?" I liked some of it too. Still, I have a feeling the most important part didn't come across. Now, who should I speak to, and what should I say?
 
 [テロップ: "Phenomenology of Spirit", 種別=しおり]
 **Hegru** (hegru/normal, 右):
-The work leaves its creator's hands and enters into a relationship with others. That's why criticism of the work can sound like a rejection of the creator. Yet when something you put out into the world takes on a different meaning, that's also a sign that the work has begun to live.
+Here's the film I have in mind. Two sisters have quarreled. The filmmaker wants to capture the moment they make up without a word of dialogue. So we see the older sister holding an umbrella over the younger one in the rain. When the lights come up, someone in the audience says, "Those two are so close!" The filmmaker looks up at the screen, where every feeling seemed so familiar, and sees two strangers.
 
 [テロップ: "Discourse on the Method", Part II, 種別=しおり]
 **Dekaris** (dekaris/firm, 右):
-I'd never let my likes and dislikes stand in for judgment. What was the aim? How close did the work come? What evidence have you got? Break the hard problem down. Start with what's certain and work your way up.
+Hold on, Hegru. Who told you the film was about making up? The filmmaker? Fine. Now the audience. Was it one person who said the sisters were close, or everyone? I'd ask each person when they thought the sisters' feelings changed.
 
 **Aristo** (aristo/normal, 右):
-That way, you can protect the creator and still judge the work. You may find a place where it fell short. That gives you no reason to dismiss the whole work or question the worth of the person who made it.
+All right. Let's say the filmmaker explains the intention after the screening. Of the people who give their impressions, none even thought the sisters had quarreled. I was one of them. Then the filmmaker asks, "Did the bit with the umbrella come across?" The people around me nod. I nearly nod along.
 
 **Hegru** (hegru/firm, 右):
-But I'd like to turn the question around. Is admitting failure really all that's at stake? Suppose you try to protect the creator by treating critics as enemies and hiding the very fact that the work fell short. What you're protecting then is the very atmosphere that keeps the work from changing.
+Oh, I might nod too! The older sister's kindness came through beautifully. But wait a moment. The screening could end in triumph without a single person telling a lie! And the filmmaker would be the only one who didn't know that the audience had missed the reconciliation.
 
 **Dekaris** (dekaris/notice, 右):
-Question that. Who's being protected, and from what? Stop looking closely at the work and you lose the clues to what you could try next. If you call it a failure, name the aim. Tell me what happened.
+"The bit with the umbrella"? You saw the sister's kindness. The filmmaker wants to know if you saw them make up. Two questions. Ask them separately.
 
 **Aristo** (aristo/think, 右):
-Still, a single number can't settle the matter. A work can serve several ends. It might aim to sell well, to be easily understood, or to express something the creator had in mind. Unless we say which aim we're judging it by, a difference in standards turns into a quarrel over whether the work succeeded or failed.
+I thought you might say that. With the filmmaker waiting for an answer, I'd speak for myself. "I loved the scene with the umbrella. I thought the sisters were close all along, though." If I wait until the walk home to confide in the person who sat beside me, all the filmmaker gets from me is a nod.
 
 [テロップ: "Science of Logic" (Doctrine of Being), 種別=しおり]
 **Hegru** (hegru/explain, 右):
-And there goes the supposed choice between denying failure and throwing the work away. Negation can do more than leave you empty-handed. Once you pinpoint where the work fell short, you can tell what to keep and what to change, and move on to a new form.
+Once the filmmaker hears that, let's go back to those sisters! Let's give up the idea that offering shelter alone can show them making up. I want to keep that wordless gesture of care, though. The older sister holds out the umbrella. The younger one draws back. Then the younger sister sees the rain soaking the older one's shoulder and reaches for the handle too. Look! What began as one sister caring for the other has become a gesture they make together.
 
 **Dekaris** (dekaris/normal, 右):
-Then don't paint over your first impressions with "It was all great." Write down one aim, one way the work fell short, and one thing to try next. Don't stop at how you feel about it. Put it in terms you can check.
+Hold it. Does that show them making up? We already know they quarreled. Show the film to someone seeing it for the first time. Keep the plot to yourself. Hear what happened in their own words.
 
+[テロップ: "Nicomachean Ethics", Book II, Ch. 1, 種別=しおり]
 **Aristo** (aristo/firm, 右):
-Judge the work in concrete terms by comparing its aims with its results. Keep that judgment from becoming a verdict on the person who made it. Habits grow as you draw on both your successes and your failures in whatever you do next.
+Yes. If I keep looking around the room before I answer, eventually I'll nod before I even ask myself what I thought. Each time, I can instead try to put my impressions into words the other person can understand. That's how, little by little, I become someone who can speak frankly.
 
 **Hegru** (hegru/soften, 右):
-You needn't call a failure a success. If you can face that negation, find what's worth keeping, and carry it forward, the work can remain a failure without bringing its creator to a halt. That's where a new form begins.
+Even from your seat in the audience, you can set a change in motion. "I could feel the older sister's tenderness in the way the umbrella moved. I couldn't tell when the younger sister forgave the older one." There! Those few words of yours might draw the filmmaker's eye to the younger sister's hand.
 
 **Dekaris** (dekaris/firm, 右):
-Leave the false praise and the self-condemnation behind. Separate the aim from the result. Pick one thing to try next. Then you can admit the failure and still hold on to what made it worth putting the work out there.
+Here's a question you can ask. When someone says, "Wasn't that good?" ask, "Which part?" Hear them out. Then tell them what you felt, and when. Decide whether it succeeded after that.
 
 [選択]
 - Hear another topic → hub

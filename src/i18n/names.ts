@@ -372,7 +372,7 @@ export const TEA_TIME_EN: Record<string, { title: string; question: string }> = 
   },
   "failed-work": {
     title: "A Failed Work",
-    question: "How should I respond to the pressure to pretend a failed work wasn't a failure?",
+    question: "How should I respond when everyone seems to act as if a failed work succeeded?",
   },
   discrimination: {
     title: "Experiences of Discrimination",
