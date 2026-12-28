@@ -21,7 +21,7 @@ export const publishedTeaTimeQuestions: TeaTimeQuestion[] = [
     number: 18,
     publishedAt: "2026-12-28",
     sceneId: "tea-failed-work",
-    residents: ["aristo", "hegru", "dekaris"],
+    residents: ["spino", "hue", "makiya"],
   },
   {
     slug: "aging-parents-remote",

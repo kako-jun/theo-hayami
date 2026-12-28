@@ -7,49 +7,101 @@ title: "How should I respond when everyone seems to act as if a failed work succ
 
 [背景: shadow-library/curio-nook.webp]
 [待機: 表示完了]
-[登場: Aristo (aristo/explain, 右)]
+[登場: Spino (spino/explain, 右)]
 [待機: 表示完了]
 
-[テロップ: "Nicomachean Ethics", Book VI, 種別=しおり]
-**Aristo** (aristo/observe, 右):
-Here's the question we received. "How should I respond when everyone seems to act as if a failed work succeeded?" Imagine a screening of a short film. The person beside me says, "Wasn't that good?" I liked some of it too. Still, I have a feeling the most important part didn't come across. Now, who should I speak to, and what should I say?
+**Spino** (spino/observe, 右):
+Here's today's question. "Anyone can see the work failed, yet it's advertised as packed from opening day, and a sequel gets the go-ahead. How should I take that mood of acting as if it never failed?" ...As it happens, I've sat through a dreadful film myself. I'll refrain from naming it.
 
-[テロップ: "Phenomenology of Spirit", 種別=しおり]
-**Hegru** (hegru/normal, 右):
-Here's the film I have in mind. Two sisters have quarreled. The filmmaker wants to capture the moment they make up without a word of dialogue. So we see the older sister holding an umbrella over the younger one in the rain. When the lights come up, someone in the audience says, "Those two are so close!" The filmmaker looks up at the screen, where every feeling seemed so familiar, and sees two strangers.
+**Hue** (hue/normal, 右):
+Me too. No names. No names, but it's, uh, chim... tall and skinny, must be a pain to sweep, that town with all of them sticking up... Never mind! When it ended, people started clapping. I decided not to ask who'd started it.
 
-[テロップ: "Discourse on the Method", Part II, 種別=しおり]
-**Dekaris** (dekaris/firm, 右):
-Hold on, Hegru. Who told you the film was about making up? The filmmaker? Fine. Now the audience. Was it one person who said the sisters were close, or everyone? I'd ask each person when they thought the sisters' feelings changed.
+**Makiya** (makiya/firm, 右):
+I've seen one too. I won't give the title. It's the sort of film whose title asks you, "So how do you live?" I gave it serious thought. Mainly how I was going to live through the remaining hour.
 
-**Aristo** (aristo/normal, 右):
-All right. Let's say the filmmaker explains the intention after the screening. Of the people who give their impressions, none even thought the sisters had quarreled. I was one of them. Then the filmmaker asks, "Did the bit with the umbrella come across?" The people around me nod. I nearly nod along.
+[テロップ: "Ethics", Part III, Proposition 30, Scholium, 種別=しおり]
+**Spino** (spino/soften, 右):
+You've very nearly said it. Well, let's look inside the maker's heart. We're glad when we imagine others praising something we've done. That's a natural joy. But a joy grown fat on nothing but the crowd's opinion wastes away unless you feed it every day. So the anxiety sets in: another sold-out house, more applause, bigger talk. The one who looks most pleased with himself may be kicking hard just to stay afloat.
 
-**Hegru** (hegru/firm, 右):
-Oh, I might nod too! The older sister's kindness came through beautifully. But wait a moment. The screening could end in triumph without a single person telling a lie! And the filmmaker would be the only one who didn't know that the audience had missed the reconciliation.
+**Hue** (hue/explain, 右):
+But there are people doing the feeding. Even a king has only two arms. He can't hold down a whole country by himself. Even the cockiest government stands, in the end, on everybody's opinion that they might as well go along. Films are kind of like that. The people around the maker praise it. The person in the next seat cries. Crying's catching. Pretty soon even the maker goes, "Huh, maybe it didn't flop?"
 
-**Dekaris** (dekaris/notice, 右):
-"The bit with the umbrella"? You saw the sister's kindness. The filmmaker wants to know if you saw them make up. Two questions. Ask them separately.
+**Makiya** (makiya/notice, 右):
+And if the house was full, he can insist it was no failure. He has the numbers.
 
-**Aristo** (aristo/think, 右):
-I thought you might say that. With the filmmaker waiting for an answer, I'd speak for myself. "I loved the scene with the umbrella. I thought the sisters were close all along, though." If I wait until the walk home to confide in the person who sat beside me, all the filmmaker gets from me is a nod.
+**Hue** (hue/think, 右):
+...No, hang on. You buy the ticket before you see the thing. That number isn't a vote on how good it was. "I had fun last time," "everyone's going," "so this time too." That's habit doing the buying. And the more people sit through something lousy, the more of them learn, "Oh, so that's what this brand tastes like." The bill for bad work gets delivered to the next one.
 
-[テロップ: "Science of Logic" (Doctrine of Being), 種別=しおり]
-**Hegru** (hegru/explain, 右):
-Once the filmmaker hears that, let's go back to those sisters! Let's give up the idea that offering shelter alone can show them making up. I want to keep that wordless gesture of care, though. The older sister holds out the umbrella. The younger one draws back. Then the younger sister sees the rain soaking the older one's shoulder and reaches for the handle too. Look! What began as one sister caring for the other has become a gesture they make together.
+**Spino** (spino/observe, 右):
+But who decides that it's bad? Some wept, some were bored. Won't it all end with "to each their own"?
 
-**Dekaris** (dekaris/normal, 右):
-Hold it. Does that show them making up? We already know they quarreled. Show the film to someone seeing it for the first time. Keep the plot to yourself. Hear what happened in their own words.
+[テロップ: "Of the Standard of Taste", 種別=しおり]
+**Hue** (hue/firm, 右):
+Nope, it doesn't end there. Liking is a feeling, sure, but that doesn't make every feeling weigh the same. Take people who've watched loads, compared them, and can set favouritism and hype aside for a minute. If a bunch of eyes like that all trip on the same spot, that's about the work. I'd trust the verdict that lasts over the applause on opening day.
 
-[テロップ: "Nicomachean Ethics", Book II, Ch. 1, 種別=しおり]
-**Aristo** (aristo/firm, 右):
-Yes. If I keep looking around the room before I answer, eventually I'll nod before I even ask myself what I thought. Each time, I can instead try to put my impressions into words the other person can understand. That's how, little by little, I become someone who can speak frankly.
+**Makiya** (makiya/observe, 右):
+The clever ones know it, so they drop the numbers. Call them one, two, three, and the eighth carries the wounds of a seventh that flopped. Give each only a subtitle, and the flop gets filed away as "a different story." Keep the banner, cut off the defeat. A serviceable move.
 
-**Hegru** (hegru/soften, 右):
-Even from your seat in the audience, you can set a change in motion. "I could feel the older sister's tenderness in the way the umbrella moved. I couldn't tell when the younger sister forgave the older one." There! Those few words of yours might draw the filmmaker's eye to the younger sister's hand.
+**Hue** (hue/soften, 右):
+But hey, I'm not sticking up for them... okay, I am. With no number, whoever makes the next one doesn't have to carry the old wounds. Someone new gets to start clean.
 
-**Dekaris** (dekaris/firm, 右):
-Here's a question you can ask. When someone says, "Wasn't that good?" ask, "Which part?" Hear them out. Then tell them what you felt, and when. Decide whether it succeeded after that.
+**Spino** (spino/soften, 右):
+You can cut away a name, but not a cause. If the same people make things the same way and turn away bad news the same way, the same wave will rise. A wave without a number still wears down the shore.
+
+[テロップ: "Discourses on Livy", Book III, Ch. 1, 種別=しおり]
+**Makiya** (makiya/soften, 右):
+I'll grant that. Fix the cause, and sometimes the next one is a marvel and wins the banner back. But that's when you pay it off with the work itself, not when you restate it in the advertising. States are no different. When the rot sets in, don't repaint the sign. Drag the thing back to what it was built for. What did the audience delight in to begin with? Dodge the pain of going back there, and you can change the title all you like. The next defeat will still be waiting.
+
+**Hue** (hue/notice, 右):
+If they know all that, why can't they go back? Or just cash out and call it a day?
+
+**Spino** (spino/explain, 右):
+How about a fable? A workshop was entrusted with a precious tale by a maker from far away. The boat they built angered the one who had entrusted it, and faith was not kept. But the workshop has a shelf where its proud boats stand in a row. To take just one down would be to admit it sank. So it sits there wearing the same face as the rest. However far its neighbours' fame has travelled, however wide the gap grows, they go on saying, "This one's a masterpiece too." Say 'masterpiece' once, and the shelf keeps feeding it every day.
+
+**Makiya** (makiya/firm, 右):
+Pull it, and everyone who rowed that boat is shamed along with it. Leaving it on the shelf, I can forgive. The wound is still shallow. While a man still means to cash out, he's sane, too. The danger comes when he believes his own billboard. He borrows to build a sequel. The people who put up the money see their return shrink the day anyone admits it flopped, so they raise the sequel like a flag and insist they're still winning. Whoever brings bad figures is removed. Only the bearers of good news remain. That's the shape of a king's last days. Things are going wrong out on the floor, and the people on the floor aren't allowed into the meeting room. ...Speaking of kings, there was a film where the prince stabs his royal father right at the start. I sat waiting for the reason, and a girl sang an entire song out in a meadow. The song was good. Forget I said that.
+
+**Spino** (spino/firm, 右):
+And a company can go under that way, debt piled on debt. That's no laughing matter. I don't want to call such a person merely foolish. If you fear there's nowhere for a sunken self to live, anyone would cling to a world where nothing sank.
+
+**Makiya** (makiya/explain, 右):
+Still, I'll take the side of the people releasing it. A lot of wages ride on one picture. Say "it failed" on opening morning, and today's ticket buyers vanish, and someone doesn't get paid tomorrow. Keeping the flag up isn't only vanity.
+
+**Hue** (hue/soften, 右):
+...Hey. All three of us are fudging the titles. Isn't that the same not-saying-it mood? Honestly, that tall-skinny-things town? Everyone was crying, so I cried a bit too. Even though on the way home I thought it was boring.
+
+**Spino** (spino/soften, 右):
+I'm glad you said it. Leaving a name unspoken can keep someone from being pushed under the waves. But you needn't leave your own feeling unspoken. That you cried and that you were bored are both true. I was bored.
+
+**Hue** (hue/observe, 右):
+Let's stick up for the ones who kept quiet, too. Swallowing your words in front of a delighted friend can be a kindness. And the people who clapped along with the big publicity may only have been afraid of being left out.
+
+**Makiya** (makiya/observe, 右):
+So you'll defend everyone. Then where's your conclusion? Some makers lose their next chance the moment the failure is admitted. Isn't it mercy to keep quiet for them?
+
+**Hue** (hue/think, 右):
+If you're telling the bored ones to shut up too, that's less mercy than a gag order, isn't it?
+
+**Spino** (spino/firm, 右):
+Sinking a person and marking where the hole is are not the same thing. Don't mock the maker, but do speak of the work. And leave them a next seat. It's because there is a seat that a person can admit the hole.
+
+**Spino** (spino/explain, 右):
+Then let's each take something home, according to where we stand. If you made it, say once, in your own voice, "That one failed." Your work may sink without you sinking with it. Only someone who can say where the water got in can mend the next boat.
+
+**Makiya** (makiya/explain, 右):
+If you put up the money and send it into the world, write down before release where you'll pull back. Give the paper to someone whose pay doesn't change whether it hits or flops. Protect whoever carries you bad figures. I'm not telling you to shout "It failed" on opening morning. Just don't print a lie. Announce a sold-out house only on the day it's sold out. Don't stake your whole fortune and face on one piece. Struggling to blockade a bridge is one thing. An invoice you can't blockade at all.
+
+**Hue** (hue/explain, 右):
+If you saw it, you don't have to go to war with the mood. Tell one person next to you, "Here's what I thought." If you cried because everyone else was crying, say that too. Skip the sequel you don't want to see. Honesty's catching too.
+
+**Spino** (spino/soften, 右):
+If you haven't seen it, there's no need to hurry. The loudness of the applause and the loudness of the abuse are both borrowed waves. It's a fine thing to be able to say, "I haven't seen it, so I don't know." If you're curious, see with your own eyes; if you're not, walk on by. Either way, you aren't being swept along.
+
+**Hue** (hue/normal, 右):
+So anyway, about that tall-skinny-things town...
+
+**Makiya** (makiya/firm, 右):
+Stop. The credits have rolled.
 
 [選択]
 - Hear another topic → hub
