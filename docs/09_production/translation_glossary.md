@@ -1902,3 +1902,6 @@
 | 悔いは病を去る薬（『伝習録』引用句） | Regret is medicine that drives illness away | 暫定 | zaiakukan__ou 訳出。引用句として原文の構造どおりに置く |
 | 改める | to amend | 暫定 | zaiakukan__ou 訳出。本話の接続の核（「飲んで『改めて』初めて効く」= it works only when you drink it and "amend"）。覚えていること = remembering と対で使用 |
 | 舐め続ける（薬を） | to go on licking | 暫定 | zaiakukan__ou 訳出。比喩の核（舐めると毒 = Medicine you go on licking becomes poison、飲み込む = swallow / drink と対） |
+| 看板（作品群の評判） | brand / hype | 暫定 | tea-time failed-work 訳出。シリーズの看板は brand、「自分の看板を信じる」は believing his own hype |
+| 番号を外す | drop the numbers | 暫定 | tea-time failed-work 訳出。ナンバリングを付けない手口 |
+| コケる／沈む（作品） | flop / sink | 暫定 | tea-time failed-work 訳出。舟の寓話まわり（スピノ）は sink に揃える |
