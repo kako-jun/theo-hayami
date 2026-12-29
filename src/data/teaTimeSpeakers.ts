@@ -35,6 +35,18 @@ export function findTeaTimeSpeaker(slug: string): TeaTimeSpeaker | undefined {
   return guest;
 }
 
+/**
+ * slug 列を表示名（ja/en の組）の列に解決する。索引カードの話者紹介文用。
+ * 住人だけでなくセオ／ヴィンチアも含めるため、必ず findTeaTimeSpeaker を通す
+ * （findResident だけだと theo / vincia が黙って落ちる。Issue #84）。
+ * 未知の slug は除外する。
+ */
+export function teaTimeSpeakerNames(slugs: string[] | undefined): string[] {
+  return (slugs ?? [])
+    .map((slug) => findTeaTimeSpeaker(slug)?.name)
+    .filter((name): name is string => Boolean(name));
+}
+
 export const TEA_TIME_SPEAKER_SLUGS: Set<string> = new Set([
   ...RESIDENTS.map((r) => r.slug),
   ...TEA_TIME_GUESTS.map((g) => g.slug),
