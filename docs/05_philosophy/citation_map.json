@@ -3521,5 +3521,155 @@
       "block": 7,
       "id": "aristo-複合種差による分類"
     }
+  ],
+  "current-drafts/folly-right.md": [
+    {
+      "block": 2,
+      "id": "hue-理性は情念の奴隷"
+    },
+    {
+      "block": 4,
+      "id": "kantia-目的それ自体の法式"
+    },
+    {
+      "block": 7,
+      "id": "hue-習慣慣れ"
+    },
+    {
+      "block": 8,
+      "id": "aristo-友愛"
+    },
+    {
+      "block": 12,
+      "id": "aristo-アクラシア"
+    },
+    {
+      "block": 18,
+      "id": "kantia-自律と他律"
+    },
+    {
+      "block": 20,
+      "id": "aristo-中庸"
+    }
+  ],
+  "current-drafts/quit-smoking.md": [
+    {
+      "block": 4,
+      "id": "aristo-アクラシア"
+    },
+    {
+      "block": 5,
+      "id": "dekaris-情念"
+    },
+    {
+      "block": 6,
+      "id": "ou-知行合一"
+    },
+    {
+      "block": 7,
+      "id": "dekaris-暫定道徳"
+    },
+    {
+      "block": 8,
+      "id": "aristo-習慣づけと性向"
+    },
+    {
+      "block": 9,
+      "id": "ou-事上磨錬"
+    },
+    {
+      "block": 18,
+      "id": "ou-立志は種養うは時を待つ"
+    }
+  ],
+  "current-drafts/leaving-tokyo.md": [
+    {
+      "block": 3,
+      "id": "dekaris-方法の四つの規則"
+    },
+    {
+      "block": 4,
+      "id": "spino-コナトゥス"
+    },
+    {
+      "block": 5,
+      "id": "makiya-実効的真理"
+    },
+    {
+      "block": 14,
+      "id": "spino-欲望"
+    },
+    {
+      "block": 15,
+      "id": "dekaris-暫定道徳"
+    },
+    {
+      "block": 16,
+      "id": "makiya-プルデンツァ"
+    },
+    {
+      "block": 20,
+      "id": "dekaris-自由意志"
+    }
+  ],
+  "current-drafts/go-viral.md": [
+    {
+      "block": 3,
+      "id": "hegru-承認"
+    },
+    {
+      "block": 4,
+      "id": "hue-比較の原理"
+    },
+    {
+      "block": 5,
+      "id": "hegru-主と奴"
+    },
+    {
+      "block": 8,
+      "id": "makiya-フォルトゥナ"
+    },
+    {
+      "block": 9,
+      "id": "hegru-疎外外化"
+    },
+    {
+      "block": 12,
+      "id": "makiya-自前の武器"
+    },
+    {
+      "block": 14,
+      "id": "makiya-アンビツィオーネ"
+    },
+    {
+      "block": 16,
+      "id": "hue-共感"
+    }
+  ],
+  "current-drafts/parent-phone.md": [
+    {
+      "block": 4,
+      "id": "hue-習慣慣れ"
+    },
+    {
+      "block": 5,
+      "id": "ou-知行合一"
+    },
+    {
+      "block": 10,
+      "id": "kantia-目的それ自体の法式"
+    },
+    {
+      "block": 11,
+      "id": "ou-事上磨錬"
+    },
+    {
+      "block": 13,
+      "id": "kantia-普遍化の法式"
+    },
+    {
+      "block": 14,
+      "id": "ou-良知"
+    }
   ]
 }

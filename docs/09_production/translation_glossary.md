@@ -1905,3 +1905,14 @@
 | 看板（作品群の評判） | brand / hype | 暫定 | tea-time failed-work 訳出。シリーズの看板は brand、「自分の看板を信じる」は believing his own hype |
 | 番号を外す | drop the numbers | 暫定 | tea-time failed-work 訳出。ナンバリングを付けない手口 |
 | コケる／沈む（作品） | flop / sink | 暫定 | tea-time failed-work 訳出。舟の寓話まわり（スピノ）は sink に揃える |
+
+### ティータイム追加5本（folly-right／quit-smoking／leaving-tokyo／go-viral／parent-phone）
+
+| 日本語 | English | 状態 | 根拠・出典 | 旧訳・備考 |
+|---|---|---|---|---|
+| 愚行権／愚行 | the right to folly / folly | 暫定 | folly-right 訳出 | ミルの愚行権に当たる平易形 |
+| アドバイス罪 | an advice crime | 暫定 | folly-right ほか全5本 | 日本の俗語。各話とも前後の文で「頼まれていない助言」と分かる形にする |
+| ドパガキ | dopa-kid | 暫定 | parent-phone 訳出 | 俗語を残し、初出で "craves one jolt after another" と意味を添える（原文にないドーパミンの断定は足さない） |
+| 都落ち | miyako-ochi, "falling from the capital" | 暫定 | leaving-tokyo 訳出 | 初出のみ原語併記。以後は falling from the capital。上り下りは鉄道の up / down で受ける |
+| 地方 | "the regions" | 暫定 | leaving-tokyo 訳出 | 「関東地方」= the Kanto region と同じ region の語で、首都圏が "the regions" に数えられないことを示す |
+| 親孝行 | being a good child (to one's parents) | 暫定 | leaving-tokyo 訳出 | filial piety の儒教術語化を避けた |
