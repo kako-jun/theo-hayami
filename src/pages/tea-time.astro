@@ -9,7 +9,7 @@ import { localizeTeaTime } from "../i18n/names";
 
 
 // 索引の話者紹介文は各話題の residents 配列から生成する（二重管理を避ける）。
-// 詳細ページと同じ teaTimeSpeakerNames（住人＋セオ／ヴィンチア）で解決する。
+// 詳細ページと同じ findTeaTimeSpeaker 系（住人＋セオ／ヴィンチア）で解決する。
 const teaNumber = (number: number | undefined) => String(number ?? 0).padStart(2, "0");
 const speakerLine = (residents: string[] | undefined) => {
   const names = teaTimeSpeakerNames(residents);
