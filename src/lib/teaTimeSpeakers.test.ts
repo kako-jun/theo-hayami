@@ -3,8 +3,10 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { RESIDENTS } from "../data/residents.ts";
 import { part } from "../i18n/index.ts";
+import { publishedTeaTimeQuestions } from "../data/teaTime.ts";
 import {
   findTeaTimeSpeaker,
+  teaTimeSpeakerNames,
   TEA_TIME_GUESTS,
   TEA_TIME_SPEAKER_SLUGS,
 } from "../data/teaTimeSpeakers.ts";
@@ -45,6 +47,33 @@ describe("findTeaTimeSpeaker", () => {
     for (const r of RESIDENTS) expect(TEA_TIME_SPEAKER_SLUGS.has(r.slug)).toBe(true);
     expect(TEA_TIME_SPEAKER_SLUGS.has("theo")).toBe(true);
     expect(TEA_TIME_SPEAKER_SLUGS.has("vincia")).toBe(true);
+  });
+
+  it("索引の話者名解決は theo を落とさない（temperature の回帰、Issue #84）", () => {
+    const names = teaTimeSpeakerNames(["hue", "kantia", "theo"]);
+    expect(names.map((n) => part(n, "ja"))).toEqual(["ヒュー", "カンティア", "セオ"]);
+    expect(names.map((n) => part(n, "en"))).toEqual(["Hue", "Kantia", "Theo"]);
+    expect(part(names.join("・"), "ja")).toBe("ヒュー・カンティア・セオ");
+  });
+
+  it("索引の話者名解決は vincia を落とさない（Issue #84）", () => {
+    const names = teaTimeSpeakerNames(["vincia", "aristo"]);
+    expect(names.map((n) => part(n, "ja"))).toEqual(["ヴィンチア", "アリスト"]);
+    expect(names.map((n) => part(n, "en"))).toEqual(["Vincia", "Aristo"]);
+  });
+
+  it("公開済み全話題の residents が索引の話者名として全員残る（Issue #84）", () => {
+    for (const entry of publishedTeaTimeQuestions) {
+      const names = teaTimeSpeakerNames(entry.residents);
+      expect(names.length, entry.slug).toBe((entry.residents ?? []).length);
+    }
+    const temperature = publishedTeaTimeQuestions.find((e) => e.slug === "temperature");
+    expect(teaTimeSpeakerNames(temperature?.residents).map((n) => part(n, "ja"))).toContain("セオ");
+  });
+
+  it("teaTimeSpeakerNames は undefined・未知 slug を除外する", () => {
+    expect(teaTimeSpeakerNames(undefined)).toEqual([]);
+    expect(teaTimeSpeakerNames(["nonexistent"])).toEqual([]);
   });
 
   it("全参加者の faceSrc が public/images に実在する", () => {
